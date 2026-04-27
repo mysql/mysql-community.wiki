@@ -1,0 +1,28 @@
+## Welcome to the MySQL Community Team on GitHub
+
+This page is a central place for sharing updates and materials from the MySQL Community team.
+
+Here you can find content from our ACE/RS regular calls and MySQL Public Discussions, including slides, summaries, and supporting materials that provide additional context beyond what is shared publicly.
+
+Our goal is to make it easier to stay informed, follow ongoing discussions, and access useful resources in one place.
+
+## General
+* [MySQL Community Roadmap Update and Invitation: MySQL Contributor Summit](https://blogs.oracle.com/mysql/mysql-community-roadmap-update-and-invitation-mysql-contributor-summit)
+* [MySQL 9.7.0 LTS Is Now Available: Expanded Community Capabilities and Dynamic Data Masking for Enterprise](https://blogs.oracle.com/mysql/mysql-9-7-0-lts-is-now-available-expanded-community-capabilities-and-dynamic-data-masking-for-enterprise)
+
+## MySQL Community Roadmap Public discussions
+
+### 3rd Public Discussion Webinar, Apr 21, 2026
+* Recap: 
+* [Invitation](https://blogs.oracle.com/mysql/join-the-public-mysql-community-discussion-webinar-edition-3)
+* Slides: 
+
+### 2nd Public Discussion Webinar, March 23, 2026
+* [Recap](https://blogs.oracle.com/mysql/strengthening-the-mysql-community-highlights-from-our-second-public-discussion)
+* [Invitation](https://blogs.oracle.com/mysql/join-the-public-mysql-community-roadmap-discussion-webinar-edition-2)
+* Slides: 
+
+### 1st Public Discussion Webinar, Feb 25, 2026
+* [Recap](https://blogs.oracle.com/mysql/a-new-era-of-mysql-community-engagement-public-community-roadmap-webinar-highlights)
+* [Invitation](https://blogs.oracle.com/mysql/join-the-mysql-community-roadmap-webinar)
+* Slides: 

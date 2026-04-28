@@ -13,7 +13,7 @@ Our goal is to make it easier to stay informed, follow ongoing discussions, and 
 ## MySQL Community Roadmap Public discussions
 
 ### 3rd Public Discussion Webinar, Apr 21, 2026
-* Recap 
+* [Recap](https://blogs.oracle.com/mysql/strengthening-the-mysql-community-highlights-from-our-third-public-discussion) 
 * [Invitation](https://blogs.oracle.com/mysql/join-the-public-mysql-community-discussion-webinar-edition-3)
 * [Slides](https://github.com/mysql/mysql-community/blob/main/MySQLpublic_meeting_3_Progress_Bugs_Issues.pdf) 
 

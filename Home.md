@@ -15,7 +15,7 @@ Our goal is to make it easier to stay informed, follow ongoing discussions, and 
 ### 3rd Public Discussion Webinar, Apr 21, 2026
 * [Recap](https://blogs.oracle.com/mysql/strengthening-the-mysql-community-highlights-from-our-third-public-discussion) 
 * [Invitation](https://blogs.oracle.com/mysql/join-the-public-mysql-community-discussion-webinar-edition-3)
-* [Slides](https://github.com/mysql/mysql-community/blob/main/MySQLpublic_meeting_3_Progress_Bugs_Issues.pdf) 
+* [Slides](https://github.com/mysql/mysql-community/blob/main/MySQLpublic_meeting_3_bugsv2.pdf) 
 
 ### 2nd Public Discussion Webinar, March 23, 2026
 * [Recap](https://blogs.oracle.com/mysql/strengthening-the-mysql-community-highlights-from-our-second-public-discussion)

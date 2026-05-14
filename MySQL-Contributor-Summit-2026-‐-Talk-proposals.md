@@ -28,7 +28,7 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Abstract: This talk presents a PoC redesign of InnoDB’s B+Tree insert and page split path. In a split-heavy 32-thread insert workload on MySQL 9.7.0, the PoC improved TPS by about 16x and shifted the main bottleneck from index-lock contention to redo log commit wait.
 * Short Description of the Feature: This proposal aims to improve InnoDB B+Tree insert performance under high-concurrency, split-heavy workloads. It focuses on reducing repeated B+Tree descents in the insert path and enabling more concurrent handling of page splits inspired by B-link Trees.
 
-## Oracle:
+### Oracle:
 * Title: Built-in MySQL Health Monitor for On-Premises Deployments
 * URL: https://bugs.mysql.com/bug.php?id=120447
 * Abstract: This proposal introduces a built-in MySQL Health Monitor for on-premises environments to improve operational visibility, diagnostics, and proactive resource monitoring directly from the server. The feature would expose critical health metrics through SQL-accessible interfaces and help DBAs detect resource pressure before it impacts stability.

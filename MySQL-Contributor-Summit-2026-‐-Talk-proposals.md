@@ -12,19 +12,21 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Title: Support InnoDB-based binary log (transactional binlog stored within InnoDB)
 * URL: https://bugs.mysql.com/bug.php?id=120430
 * Abstract: This session proposes an InnoDB-based transactional binary log architecture for MySQL, where binlog events are stored directly within InnoDB instead of standalone files. The approach aims to simplify durability and crash recovery, reduce commit overhead by eliminating an extra fsync and two-phase commit coordination, and provide transactionally consistent binlog state for replication and CDC ecosystems, while preserving the existing replication protocol.
-* Short Description of the Feature: 
+* Short Description of the Feature: Move the binary log out of standalone files and into an InnoDB-managed tablespace, so that data changes and their binlog events are written within the same mini-transaction and made durable by a single redo flush. This removes one fsync from every durable commit, eliminates the two-phase commit between InnoDB redo and the binary log, simplifies crash recovery to a single redo pass, and makes binlog state transactionally consistent with the rows it describes. The replication wire protocol stays unchanged. The feature is opt-in via a new binlog_storage = FILE | INNODB setting, defaulting to FILE.
 
 ### Amazon:
 * Title: Performance Improvements and Vector Support
 * URL: https://bugs.mysql.com/bug.php?id=120407 & https://bugs.mysql.com/bug.php?id=120408
 * Abstract: This presentation highlights key gaps in MySQL impacting performance, developer efficiency, and emerging workloads. We discuss three practical improvements—RETURNING support, a JOIN regression linked to Adaptive Hash Index behavior, and io_uring integration—alongside an evaluation of the new VECTOR data type, which currently lacks essential query capabilities such as distance functions and indexing. Based on reproducible tests and community feedback, we outline concrete directions to strengthen MySQL’s competitiveness in both traditional and AI-driven use cases.
 * Short Description of the Feature: 
+120407: This proposal targets three high-impact gaps in MySQL affecting performance and developer efficiency: missing RETURNING support leading to unnecessary round-trips and prolonged locking, a persistent JOIN regression linked to Adaptive Hash Index behavior, and lack of io_uring integration for modern high-throughput I/O. We outline reproducible cases, community evidence, and concrete implementation directions to address these limitations.
+120408: This proposal evaluates the current state of MySQL’s VECTOR data type in 9.7 Early Access, highlighting critical gaps that limit it to storage-only use. While basic vector storage and conversion functions are functional, the absence of distance functions, vector indexes, and similarity search prevents practical adoption. We compare MySQL with MariaDB and PostgreSQL (pgvector), outline missing capabilities, and discuss concrete steps to enable full vector search functionality.
 
 ### Contributor: Zhao Song:
 * Title: InnoDB B+Tree Performance Optimization, Part 1: Insert Path Improvements and Concurrent Split Handling
 * URL: https://bugs.mysql.com/bug.php?id=120434
 * Abstract: This talk presents a PoC redesign of InnoDB’s B+Tree insert and page split path. In a split-heavy 32-thread insert workload on MySQL 9.7.0, the PoC improved TPS by about 16x and shifted the main bottleneck from index-lock contention to redo log commit wait.
-* Short Description of the Feature:
+* Short Description of the Feature: This proposal aims to improve InnoDB B+Tree insert performance under high-concurrency, split-heavy workloads. It focuses on reducing repeated B+Tree descents in the insert path and enabling more concurrent handling of page splits inspired by B-link Trees.
 
 ## Oracle:
 * Title: Built-in MySQL Health Monitor for On-Premises Deployments
@@ -65,7 +67,7 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Title: System-versioned tables for MySQL (SQL:2011 temporal tables)
 * URL: https://bugs.mysql.com/bug.php?id=120432
 * Abstract: System-versioned tables are the SQL:2011 answer to "what did this row look like last Tuesday." Oracle, SQL Server, DB2, and MariaDB ship them today; this talk proposes bringing them to MySQL with the syntax, storage model, and design tradeoffs already validated by MariaDB's seven-year implementation, and uses the summit slot to surface the specific open design questions on which contributor input will most shape the final feature. The full Design Proposal is attached to the bug report.	
-* Short Description of the Feature: 
+* Short Description of the Feature: Add SQL:2011 system-versioned tables to MySQL. Per-table opt-in via WITH SYSTEM VERSIONING. The server automatically maintains row_start and row_end timestamps on every DML, so SELECT ... FOR SYSTEM_TIME AS OF <ts> returns the row as it was at any past point within the retention window. This closes the largest standing SQL-standard data-management gap between MySQL and Oracle, SQL Server, DB2, and MariaDB, and replaces the trigger-driven audit-table patterns that MySQL users maintain today.
 
 ## Category: Developer Experience & SQL Standards
 ### Oracle:
@@ -85,39 +87,40 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Title: Provide a better way for chunking a dump of tables with composite primary key in MySQL Shell
 * URL: https://bugs.mysql.com/bug.php?id=119222
 * Abstract: Creating a logical dump of large tables may take a long time, thus can lead to performance degradation of application queries running in parallel. Therefore it is very important to create such dumps as fast as possible. Our feature proposal uses all columns in the composite primary key to find a way to dump data in parallel instead of relying on the first integer column like it is currently implemented in MySQL Shell.
-* Short Description of the Feature:
+* Short Description of the Feature: Better dump performance for large tables with composite primary keys.
 
 ## Category: Ecosystem & Connectors and/or Developer Experience
 ### Contributor: Daniel V.E.:
 * Title: MySQL network protocols
 * URL: N/A
 * Abstract: This proposal focuses on the future direction of MySQL network protocols, including the relationship between the Classic Protocol and X Protocol, ecosystem adoption, connector support, and protocol documentation. The discussion aims to explore whether the Classic Protocol should continue evolving, clarify the long-term role of X Protocol, and identify improvements needed to better support third-party connectors, proxies, routers, and broader ecosystem interoperability.
-* Short Description of the Feature:
+* Short Description of the Feature: Evaluate the future direction of MySQL network protocols, including enhancements to the Classic Protocol, the long-term role of X Protocol, improved ecosystem interoperability, connector adoption, and modernization of protocol documentation for third-party tools and implementations.
 
 ## Category: Extensibility / Ecosystem
 ### VillageSQL:
 * Title: Toward a Stable, Versioned Extension API and ABI for MySQL
 * URL: https://bugs.mysql.com/bug.php?id=120427
 * Abstract: This session explores the challenges of extending MySQL using today’s plugin and component infrastructure, where API and ABI compatibility across versions and distributions remains difficult to guarantee. It introduces the VillageSQL Extension Framework (VEF) and a proposed shared extension API/ABI model aimed at improving portability, stability, and long-term extensibility for the MySQL ecosystem.
-* Short Description of the Feature:
+* Short Description of the Feature: Current MySQL extensibility mechanisms lack a stable, versioned API/ABI model, making it difficult to build portable extensions that work reliably across MySQL versions and compatible distributions. This proposal suggests introducing a shared extension API/ABI specification with standardized extension lifecycle management.
 
 ### ACE/RS Alkin T.:
 * Title: MyVector: Component Architecture Migration for MySQL 8.4 LTS and 9.7 LTS
 * URL: https://bugs.mysql.com/bug.php?id=120433
 * Abstract: MyVector brings native vector similarity search to MySQL as a community extension, and its latest release (v1.26.5) marks a pivotal step: migrating from the legacy plugin model to the MySQL Server Component architecture on MySQL 8.4 LTS and 9.7 LTS. This presentation covers the component build design, the key correctness fixes uncovered during the migration (binlog listener crash loop, KNNIndex double-insert on reconnect, stale checkpoint bug), and the roadmap for graduating the component path to the default deployment model.
-* Short Description of the Feature:
+* Short Description of the Feature: MyVector is an open-source native vector similarity search plugin for MySQL (GPL-2.0) that implements HNSW and KNN approximate nearest-neighbor search via SQL UDFs and stored procedures. Version 1.26.5 introduces a MySQL Server Component build path (INSTALL COMPONENT) as the forward-looking deployment model for MySQL 8.4 LTS and 9.7 LTS, alongside the existing plugin path, which remains stable for MySQL 8.0 through EOL.
 
 ## Category: AI & Cloud alignment 
 ### Oracle:
 * Title: Native VECTOR Store and VECTOR INDEX Support for MySQL
 * URL: https://bugs.mysql.com/bug.php?id=120425 
 * Abstract: This proposal aims to evolve MySQL VECTOR support from write-only metadata into a fully functional native vector store with indexing and similarity search. The goal is to support ACID-compliant AI retrieval workloads directly in MySQL, reducing the need for an external vector database.
-* Short Description of the Feature:
+* Short Description of the Feature: Add native VECTOR INDEX support, vector distance/similarity functions, and ANN search capabilities so MySQL can store, query, and retrieve high-dimensional vector data efficiently within the database.
 
+### Oracle:
 * Title: Official MySQL-Native MCP Interface for AI Assistants and LLM Tools
 * URL: https://bugs.mysql.com/bug.php?id=120448
 * Abstract: This proposal explores adding an official MySQL-native MCP (Model Context Protocol) interface to enable secure and standardized interaction between MySQL and AI assistants or LLM-based tools. The goal is to provide safe schema discovery, metadata inspection, controlled query execution, and operational diagnostics directly through MySQL.
-* Short Description of the Feature:
+* Short Description of the Feature: Introduce an optional first-party MCP interface/component for MySQL that allows AI tools to securely access schemas, metadata, read-only queries, and selected server diagnostics while leveraging native MySQL authentication, privilege enforcement, and operational visibility.
 
 ## Category: Security, Governance & Operations
 ### Oracle:

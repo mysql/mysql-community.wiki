@@ -9,6 +9,7 @@ Our goal is to make it easier to stay informed, follow ongoing discussions, and 
 ## General
 * [MySQL Developer Guide](https://dev.mysql.com/community/developer-guide/)
 * [MySQL Community Roadmap Update and Invitation: MySQL Contributor Summit](https://blogs.oracle.com/mysql/mysql-community-roadmap-update-and-invitation-mysql-contributor-summit)
+** [MySQL Contributor Summit 2026 - Submitted proposals](https://github.com/mysql/mysql-community/wiki/MySQL-Contributor-Summit-2026-%E2%80%90-Talk-proposals)
 * [MySQL 9.7.0 LTS Is Now Available: Expanded Community Capabilities and Dynamic Data Masking for Enterprise](https://blogs.oracle.com/mysql/mysql-9-7-0-lts-is-now-available-expanded-community-capabilities-and-dynamic-data-masking-for-enterprise)
 
 ## MySQL Community Roadmap Public discussions

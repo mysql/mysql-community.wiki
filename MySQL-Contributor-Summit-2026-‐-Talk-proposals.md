@@ -69,6 +69,12 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Abstract: System-versioned tables are the SQL:2011 answer to "what did this row look like last Tuesday." Oracle, SQL Server, DB2, and MariaDB ship them today; this talk proposes bringing them to MySQL with the syntax, storage model, and design tradeoffs already validated by MariaDB's seven-year implementation, and uses the summit slot to surface the specific open design questions on which contributor input will most shape the final feature. The full Design Proposal is attached to the bug report.	
 * Short Description of the Feature: Add SQL:2011 system-versioned tables to MySQL. Per-table opt-in via WITH SYSTEM VERSIONING. The server automatically maintains row_start and row_end timestamps on every DML, so SELECT ... FOR SYSTEM_TIME AS OF <ts> returns the row as it was at any past point within the retention window. This closes the largest standing SQL-standard data-management gap between MySQL and Oracle, SQL Server, DB2, and MariaDB, and replaces the trigger-driven audit-table patterns that MySQL users maintain today.
 
+### Oracle:
+* Title: DB Modeling for MySQL Workbench 10
+* URL: https://bugs.mysql.com/120481
+* Abstract: MySQL Workbench 10 is the all-new successor to MySQL Workbench, based on Electron and with support for MySQL 8.4 and newer. This proposal introduces updated ER-Modeling capabilities to the new MySQL Workbench.
+* Short Description of the Feature: Add visual database modeling capabilities supporting the full current MySQL feature set, improved reverse and forward engineering, synchronization, Git integration and more.
+
 ## Category: Developer Experience & SQL Standards
 ### Oracle:
 * Title: Native Support for BOOLEAN, UUID, and SQL ARRAY Data Types in MySQL

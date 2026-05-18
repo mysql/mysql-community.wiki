@@ -109,6 +109,12 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Abstract: This session explores the challenges of extending MySQL using today’s plugin and component infrastructure, where API and ABI compatibility across versions and distributions remains difficult to guarantee. It introduces the VillageSQL Extension Framework (VEF) and a proposed shared extension API/ABI model aimed at improving portability, stability, and long-term extensibility for the MySQL ecosystem.
 * Short Description of the Feature: Current MySQL extensibility mechanisms lack a stable, versioned API/ABI model, making it difficult to build portable extensions that work reliably across MySQL versions and compatible distributions. This proposal suggests introducing a shared extension API/ABI specification with standardized extension lifecycle management.
 
+### VillageSQL
+* Title: Improving MySQL Community Contributions with a Community Edition Contributor Agreement
+* URL: https://bugs.mysql.com/bug.php?id=120459
+* Abstract: This session explores how the current Oracle Contributor Agreement can create legal friction for contributors who want to improve MySQL Community Edition. It proposes a Community Edition-specific contributor agreement that preserves contributor copyright while granting Oracle the rights needed to distribute contributions under the GPL.
+* Short Description of the Feature: Introduce a Community Edition Contributor Agreement for MySQL contributions targeting the GPL-licensed Community Edition. Instead of assigning joint copyright ownership to Oracle, contributors would grant Oracle a perpetual, irrevocable, worldwide, royalty-free, sublicensable license to use, modify, and distribute the contribution under the GPL, while retaining sole copyright ownership. Contributions intended for commercial or Enterprise distributions would still require a separate agreement.
+
 ### ACE/RS Alkin T.:
 * Title: MyVector: Component Architecture Migration for MySQL 8.4 LTS and 9.7 LTS
 * URL: https://bugs.mysql.com/bug.php?id=120433

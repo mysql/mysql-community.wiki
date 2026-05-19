@@ -14,6 +14,7 @@ Our goal is to make it easier to stay informed, follow ongoing discussions, and 
 ## MySQL Contributor Summit 2026
 * [Submitted proposals](https://github.com/mysql/mysql-community/wiki/MySQL-Contributor-Summit-2026-%E2%80%90-Talk-proposals)
 ## MySQL Community Roadmap Public discussions
+## Proposed Agenda
 
 ### 3rd Public Discussion Webinar, Apr 21, 2026
 * [Recap](https://blogs.oracle.com/mysql/strengthening-the-mysql-community-highlights-from-our-third-public-discussion) 

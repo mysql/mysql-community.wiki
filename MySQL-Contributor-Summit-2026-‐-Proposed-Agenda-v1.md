@@ -44,15 +44,15 @@
 | 4:30PM-5:00PM | 106 | Discussion |  |   |
 | 5:00PM-5:30PM |  | Break |  |  |
 
-## Room 102 Agenda - 15-minute proposal slots
+## Room 104 Agenda - 15-minute proposal slots
 | Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category |
 |---|---|---|---|---|
-| 3:00PM-3:15PM | 102 | Controlled Deletion of Obsolete UUIDs from GTID State | Nuno Carvalho (Oracle) | Performance & Observability |
-| 3:15PM-3:30PM | 102 | Partition Pruning Visibility in Iterator-Based EXPLAIN Output | Kajori Banerjee (Oracle) | Performance & Observability |
-| 3:30PM-3:45PM | 102 | Built-in MySQL Health Monitor for On-Premises Deployments | Christopher Powers (Oracle) | Performance & Observability |
-| 3:45PM-4:00PM | 102 | DDL Triggers for Schema Change Auditing and Control in MySQL | Praveenkumar Hulakund (Oracle) | Governance / operations |
-| 4:00PM-4:15PM | 102 | InnoDB Batch Commit Support for Optimized Group Commit and Replication Apply | Nuno Carvalho (Oracle) | Replication performance/scalability |
-| 4:15PM-4:30PM | 102 | Next-Generation MySQL Replication Performance and Scalability Improvements | Karolina Szczepankiewicz (Oracle) | Replication performance/scalability |
-| 4:30PM-5:00PM | 102 | Discussion |  |  |
+| 3:00PM-3:15PM | 104 | Controlled Deletion of Obsolete UUIDs from GTID State | Nuno Carvalho (Oracle) | Performance & Observability |
+| 3:15PM-3:30PM | 104 | Partition Pruning Visibility in Iterator-Based EXPLAIN Output | Kajori Banerjee (Oracle) | Performance & Observability |
+| 3:30PM-3:45PM | 104 | Built-in MySQL Health Monitor for On-Premises Deployments | Christopher Powers (Oracle) | Performance & Observability |
+| 3:45PM-4:00PM | 104 | DDL Triggers for Schema Change Auditing and Control in MySQL | Praveenkumar Hulakund (Oracle) | Governance / operations |
+| 4:00PM-4:15PM | 104 | InnoDB Batch Commit Support for Optimized Group Commit and Replication Apply | Nuno Carvalho (Oracle) | Replication performance/scalability |
+| 4:15PM-4:30PM | 104 | Next-Generation MySQL Replication Performance and Scalability Improvements | Karolina Szczepankiewicz (Oracle) | Replication performance/scalability |
+| 4:30PM-5:00PM | 104 | Discussion |  |  |
 | 5:00PM-5:30PM | tbd | Break/Presentation on Performance Benchmark to close the day | Yasufumi | Performance Benchamarks |
 | 5:30PM | 102 | Closing  |  |  |

@@ -1,4 +1,4 @@
-## Main Room 104 Agenda - 15-minute proposal slots
+## Main Room 104 Agenda
 
 | Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category |
 |---|---|---|---|---|
@@ -44,7 +44,7 @@
 | 4:30PM-5:00PM | 106 | Discussion |  |   |
 | 5:00PM-5:30PM |  | Break |  |  |
 
-## Room 104 Agenda - 15-minute proposal slots
+## Room 104 Agenda 
 | Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category |
 |---|---|---|---|---|
 | 3:00PM-3:15PM | 104 | Controlled Deletion of Obsolete UUIDs from GTID State | Nuno Carvalho (Oracle) | Performance & Observability |

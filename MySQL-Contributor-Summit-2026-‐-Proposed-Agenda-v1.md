@@ -38,8 +38,6 @@
 
 | Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category | Notes |
 |---|---:|---|---|---|---|
-| Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category | Notes |
-|---|---:|---|---|---|---|
 | 3:00PM-3:15PM | 106 | Governance including bugs and contribution process | Heather VanCura |  |  |
 | 3:15PM-3:30PM | 106 | Product Management Session - Release Versioning, Numbering, LTS, | Mike Frank, Jayant Sharma |  |  |
 | 3:30PM-3:45PM | 106 | Planet MySQL Updates and Expansion | Scott Stroz |  |  |
@@ -55,7 +53,7 @@
 | 3:00PM-3:15PM | 102 | Controlled Deletion of Obsolete UUIDs from GTID State | Nuno Carvalho (Oracle) | Performance & Observability | Operational/replication bug-management fit |
 | 3:15PM-3:30PM | 102 | Partition Pruning Visibility in Iterator-Based EXPLAIN Output | Kajori Banerjee (Oracle) | Performance & Observability | Strong observability/query diagnostics fit |
 | 3:30PM-3:45PM | 102 | Built-in MySQL Health Monitor for On-Premises Deployments | Christopher Powers (Oracle) | Performance & Observability | Strong observability/operations fit |
-| 3:45PM-4:00 PM | 102 | DDL Triggers for Schema Change Auditing and Control in MySQL | Praveenkumar Hulakund (Oracle) | Governance / operations | Governance/operations topic - good discussion or backup candidate if time opens. |
+| 3:45PM-4:00PM | 102 | DDL Triggers for Schema Change Auditing and Control in MySQL | Praveenkumar Hulakund (Oracle) | Governance / operations | Governance/operations topic - good discussion or backup candidate if time opens. |
 | 4:00PM-4:15PM | 102 | InnoDB Batch Commit Support for Optimized Group Commit and Replication Apply | Nuno Carvalho (Oracle) | Replication performance/scalability | Replication performance/scalability cluster - strong candidate for breakout, backup slot, or merged discussion. |
 | 4:15PM-4:30PM | 102 | Next-Generation MySQL Replication Performance and Scalability Improvements | Karolina Szczepankiewicz (Oracle) | Replication performance/scalability | Replication performance/scalability cluster - strong candidate for breakout, backup slot, or merged discussion. |
 | 4:30PM-5:00PM | 102 | Discussion |  |  |  |

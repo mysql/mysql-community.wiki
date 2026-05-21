@@ -36,7 +36,7 @@
 ## Breakout Room 2 (106) Agenda - PlanetMySQL, Ecosystem, Outreach, Bugs/Contribution Process, Releases, Governance, Metrics
 | Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category |
 |---|---|---|---|---|
-| 3:00PM-3:15PM | 106 | Governance including bugs and contribution process | Heather VanCura |  |
+| 3:00PM-3:15PM | 106 | Governance including bugs and contribution process, metrics tracking | Heather VanCura |  |
 | 3:15PM-3:30PM | 106 | Product Management Session - Release Versioning, Numbering, LTS,  | Mike Frank, Jayant Sharma |  |
 | 3:30PM-3:45PM | 106 | Planet MySQL Updates and Expansion | Scott Stroz |  |
 | 3:45PM-4:00PM | 106 | Community Outreach, events, MUGs, MySQL in Education | Heather VanCura |  |

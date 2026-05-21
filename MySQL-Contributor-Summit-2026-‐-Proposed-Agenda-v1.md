@@ -3,7 +3,7 @@
 | Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category |
 |---|---|---|---|---|
 | 8:00AM-9:00AM | 102 | Breakfast/Coffee |  |  |
-| 9:00AM-9:15AM | 102 | Opening Session | Jason / Heather / Gopal |  |
+| 9:00AM-9:15AM | 102 | Opening Session | Heather |  |
 | 9:15AM-9:30AM | 102 | MyVector: Component Architecture Migration for MySQL 8.4 LTS and 9.7 LTS | Alkin Tezuysal (ACE/RS) | Extensibility / Ecosystem / Tooling |
 | 9:30AM-9:45AM | 102 | Native VECTOR Store and VECTOR INDEX Support for MySQL | Mayank Prasad (Oracle) | AI & Cloud |
 | 9:45AM-10:00AM | 102 | Official MySQL-Native MCP Interface for AI Assistants and LLM Tools | Miroslav Rajcic (Oracle) | AI & Cloud |

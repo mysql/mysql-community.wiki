@@ -1,4 +1,4 @@
-## Room 102 Agenda - 15-minute proposal slots
+## Room 104 Agenda - 15-minute proposal slots
 
 | Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category |
 |---|---|---|---|---|
@@ -16,14 +16,13 @@
 | 11:45AM-12:15PM |  | Break |  |  |
 | 12:15PM-12:30PM | 102 | System-versioned tables for MySQL (SQL:2011 temporal tables) | Vinicius Grippa&Tanmay Sinha (Readyset) | Developer / DBA Experience |
 | 12:30PM-12:45PM | 102 | Native Support for BOOLEAN, UUID, and SQL ARRAY Data Types in MySQL | Øystein Grøvlen (Oracle) (Roy Lyseng (Oracle)) | Developer / DBA Experience |
-| 12:45 PM-1:00PM | 102 | Provide a better way for chunking a dump of tables with composite primary key in mydumper/mysqlshell | Sveta Smirnova/ Kamil Holubicki (Percona) | Developer / DBA Experience |
-|  |  | Improve mysqlsh util.dumpInstance() chunking for composite PRIMARY KEY tables |  | Composite PK dump chunking |
+| 12:45 PM-1:00PM | 102 | Provide a better way for chunking a dump of tables with composite primary key in mydumper/mysqlshell and/or Improve mysqlsh util.dumpInstance() chunking for composite PRIMARY KEY tables | Sveta Smirnova/ Kamil Holubicki (Percona) | Developer / DBA Experience |
 | 1:00PM-1:15PM | 102 | DB Modeling for MySQL Workbench 10 | Workbench team (Oracle) | Developer / DBA Experience |
 | 1:15PM-1:30PM | 102 | Native DATETIME WITH TIME ZONE Support in MySQL | Roy Lyseng (Oracle) | Developer / DBA Experience |
 | 1:30PM-2:00PM | 102 | Discussion | Developer / DBA Experience | Developer / DBA Experience |
 | 2:00PM-3:00PM |  | Lunch |  |  |
 
-## Breakout Room 1 (104) Agenda
+## Breakout Room 1 (102) Agenda
 | Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category |
 |---|---|---|---|---|
 | 3:00PM-3:15PM | 104 | Toward a Stable, Versioned Extension API and ABI for MySQL | Dominic Preuss / Adam Levin (VillageSQL) | Extensibility / Ecosystem / Tooling |

@@ -24,7 +24,8 @@
 | 2:00PM-3:00PM |  | Lunch |  |  |
 
 ## Breakout Room 1 (104) Agenda
-
+| Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category |
+|---|---|---|---|---|
 | 3:00PM-3:15PM | 104 | Toward a Stable, Versioned Extension API and ABI for MySQL | Dominic Preuss / Adam Levin (VillageSQL) | Extensibility / Ecosystem / Tooling |
 | 3:15PM-3:30PM | 104 | TBD |  |  |
 | 3:30PM-3:45PM | 104 | Support InnoDB-based binary log (transactional binlog stored within InnoDB) | Vinicius Grippa&Tanmay Sinha (Readyset) | Extensibility / Ecosystem / Tooling / Performance |
@@ -34,7 +35,8 @@
 | 5:00PM-5:30PM |  | Break |  |  |
 
 ## Breakout Room 2 (106) Agenda - PlanetMySQL, Ecosystem, Outreach, Bugs/Contribution Process, Releases, Governance, Metrics
-
+| Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category |
+|---|---|---|---|---|
 | 3:00PM-3:15PM | 106 | Governance including bugs and contribution process | Heather VanCura |  |
 | 3:15PM-3:30PM | 106 | Product Management Session - Release Versioning, Numbering, LTS,  | Mike Frank, Jayant Sharma |  |
 | 3:30PM-3:45PM | 106 | Planet MySQL Updates and Expansion | Scott Stroz |  |
@@ -44,7 +46,8 @@
 | 5:00PM-5:30PM |  | Break |  |  |
 
 ## Room 102 Agenda - 15-minute proposal slots
-
+| Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category |
+|---|---|---|---|---|
 | 3:00PM-3:15PM | 102 | Controlled Deletion of Obsolete UUIDs from GTID State | Nuno Carvalho (Oracle) | Performance & Observability |
 | 3:15PM-3:30PM | 102 | Partition Pruning Visibility in Iterator-Based EXPLAIN Output | Kajori Banerjee (Oracle) | Performance & Observability |
 | 3:30PM-3:45PM | 102 | Built-in MySQL Health Monitor for On-Premises Deployments | Christopher Powers (Oracle) | Performance & Observability |

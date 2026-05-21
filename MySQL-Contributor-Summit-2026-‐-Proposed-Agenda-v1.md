@@ -55,4 +55,4 @@
 | 4:15PM-4:30PM | 104 | Next-Generation MySQL Replication Performance and Scalability Improvements | Karolina Szczepankiewicz (Oracle) | Replication performance/scalability |
 | 4:30PM-5:00PM | 104 | Discussion |  |  |
 | 5:00PM-5:30PM | tbd | Break/Presentation on Performance Benchmark to close the day | Yasufumi | Performance Benchamarks |
-| 5:30PM | 102 | Closing  |  |  |
+| 5:30PM | 104 | Closing  |  |  |

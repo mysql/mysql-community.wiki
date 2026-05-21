@@ -16,8 +16,7 @@
 | 11:45AM-12:15PM |  | Break |  | Fixed agenda item |  |
 | 12:15PM-12:30PM | 102 | System-versioned tables for MySQL (SQL:2011 temporal tables) | Vinicius Grippa&Tanmay Sinha (Readyset) | Developer / DBA Experience | Developer experience with observability touchpoint |
 | 12:30PM-12:45PM | 102 | Native Support for BOOLEAN, UUID, and SQL ARRAY Data Types in MySQL | Øystein Grøvlen (Oracle)<br>(Roy Lyseng (Oracle)) | Developer / DBA Experience | SQL standards / developer usability |
-| 12:45 PM-1:00PM | 102 | Provide a better way for chunking a dump of tables with composite primary key in mydumper/mysqlshell | Sveta Smirnova/ Kamil Holubicki (Percona) | Developer / DBA Experience | Composite PK dump chunking cluster - keep together in Topics for Review; decide whether to merge, choose one, or move to breakout. |
-|  |  | Improve mysqlsh util.dumpInstance() chunking for composite PRIMARY KEY tables |  | Composite PK dump chunking | Composite PK dump chunking cluster - keep together in Topics for Review; decide whether to merge, choose one, or move to breakout. |
+| 12:45 PM-1:00PM | 102 | Provide a better way for chunking a dump of tables with composite primary key in mydumper/mysqlshell &/or Improve mysqlsh util.dumpInstance() chunking for composite PRIMARY KEY tables | Sveta Smirnova/ Kamil Holubicki (Percona) | Developer / DBA Experience | Composite PK dump chunking cluster - keep together in Topics for Review; decide whether to merge, choose one, or move to breakout. |
 | 1:00PM-1:15PM | 102 | DB Modeling for MySQL Workbench 10 | Workbench team (Oracle) | Developer / DBA Experience |  |
 | 1:15PM-1:30PM | 102 | Native DATETIME WITH TIME ZONE Support in MySQL | Roy Lyseng (Oracle) | Developer / DBA Experience | SQL standards / temporal type usability |
 | 1:30PM-2:00PM | 102 | Discussion |  | Developer / DBA Experience |  |

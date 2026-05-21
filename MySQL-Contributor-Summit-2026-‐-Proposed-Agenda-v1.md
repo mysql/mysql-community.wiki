@@ -1,7 +1,4 @@
-# Contributor Summit Agenda - Wiki-ready Markdown
-
-
-## Room 102 Draft Agenda - 15-minute proposal slots
+## Room 102 Agenda - 15-minute proposal slots
 
 | Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category | Notes |
 |---|---:|---|---|---|---|
@@ -26,7 +23,7 @@
 | 1:30PM-2:00PM | 102 | Discussion |  | Developer / DBA Experience |  |
 | 2:00PM-3:00PM |  | Lunch |  | Fixed agenda item |  |
 
-## Breakout Room 1 (104) Draft Agenda
+## Breakout Room 1 (104) Agenda
 
 | Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category | Notes |
 |---|---:|---|---|---|---|
@@ -38,13 +35,10 @@
 | 4:15PM-5:00PM | 104 | Discussion |  | Extensibility / Ecosystem / Tooling | Side rooms for follow-up discussion on Extensibility / Ecosystem / Tooling topics |
 | 5:00PM-5:30PM |  | Break |  | Fixed agenda item |  |
 
-## Breakout Room 2 (106) Draft Agenda
+## Breakout Room 2 (106) Agenda - PlanetMySQL, Ecosystem, Outreach, Bugs/Contribution Process, Releases, Governance, Metrics
 
 | Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category | Notes |
 |---|---:|---|---|---|---|
-
-## PlanetMySQL, Ecosystem, Outreach, Bugs/Contribution Process, Releases, Governance, Metrics
-
 | Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category | Notes |
 |---|---:|---|---|---|---|
 | 3:00PM-3:15PM | 106 | Governance including bugs and contribution process | Heather VanCura |  |  |
@@ -55,7 +49,7 @@
 | 4:30PM-5:00PM | 106 | Discussion |  |  |  |
 | 5:00PM-5:30PM |  | Break |  | Fixed agenda item |  |
 
-## Room 102 Draft Agenda - 15-minute proposal slots
+## Room 102 Agenda - 15-minute proposal slots
 
 | Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category | Notes |
 |---|---:|---|---|---|---|

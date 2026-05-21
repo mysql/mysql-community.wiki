@@ -13,7 +13,7 @@ Our goal is to make it easier to stay informed, follow ongoing discussions, and 
 
 ## MySQL Contributor Summit 2026
 * [Submitted proposals](https://github.com/mysql/mysql-community/wiki/MySQL-Contributor-Summit-2026-%E2%80%90-Talk-proposals)
-* [Proposed Agenda](https://github.com/mysql/mysql-community/wiki/MySQL-Contributor-Summit-2026-%E2%80%90-Proposed-Agenda-v1)
+* [Proposed Agenda](https://github.com/mysql/mysql-community/wiki/MySQL-Contributor-Summit-2026-%E2%80%90-Proposed-Agenda)
 
 ## MySQL Community Roadmap Public discussions
 

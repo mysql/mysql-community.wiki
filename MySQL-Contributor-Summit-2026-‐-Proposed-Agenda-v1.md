@@ -1,4 +1,4 @@
-## Room 104 Agenda - 15-minute proposal slots
+## Main Room 104 Agenda - 15-minute proposal slots
 
 | Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category |
 |---|---|---|---|---|

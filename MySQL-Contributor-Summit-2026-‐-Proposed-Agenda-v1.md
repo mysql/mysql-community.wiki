@@ -8,11 +8,11 @@
 | 9:30AM-9:45AM | 102 | Native VECTOR Store and VECTOR INDEX Support for MySQL | Mayank Prasad (Oracle) | AI & Cloud |
 | 9:45AM-10:00AM | 102 | Official MySQL-Native MCP Interface for AI Assistants and LLM Tools | Miroslav Rajcic (Oracle) | AI & Cloud |
 | 10:00AM-10:15AM | 102 | Performance Improvements and Vector Support | Abhinav Dhandh / Jignesh Shah (Amazon) | Performance & Observability (AI & Cloud) |
-| 10:15AM-10:30AM | 102 | Discussion | AI & Cloud |  |
+| 10:15AM-10:30AM | 102 | Discussion | AI & Cloud | AI & Cloud |
 | 10:30AM-10:45AM | 102 | InnoDB B+Tree Performance Optimization, Part 1: Insert Path Improvements and Concurrent Split Handling | Zhao Song (Contributor) | Performance & Observability |
 | 10:45AM-11:00AM | 102 | Improving Hypergraph Optimizer Performance and Feature Parity | Øystein Grøvlen (Oracle) | Performance & Observability |
 | 11:00AM-11:15AM | 102 | Structured JSON Optimizer Trace for the Hypergraph Optimizer | Øystein Grøvlen (Oracle) | Performance & Observability |
-| 11:15AM-11:45 | 102 | Discussion | Performance & Observability |  |
+| 11:15AM-11:45 | 102 | Discussion | Performance & Observability | Performance & Observability |
 | 11:45AM-12:15PM |  | Break |  |  |
 | 12:15PM-12:30PM | 102 | System-versioned tables for MySQL (SQL:2011 temporal tables) | Vinicius Grippa&Tanmay Sinha (Readyset) | Developer / DBA Experience |
 | 12:30PM-12:45PM | 102 | Native Support for BOOLEAN, UUID, and SQL ARRAY Data Types in MySQL | Øystein Grøvlen (Oracle) (Roy Lyseng (Oracle)) | Developer / DBA Experience |
@@ -20,7 +20,7 @@
 |  |  | Improve mysqlsh util.dumpInstance() chunking for composite PRIMARY KEY tables |  | Composite PK dump chunking |
 | 1:00PM-1:15PM | 102 | DB Modeling for MySQL Workbench 10 | Workbench team (Oracle) | Developer / DBA Experience |
 | 1:15PM-1:30PM | 102 | Native DATETIME WITH TIME ZONE Support in MySQL | Roy Lyseng (Oracle) | Developer / DBA Experience |
-| 1:30PM-2:00PM | 102 | Discussion | Developer / DBA Experience |  |
+| 1:30PM-2:00PM | 102 | Discussion | Developer / DBA Experience | Developer / DBA Experience |
 | 2:00PM-3:00PM |  | Lunch |  |  |
 
 ## Breakout Room 1 (104) Agenda
@@ -30,7 +30,7 @@
 | 3:30PM-3:45PM | 104 | Support InnoDB-based binary log (transactional binlog stored within InnoDB) | Vinicius Grippa&Tanmay Sinha (Readyset) | Extensibility / Ecosystem / Tooling / Performance |
 | 3:45PM-4:00PM | 104 | Extensions Framework | Amazon | Extensibility / Ecosystem / Tooling |
 | 4:00PM-4:15PM | 104 | MySQL network protocols | Daniël van Eeden (Contributor) | Extensibility / Ecosystem / Tooling |
-| 4:15PM-5:00PM | 104 | Discussion | Extensibility / Ecosystem / Tooling |  |
+| 4:15PM-5:00PM | 104 | Discussion | Extensibility / Ecosystem / Tooling | Extensibility / Ecosystem / Tooling |
 | 5:00PM-5:30PM |  | Break |  |  |
 
 ## Breakout Room 2 (106) Agenda - PlanetMySQL, Ecosystem, Outreach, Bugs/Contribution Process, Releases, Governance, Metrics

@@ -40,7 +40,7 @@
 | 3:15PM-3:30PM | 106 | Product Management Session - Release Versioning, Numbering, LTS,  | Mike Frank, Jayant Sharma |  |
 | 3:30PM-3:45PM | 106 | Planet MySQL Updates and Expansion | Scott Stroz |  |
 | 3:45PM-4:00PM | 106 | Community Outreach, events, MUGs, MySQL in Education | Heather VanCura |  |
-| 4:15PM-4:30PM | 106 | Contributor License Discussion | Jim Wright/Adam Levin (VillageSQL) |  |
+| 4:15PM-4:30PM | 106 | Contributor License Discussion | Jim Wright (Oracle) / Adam Levin (VillageSQL) |  |
 | 4:30PM-5:00PM | 106 | Discussion |  |   |
 | 5:00PM-5:30PM |  | Break |  |  |
 

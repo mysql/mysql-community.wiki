@@ -53,6 +53,12 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Short Description of the Feature: Better dump performance for large tables with composite primary keys.
 
 ## Category: Extensibility / Ecosystem / Tooling
+### Oracle:
+* Title: MySQL Extensions
+* URL: N/A
+* Abstract: TBD
+* Short Description of the Feature: TBD
+
 ### VillageSQL:
 * Title: Toward a Stable, Versioned Extension API and ABI for MySQL
 * URL: https://bugs.mysql.com/bug.php?id=120427

@@ -11,7 +11,7 @@
 | 10:15AM-10:30AM | 104 | Discussion | AI & Cloud | AI & Cloud |
 | 10:30AM-10:45AM | 104 | InnoDB B+Tree Performance Optimization, Part 1: Insert Path Improvements and Concurrent Split Handling | Zhao Song (Contributor) | Performance & Observability |
 | 10:45AM-11:00AM | 104 | Improving Hypergraph Optimizer Performance and Feature Parity | Øystein Grøvlen (Oracle) | Performance & Observability |
-| 11:00AM-11:15AM | 104 | Structured JSON Optimizer Trace for the Hypergraph Optimizer | Øystein Grøvlen (Oracle) | Performance & Observability |
+| 11:00AM-11:15AM | 104 |  Partition Pruning Visibility in Iterator-Based EXPLAIN Output | Kajori Banerjee (Oracle) | Performance & Observability |
 | 11:15AM-11:45 | 104 | Discussion | Performance & Observability | Performance & Observability |
 | 11:45AM-12:15PM |  | Break |  |  |
 | 12:15PM-12:30PM | 104 | System-versioned tables for MySQL (SQL:2011 temporal tables) | Vinicius Grippa&Tanmay Sinha (Readyset) | Developer / DBA Experience |
@@ -48,7 +48,7 @@
 | Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category |
 |---|---|---|---|---|
 | 3:00PM-3:15PM | 104 | Controlled Deletion of Obsolete UUIDs from GTID State | Nuno Carvalho (Oracle) | Performance & Observability |
-| 3:15PM-3:30PM | 104 | Partition Pruning Visibility in Iterator-Based EXPLAIN Output | Kajori Banerjee (Oracle) | Performance & Observability |
+| 3:15PM-3:30PM | 104 |  Structured JSON Optimizer Trace for the Hypergraph Optimizer | Øystein Grøvlen (Oracle) | Performance & Observability |
 | 3:30PM-3:45PM | 104 | Built-in MySQL Health Monitor for On-Premises Deployments | Christopher Powers (Oracle) | Performance & Observability |
 | 3:45PM-4:00PM | 104 | DDL Triggers for Schema Change Auditing and Control in MySQL | Praveenkumar Hulakund (Oracle) | Governance / operations |
 | 4:00PM-4:15PM | 104 | InnoDB Batch Commit Support for Optimized Group Commit and Replication Apply | Nuno Carvalho (Oracle) | Replication performance/scalability |

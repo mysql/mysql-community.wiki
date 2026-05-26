@@ -53,6 +53,12 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Short Description of the Feature: Better dump performance for large tables with composite primary keys.
 
 ## Category: Extensibility / Ecosystem / Tooling
+### MariaDB:
+* Title: MariaDB Foundation as Part of the MySQL Ecosystem
+* URL: N/A
+* Abstract: The short talk would focus on how MariaDB Foundation views itself as a constructive participant in the broader MySQL ecosystem, how we see interoperability and extensibility evolving, and how some MariaDB innovations may contribute useful perspectives to the broader ecosystem discussion.
+* Short Description of the Feature: 
+
 ### Oracle:
 * Title: MySQL Extensions
 * URL: N/A

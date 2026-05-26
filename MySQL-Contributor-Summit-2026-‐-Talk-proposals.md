@@ -84,10 +84,10 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Short Description of the Feature: Evaluate the future direction of MySQL network protocols, including enhancements to the Classic Protocol, the long-term role of X Protocol, improved ecosystem interoperability, connector adoption, and modernization of protocol documentation for third-party tools and implementations.
 
 ### Amazon:
-* Extensions Framework
+* Extending the MySQL Component Framework into the Query Engine
 * URL: N/A
-* Abstract: TBD
-* Short Description of the Feature: TBD
+* Abstract: MySQL's component framework has matured into the project's preferred extensibility surface — audit, keyring, validate_password, and telemetry have all migrated from plugins to components. However, the component surface does not yet reach the query engine: SQL data types, index access methods, SQL operators, and optimizer hooks remain outside the framework. This talk proposes growing the component framework into the query engine in phases — operator registry and optimizer hooks first (additive, no protocol impact), followed by type registry and index access method service. VECTOR is proposed as the first use case, requiring all three surfaces. The proposal is complementary to VillageSQL's Stable Extension API/ABI talk and builds on Oracle's existing component infrastructure rather than introducing a competing model.
+* Short Description of the Feature: Grow MySQL's component framework into the query engine by opening SQL data types, index access methods, SQL operators, and optimizer hooks as component services. VECTOR is the first use case. The goal is to make MySQL a platform where Oracle's own roadmap items — VECTOR, BOOLEAN, UUID, ARRAY — are built using the same framework available to all contributors.
 
 ## Category: Extensibility / Ecosystem / Tooling / Performance
 ### Readyset:

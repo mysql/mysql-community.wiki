@@ -60,9 +60,9 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Short Description of the Feature: 
 
 ### Oracle:
-* Title: MySQL Extensions
+* Title: Inside MySQL’s Component Framework: Building Extensible Features the MySQL Way
 * URL: N/A
-* Abstract: TBD
+* Abstract: MySQL’s component framework is one of the key foundations for extending the server functionality. This talk introduces how components are structured, how services are registered and consumed, and how component-based features fit into the MySQL server architecture.
 * Short Description of the Feature: TBD
 
 ### VillageSQL:
@@ -84,7 +84,7 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Short Description of the Feature: Evaluate the future direction of MySQL network protocols, including enhancements to the Classic Protocol, the long-term role of X Protocol, improved ecosystem interoperability, connector adoption, and modernization of protocol documentation for third-party tools and implementations.
 
 ### Amazon:
-* Title: Extensions Framework
+* Extensions Framework
 * URL: N/A
 * Abstract: TBD
 * Short Description of the Feature: TBD

@@ -28,7 +28,7 @@
 | 3:00PM-3:15PM | 102 | Toward a Stable, Versioned Extension API and ABI for MySQL | Dominic Preuss / Adam Levin (VillageSQL) | Extensibility / Ecosystem / Tooling |
 | 3:15PM-3:30PM | 102 | Inside MySQL’s Component Framework: Building Extensible Features the MySQL Way | Harin Vadodaria (Oracle) | Extensibility / Ecosystem / Tooling  |
 | 3:30PM-3:45PM | 102 | Support InnoDB-based binary log (transactional binlog stored within InnoDB) | Vinicius Grippa&Tanmay Sinha (Readyset) | Extensibility / Ecosystem / Tooling / Performance |
-| 3:45PM-4:00PM | 102 | Extensions Framework | Amazon | Extensibility / Ecosystem / Tooling |
+| 3:45PM-4:00PM | 102 | Extending the MySQL Component Framework into the Query Engine | Hugo Wen (Amazon) | Extensibility / Ecosystem / Tooling |
 | 4:00PM-4:15PM | 102 | MySQL network protocols | Daniël van Eeden (Contributor) | Extensibility / Ecosystem / Tooling |
 | 4:15PM-4:30PM | 102 | MariaDB Foundation as Part of the MySQL Ecosystem | Kaj Arno | Extensibility / Ecosystem / Tooling | 
 | 4:30PM-5:00PM | 102 | Discussion | Extensibility / Ecosystem / Tooling | Extensibility / Ecosystem / Tooling |

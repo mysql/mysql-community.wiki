@@ -30,7 +30,8 @@
 | 3:30PM-3:45PM | 102 | Support InnoDB-based binary log (transactional binlog stored within InnoDB) | Vinicius Grippa&Tanmay Sinha (Readyset) | Extensibility / Ecosystem / Tooling / Performance |
 | 3:45PM-4:00PM | 102 | Extensions Framework | Amazon | Extensibility / Ecosystem / Tooling |
 | 4:00PM-4:15PM | 102 | MySQL network protocols | Daniël van Eeden (Contributor) | Extensibility / Ecosystem / Tooling |
-| 4:15PM-5:00PM | 102 | Discussion | Extensibility / Ecosystem / Tooling | Extensibility / Ecosystem / Tooling |
+| 4:15PM-4:30PM | 102 | MariaDB Foundation as Part of the MySQL Ecosystem | Kaj Arno | Extensibility / Ecosystem / Tooling | 
+| 4:30PM-5:00PM | 102 | Discussion | Extensibility / Ecosystem / Tooling | Extensibility / Ecosystem / Tooling |
 | 5:00PM-5:30PM |  | Break |  |  |
 
 ## Breakout Room 2 (106) Agenda - PlanetMySQL, Ecosystem, Outreach, Bugs/Contribution Process, Releases, Governance, Metrics

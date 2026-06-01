@@ -32,7 +32,6 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Abstract: MySQL Workbench 10 is the all-new successor to MySQL Workbench, based on Electron and with support for MySQL 8.4 and newer. This proposal introduces updated ER-Modeling capabilities to the new MySQL Workbench.
 * Short Description of the Feature: Add visual database modeling capabilities supporting the full current MySQL feature set, improved reverse and forward engineering, synchronization, Git integration and more.
 
-## Category: Developer Experience & SQL Standards
 ### Oracle:
 * Title: Native Support for BOOLEAN, UUID, and SQL ARRAY Data Types in MySQL
 * URL: https://bugs.mysql.com/bug.php?id=120450

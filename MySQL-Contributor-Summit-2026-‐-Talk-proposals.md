@@ -1,6 +1,6 @@
 This page contains the proposal submissions received so far for the MySQL Contributor Summit. The goal is to review the proposed topics, identify possible collaboration opportunities, align related discussions, and help shape the overall structure and focus areas of the summit.
 
-## Category: AI & Cloud alignment 
+## Category: AI & Cloud 
 ### Oracle:
 * Title: Native VECTOR Store and VECTOR INDEX Support for MySQL
 * URL: https://bugs.mysql.com/bug.php?id=120425 
@@ -13,8 +13,8 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Abstract: This proposal explores adding an official MySQL-native MCP (Model Context Protocol) interface to enable secure and standardized interaction between MySQL and AI assistants or LLM-based tools. The goal is to provide safe schema discovery, metadata inspection, controlled query execution, and operational diagnostics directly through MySQL.
 * Short Description of the Feature: Introduce an optional first-party MCP interface/component for MySQL that allows AI tools to securely access schemas, metadata, read-only queries, and selected server diagnostics while leveraging native MySQL authentication, privilege enforcement, and operational visibility.
 
-## Category: Composite PK dump chunking
-### Recommended bug/feature submitted by Vinnicius G.:
+## Category: Developer / DBA Experience
+### Recommended bug/feature submitted by Sveta Smirnova:
 * Title: Improve mysqlsh util.dumpInstance() chunking for composite PRIMARY KEY tables
 * URL: https://bugs.mysql.com/bug.php?id=119222
 * Abstract: This proposal addresses inefficient chunking in mysqlsh util.dumpInstance() when dumping tables with composite PRIMARY KEYs. By using the full primary key in range conditions, dump chunks can be better balanced, improving throughput and avoiding performance degradation during dump and restore.

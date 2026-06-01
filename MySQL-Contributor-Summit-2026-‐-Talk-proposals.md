@@ -20,7 +20,6 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Abstract: This proposal addresses inefficient chunking in mysqlsh util.dumpInstance() when dumping tables with composite PRIMARY KEYs. By using the full primary key in range conditions, dump chunks can be better balanced, improving throughput and avoiding performance degradation during dump and restore.
 * Short Description of the Feature: Enhance MySQL Shell dump chunking so that tables with composite PRIMARY KEYs are chunked using the full key tuple instead of only the leading column(s). This should produce more even data distribution across chunks and improve dumping performance. The MySQL Community Developer Guide says feature requests should be filed as S4 FEATURE_REQUEST, and roadmap-aligned requests can use the ROADMAP_CANDIDATE tag; the roadmap themes include Performance and Ecosystem/tooling/connectors. For this issue, Performance is the best fit. 
 
-## Category: Developer / DBA Experience
 ### Readyset: 
 * Title: System-versioned tables for MySQL (SQL:2011 temporal tables)
 * URL: https://bugs.mysql.com/bug.php?id=120432

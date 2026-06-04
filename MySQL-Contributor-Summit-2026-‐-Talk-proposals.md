@@ -87,21 +87,19 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Abstract: MySQL's component framework has matured into the project's preferred extensibility surface — audit, keyring, validate_password, and telemetry have all migrated from plugins to components. However, the component surface does not yet reach the query engine: SQL data types, index access methods, SQL operators, and optimizer hooks remain outside the framework. This talk proposes growing the component framework into the query engine in phases — operator registry and optimizer hooks first (additive, no protocol impact), followed by type registry and index access method service. VECTOR is proposed as the first use case, requiring all three surfaces. The proposal is complementary to VillageSQL's Stable Extension API/ABI talk and builds on Oracle's existing component infrastructure rather than introducing a competing model.
 * Short Description of the Feature: Grow MySQL's component framework into the query engine by opening SQL data types, index access methods, SQL operators, and optimizer hooks as component services. VECTOR is the first use case. The goal is to make MySQL a platform where Oracle's own roadmap items — VECTOR, BOOLEAN, UUID, ARRAY — are built using the same framework available to all contributors.
 
-## Category: Extensibility / Ecosystem / Tooling / Performance
 ### Readyset:
 * Title: Support InnoDB-based binary log (transactional binlog stored within InnoDB)
 * URL: https://bugs.mysql.com/bug.php?id=120430
 * Abstract: This session proposes an InnoDB-based transactional binary log architecture for MySQL, where binlog events are stored directly within InnoDB instead of standalone files. The approach aims to simplify durability and crash recovery, reduce commit overhead by eliminating an extra fsync and two-phase commit coordination, and provide transactionally consistent binlog state for replication and CDC ecosystems, while preserving the existing replication protocol.
 * Short Description of the Feature: Move the binary log out of standalone files and into an InnoDB-managed tablespace, so that data changes and their binlog events are written within the same mini-transaction and made durable by a single redo flush. This removes one fsync from every durable commit, eliminates the two-phase commit between InnoDB redo and the binary log, simplifies crash recovery to a single redo pass, and makes binlog state transactionally consistent with the rows it describes. The replication wire protocol stays unchanged. The feature is opt-in via a new binlog_storage = FILE | INNODB setting, defaulting to FILE.
 
-## Category: Governance / Operations
+## Category: Performance & Observability
 ### Oracle:
 * Title: DDL Triggers for Schema Change Auditing and Control in MySQL
 * URL: https://bugs.mysql.com/120435
 * Abstract: This proposal introduces native DDL triggers in MySQL to allow auditing, validation, and control of schema-level changes such as CREATE, ALTER, DROP, and RENAME operations. The feature would provide administrators and application teams with built-in mechanisms for governance, compliance, operational safety, and schema change visibility.
 * Short Description of the Feature: Add support for BEFORE and AFTER DDL triggers that execute automatically on schema/object modification events, enabling native auditing of schema changes, enforcement of operational policies, and prevention of risky or unauthorized DDL operations directly within MySQL.
 
-## Category: Performance & Observability
 ### Contributor: Zhao Song:
 * Title: InnoDB B+Tree Performance Optimization, Part 1: Insert Path Improvements and Concurrent Split Handling
 * URL: https://bugs.mysql.com/bug.php?id=120434

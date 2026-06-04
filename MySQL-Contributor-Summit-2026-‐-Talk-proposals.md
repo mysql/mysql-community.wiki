@@ -136,7 +136,7 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Abstract: This proposal introduces a safe, online mechanism for retiring obsolete server UUIDs from MySQL GTID state without disrupting replication correctness or GTID-based tooling. The goal is to reduce GTID metadata bloat and operational complexity in environments where servers are frequently replaced, cloned, or decommissioned.
 * Short Description of the Feature: Add an explicit, privilege-protected, staged process for marking obsolete UUIDs for deletion, propagating that removal state through the topology, and completing removal only when it is safe. The feature should preserve replication, backup, restore, failover, and consistency semantics while allowing administrators to clean up stale GTID history.
 
-## Category: Performance & Observability (AI & Cloud)
+
 ### Amazon:
 * Title: Performance Improvements and Vector Support
 * URL: https://bugs.mysql.com/bug.php?id=120407 & https://bugs.mysql.com/bug.php?id=120408
@@ -145,7 +145,6 @@ This page contains the proposal submissions received so far for the MySQL Contri
 120407: This proposal targets three high-impact gaps in MySQL affecting performance and developer efficiency: missing RETURNING support leading to unnecessary round-trips and prolonged locking, a persistent JOIN regression linked to Adaptive Hash Index behavior, and lack of io_uring integration for modern high-throughput I/O. We outline reproducible cases, community evidence, and concrete implementation directions to address these limitations.
 120408: This proposal evaluates the current state of MySQL’s VECTOR data type in 9.7 Early Access, highlighting critical gaps that limit it to storage-only use. While basic vector storage and conversion functions are functional, the absence of distance functions, vector indexes, and similarity search prevents practical adoption. We compare MySQL with MariaDB and PostgreSQL (pgvector), outline missing capabilities, and discuss concrete steps to enable full vector search functionality.
 
-## Category: Replication performance/scalability
 * Title: InnoDB Batch Commit Support for Optimized Group Commit and Replication Apply
 * URL: https://bugs.mysql.com/120461
 * Abstract: This proposal introduces a native batch commit capability in InnoDB to allow coordinated commits of transaction groups as a single storage-engine operation. The goal is to improve source-side group commit efficiency and provide a stronger foundation for optimized replication apply on replicas.

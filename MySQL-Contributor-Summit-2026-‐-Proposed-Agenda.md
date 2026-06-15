@@ -16,7 +16,7 @@
 | 11:45AM-12:15PM |  | Break |  |  | |
 | 12:15PM-12:30PM | 104 | System-versioned tables for MySQL (SQL:2011 temporal tables) | Vinicius Grippa&Tanmay Sinha (Readyset) | Developer / DBA Experience | https://github.com/mysql/mysql-community/issues/5 |
 | 12:30PM-12:45PM | 104 | Native Support for BOOLEAN, UUID, and SQL ARRAY Data Types in MySQL | Øystein Grøvlen (Oracle) (Roy Lyseng (Oracle)) | Developer / DBA Experience | https://github.com/mysql/mysql-community/issues/12 |
-| 12:45 PM-1:00PM | 104 | Provide a better way for chunking a dump of tables with composite primary key in mydumper/mysqlshell and/or Improve mysqlsh util.dumpInstance() chunking for composite PRIMARY KEY tables | Sveta Smirnova/ Kamil Holubicki (Percona) | Developer / DBA Experience | https://github.com/mysql/mysql-community/issues/2 \
+| 12:45 PM-1:00PM | 104 | Provide a better way for chunking a dump of tables with composite primary key in mydumper/mysqlshell and/or Improve mysqlsh util.dumpInstance() chunking for composite PRIMARY KEY tables | Sveta Smirnova/ Kamil Holubicki (Percona) | Developer / DBA Experience | https://github.com/mysql/mysql-community/issues/2 |
 | 1:00PM-1:15PM | 104 | DB Modeling for MySQL Workbench 10 | Workbench team (Oracle) | Developer / DBA Experience | https://github.com/mysql/mysql-community/issues/10 |
 | 1:15PM-1:30PM | 104 | Native DATETIME WITH TIME ZONE Support in MySQL | Roy Lyseng (Oracle) | Developer / DBA Experience | https://github.com/mysql/mysql-community/issues/14 |
 | 1:30PM-2:00PM | 104 | Discussion | Developer / DBA Experience | Developer / DBA Experience | |
@@ -25,7 +25,7 @@
 ## Breakout Room 1 (102) Agenda
 | Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category | Link |
 |---|---|---|---|---|---|
-| 3:00PM-3:15PM | 102 | Toward a Stable, Versioned Extension API and ABI for MySQL | Dominic Preuss / Adam Levin (VillageSQL) | Extensibility / Ecosystem / Tooling | https://github.com/mysql/mysql-community/issues/49 \
+| 3:00PM-3:15PM | 102 | Toward a Stable, Versioned Extension API and ABI for MySQL | Dominic Preuss / Adam Levin (VillageSQL) | Extensibility / Ecosystem / Tooling | https://github.com/mysql/mysql-community/issues/49 |
 | 3:15PM-3:30PM | 102 | Inside MySQL’s Component Framework: Building Extensible Features the MySQL Way | Harin Vadodaria (Oracle) | Extensibility / Ecosystem / Tooling  | https://github.com/mysql/mysql-community/issues/20 |
 | 3:30PM-3:45PM | 102 | Support InnoDB-based binary log (transactional binlog stored within InnoDB) | Vinicius Grippa&Tanmay Sinha (Readyset) | Extensibility / Ecosystem / Tooling / Performance | https://github.com/mysql/mysql-community/issues/24 |
 | 3:45PM-4:00PM | 102 | Extending the MySQL Component Framework into the Query Engine | Hugo Wen (Amazon) | Extensibility / Ecosystem / Tooling | https://github.com/mysql/mysql-community/issues/22 |
@@ -46,14 +46,14 @@
 | 5:00PM-5:30PM |  | Break |  |  |
 
 ## Main Room 104 Agenda 
-| Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category |
-|---|---|---|---|---|
-| 3:00PM-3:15PM | 104 | Controlled Deletion of Obsolete UUIDs from GTID State | Nuno Carvalho (Oracle) | Performance & Observability |
-| 3:15PM-3:30PM | 104 |  Structured JSON Optimizer Trace for the Hypergraph Optimizer | Øystein Grøvlen (Oracle) | Performance & Observability |
-| 3:30PM-3:45PM | 104 | Built-in MySQL Health Monitor for On-Premises Deployments | Christopher Powers (Oracle) | Performance & Observability |
-| 3:45PM-4:00PM | 104 | DDL Triggers for Schema Change Auditing and Control in MySQL | Praveenkumar Hulakund (Oracle) | Governance / operations |
-| 4:00PM-4:15PM | 104 | InnoDB Batch Commit Support for Optimized Group Commit and Replication Apply | Nuno Carvalho (Oracle) | Replication performance/scalability |
-| 4:15PM-4:30PM | 104 | Next-Generation MySQL Replication Performance and Scalability Improvements | Karolina Szczepankiewicz (Oracle) | Replication performance/scalability |
-| 4:30PM-5:00PM | 104 | Discussion |  |  |
-| 5:00PM-5:30PM | tbd | Break/Presentation on Performance Benchmark to close the day | Yasufumi | Performance Benchamarks |
-| 5:30PM | 104 | Closing  |  |  |
+| Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category | Link |
+|---|---|---|---|---|---|
+| 3:00PM-3:15PM | 104 | Controlled Deletion of Obsolete UUIDs from GTID State | Nuno Carvalho (Oracle) | Performance & Observability | https://github.com/mysql/mysql-community/issues/38 |
+| 3:15PM-3:30PM | 104 |  Structured JSON Optimizer Trace for the Hypergraph Optimizer | Øystein Grøvlen (Oracle) | Performance & Observability | https://github.com/mysql/mysql-community/issues/32 |
+| 3:30PM-3:45PM | 104 | Built-in MySQL Health Monitor for On-Premises Deployments | Christopher Powers (Oracle) | Performance & Observability | https://github.com/mysql/mysql-community/issues/34 |
+| 3:45PM-4:00PM | 104 | DDL Triggers for Schema Change Auditing and Control in MySQL | Praveenkumar Hulakund (Oracle) | Governance / operations | https://github.com/mysql/mysql-community/issues/26 |
+| 4:00PM-4:15PM | 104 | InnoDB Batch Commit Support for Optimized Group Commit and Replication Apply | Nuno Carvalho (Oracle) | Replication performance/scalability | https://github.com/mysql/mysql-community/issues/44 |
+| 4:15PM-4:30PM | 104 | Next-Generation MySQL Replication Performance and Scalability Improvements | Karolina Szczepankiewicz (Oracle) | Replication performance/scalability | https://github.com/mysql/mysql-community/issues/46 |
+| 4:30PM-5:00PM | 104 | Discussion |  |  | |
+| 5:00PM-5:30PM | tbd | Break/Presentation on Performance Benchmark to close the day | Yasufumi | Performance Benchamarks | |
+| 5:30PM | 104 | Closing  |  |  | |

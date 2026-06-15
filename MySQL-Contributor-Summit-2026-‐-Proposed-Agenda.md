@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|
 | 8:00AM-9:00AM | 102 | Breakfast/Coffee |  |  | |
 | 9:00AM-9:15AM | 104 | Opening Session | Heather VanCura |  | |
-| 9:15AM-9:30AM | 104 | MyVector: Component Architecture Migration for MySQL 8.4 LTS and 9.7 LTS | Alkin Tezuysal (ACE/RS) | Extensibility / Ecosystem / Tooling | https://github.com/mysql/mysql-community/issues/18 |
+| 9:15AM-9:30AM | 104 | MyVector: Component Architecture Migration for MySQL 8.4 LTS and 9.7 LTS | Alkin Tezuysal (ACE/RS) | Extensibility / Ecosystem / Tooling | [Issue 18](https://github.com/mysql/mysql-community/issues/18) |
 | 9:30AM-9:45AM | 104 | Native VECTOR Store and VECTOR INDEX Support for MySQL | Mayank Prasad (Oracle) | AI & Cloud | https://github.com/mysql/mysql-community/issues/3 |
 | 9:45AM-10:00AM | 104 | Official MySQL-Native MCP Interface for AI Assistants and LLM Tools | Miroslav Rajcic (Oracle) | AI & Cloud | https://github.com/mysql/mysql-community/issues/4 |
 | 10:00AM-10:15AM | 104 | Performance Improvements and Vector Support | Abhinav Dhandh / Jignesh Shah (Amazon) | Performance & Observability (AI & Cloud) | https://github.com/mysql/mysql-community/issues/40 |

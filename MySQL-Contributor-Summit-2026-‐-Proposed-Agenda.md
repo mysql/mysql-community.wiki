@@ -7,7 +7,7 @@
 | 9:15AM-9:30AM | 104 | MyVector: Component Architecture Migration for MySQL 8.4 LTS and 9.7 LTS | Alkin Tezuysal (ACE/RS) | Extensibility / Ecosystem / Tooling | [Issue 18](https://github.com/mysql/mysql-community/issues/18) |
 | 9:30AM-9:45AM | 104 | Native VECTOR Store and VECTOR INDEX Support for MySQL | Mayank Prasad (Oracle) | AI & Cloud | [Issue 3](https://github.com/mysql/mysql-community/issues/3) |
 | 9:45AM-10:00AM | 104 | Official MySQL-Native MCP Interface for AI Assistants and LLM Tools | Miroslav Rajcic (Oracle) | AI & Cloud | [Issue 4](https://github.com/mysql/mysql-community/issues/4) |
-| 10:00AM-10:15AM | 104 | Performance Improvements and Vector Support | Abhinav Dhandh / Jignesh Shah (Amazon) | Performance & Observability (AI & Cloud) | [Issue 40](https://github.com/mysql/mysql-community/issues/40 |
+| 10:00AM-10:15AM | 104 | Performance Improvements and Vector Support | Abhinav Dhandh / Jignesh Shah (Amazon) | Performance & Observability (AI & Cloud) | [Issue 40](https://github.com/mysql/mysql-community/issues/40) |
 | 10:15AM-10:30AM | 104 | Discussion | AI & Cloud | AI & Cloud | |
 | 10:30AM-10:45AM | 104 | InnoDB B+Tree Performance Optimization, Part 1: Insert Path Improvements and Concurrent Split Handling | Zhao Song (Contributor) | Performance & Observability | https://github.com/mysql/mysql-community/issues/28) |
 | 10:45AM-11:00AM | 104 | Improving Hypergraph Optimizer Performance and Feature Parity | Øystein Grøvlen (Oracle) | Performance & Observability | [Issue 30](https://github.com/mysql/mysql-community/issues/30) |

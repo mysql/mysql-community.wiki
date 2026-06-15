@@ -1,6 +1,6 @@
 ## Main Room 104 Agenda
 
-| Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category |
+| Time | Room | Session / Proposal Title | Speaker(s) | Roadmap Category | Link |
 |---|---|---|---|---|
 | 8:00AM-9:00AM | 102 | Breakfast/Coffee |  |  |
 | 9:00AM-9:15AM | 104 | Opening Session | Heather VanCura |  |

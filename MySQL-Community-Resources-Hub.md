@@ -4,4 +4,4 @@ Welcome to the Community Resources Hub. This page contains presentations, refere
 
 ## MySQL 9.7
 
-* [The Next Chapter of MySQL: What's new in MySQL Community 9.7 LTS](https://github.com/user-attachments/files/29095704/Whats_new_mysql_9.7LTS_public.pptx)
+* [The Next Chapter of MySQL: What's new in MySQL Community 9.7 LTS](https://github.com/user-attachments/files/29095704/Whats_new_mysql_9.7LTS_public.pptx) - This presentation highlights what is new in MySQL Community 9.7 LTS and how it continues to evolve the Community Edition. It also touches on the broader direction for community engagement and what is coming next.

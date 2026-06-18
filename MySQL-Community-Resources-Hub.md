@@ -5,3 +5,8 @@ Welcome to the Community Resources Hub. This page contains presentations, refere
 ## MySQL 9.7
 
 * [The Next Chapter of MySQL: What's new in MySQL Community 9.7 LTS](https://github.com/user-attachments/files/29095704/Whats_new_mysql_9.7LTS_public.pptx) - This presentation highlights what is new in MySQL Community 9.7 LTS and how it continues to evolve the Community Edition. It also touches on the broader direction for community engagement and what is coming next.
+
+## General Talks
+
+* [A Day in the Life of a DBA/Developer](https://github.com/user-attachments/files/29096208/day_in_the_life_public.pptx) - This presentation gives a high-level look at the day-to-day responsibilities of a DBA and a developer, and how those roles work together across planning, testing, maintenance, and troubleshooting. It closes by emphasizing that both roles require ongoing learning and adaptation.
+

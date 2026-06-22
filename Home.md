@@ -18,6 +18,7 @@ Find community presentations and learning resources in [one place](https://githu
 ## MySQL Contributor Summit 2026
 * [Submitted proposals](https://github.com/mysql/mysql-community/wiki/MySQL-Contributor-Summit-2026-%E2%80%90-Talk-proposals)
 * [Proposed Agenda](https://github.com/mysql/mysql-community/wiki/MySQL-Contributor-Summit-2026-%E2%80%90-Proposed-Agenda)
+* [MySQL Community Breakout Room Slides](https://github.com/user-attachments/files/29209238/MySQL_Contributor_Summit_Community_Breakout.pdf)
 
 ## MySQL Community Roadmap Public discussions
 

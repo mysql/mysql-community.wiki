@@ -7,6 +7,7 @@ Here you can find content from our ACE/RS regular calls and MySQL Public Discuss
 Our goal is to make it easier to stay informed, follow ongoing discussions, and access useful resources in one place.
 
 ## General
+* [MySQL Governance Model](https://dev.mysql.com/community/governance-model/)
 * [MySQL Developer Guide](https://dev.mysql.com/community/developer-guide/)
 * [MySQL Community Roadmap Update and Invitation: MySQL Contributor Summit](https://blogs.oracle.com/mysql/mysql-community-roadmap-update-and-invitation-mysql-contributor-summit)
 * [MySQL 9.7.0 LTS Is Now Available: Expanded Community Capabilities and Dynamic Data Masking for Enterprise](https://blogs.oracle.com/mysql/mysql-9-7-0-lts-is-now-available-expanded-community-capabilities-and-dynamic-data-masking-for-enterprise)

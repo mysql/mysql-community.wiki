@@ -4,17 +4,17 @@
 * Brief welcome and introductions, including Lilly and Henrik.
 #### MySQL Community Roadmap Overview
 * Review of the MySQL Community Roadmap, current focus areas, and how community feedback is helping shape priorities.
-## GitHub Collaboration: Discussions and Issues
+#### GitHub Collaboration: Discussions and Issues
 * Update on GitHub as a central place for community engagement, including Discussions, Issues, feature requests, roadmap feedback, and contribution-related conversations.
-## Monthly Code Drops and Early Access Builds
+#### Monthly Code Drops and Early Access Builds
 * Overview of monthly code drops and Early Access availability, including how the community can test, provide feedback, and follow updates.
-## Demo / Community Wiki Update
+#### Demo / Community Wiki Update
 * Short demo or walkthrough of relevant community resources, including the MySQL Community Wiki. Mention that the Wiki should be watched for future updates, including mentor-related information.
-## Community Communications and Visibility
+#### Community Communications and Visibility
 * Update on communication channels and visibility efforts, including Planet MySQL, community metrics, and the Bug Dashboard.
-## Contributor Summit Follow-up and Next Steps
+#### Contributor Summit Follow-up and Next Steps
 * Recap of Contributor Summit follow-up, proposal tracking, and next steps. Mention the next Contributor Summit and virtual participation option.
-## MySQL RockStars and Community Recognition
+#### MySQL RockStars and Community Recognition
 * Short update on MySQL RockStars and broader community recognition.
-## Open Discussion and Q&A
+#### Open Discussion and Q&A
 * Time for community questions, feedback, and suggestions.

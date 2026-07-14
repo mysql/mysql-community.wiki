@@ -1,8 +1,21 @@
-Write this tomorrow
+## MySQL Rockstars
 
+A MySQL Rockstar award is a recognition given by the MySQL Community Team at Oracle to some members of the MySQL community who have contributed to the
+promotion of MySQL throughout the past year. Awards are usually announced and handed out to the selected recipients once or twice a year, typically adjacent to some conference or other MySQL event.
 
+The MySQL Legend title is awarded to remarkable members of the MySQL community who have made a significant and positive impact on the adoption, development and evolution of MySQL, over a long period of time. (years or decades).
 
+Note that "contributions" in this context is not restricted to contributing source code, but often will involve educational activity and advocacy, such as blogging, speaking at tech conferences...
 
+The Rockstar title is awarded only once and is acquired forever.
+
+### Nominating
+
+Anyone can nominate new Rockstars. Please send nominations by email to Henrik.Ingo@Oracle.Com. Include a short summary of reasons why you want to nominate this person as a Rockstar, or even Legend. The final selections are made by the MySQL Community team at Oracle.
+
+### Past recipients of MySQL Rockstar award
+
+TODO
 
 
 ## Oracle ACE Program

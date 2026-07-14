@@ -1,8 +1,8 @@
-### *Proposed Agenda*
+# *Proposed Agenda*
 
-## Welcome and Introductions
+#### Welcome and Introductions
 * Brief welcome and introductions, including Lilly and Henrik.
-## MySQL Community Roadmap Overview
+#### MySQL Community Roadmap Overview
 * Review of the MySQL Community Roadmap, current focus areas, and how community feedback is helping shape priorities.
 ## GitHub Collaboration: Discussions and Issues
 * Update on GitHub as a central place for community engagement, including Discussions, Issues, feature requests, roadmap feedback, and contribution-related conversations.

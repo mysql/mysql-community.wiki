@@ -1,3 +1,10 @@
+# Zoom webinar registration
+* https://oracle.zoom.us/webinar/register/WN_khcji3biT2m7myg6hDId4w
+# Time:
+* 7:00 AM PT — US Pacific Time
+* 4:00 PM CEST — Central Europe
+* 7:30 PM IST — India
+
 # *Proposed Agenda*
 
 #### Welcome and Introductions

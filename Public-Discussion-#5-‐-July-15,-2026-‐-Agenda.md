@@ -5,7 +5,7 @@
 * 4:00 PM CEST — Central Europe
 * 7:30 PM IST — India
 
-# *Proposed Agenda*
+# Proposed Agenda
 
 #### Welcome and Introductions
 * Brief welcome and introductions, including Lilly and Henrik.

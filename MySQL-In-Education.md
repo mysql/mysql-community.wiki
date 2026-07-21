@@ -1,7 +1,7 @@
 
 The MySQL Community Team actively partners with educational institutions around the world to introduce students to open source, databases, and MySQL technologies. Through guest lectures, workshops, conference presentations, and classroom sessions, we engage with high school, undergraduate, and graduate students to share practical knowledge, career insights, and hands-on experience with MySQL. This page highlights our educational outreach activities and serves as a record of talks, events, and collaborations with schools and universities.
 
-# Previous Talks
+# Talks
 
 ## What Is MySQL, and Why Should You Learn It?
 

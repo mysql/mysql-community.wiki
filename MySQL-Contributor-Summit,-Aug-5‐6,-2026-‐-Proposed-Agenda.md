@@ -9,16 +9,16 @@
 |---|---|---|---|---|---|
 | 8:30-9:00 AM | 30mins | Breakfast & Networking |  |  |  |
 | 9:00-9:25 AM | 25mins | Welcome & Summit Overview + Demo | Heather VanCura + Demo | N/A - Community / Governance |  |
-| **9:25-10:00 AM | 35mins | Discussion Block 1: AI & Cloud**|  |  |  |
+| **9:25-10:00 AM** | **35mins** | **Discussion Block 1: AI & Cloud**|  |  |  |
 | 9:25-9:45 AM | 20mins | Native VECTOR Store and VECTOR INDEX Support for MySQL<br>Vector Index in CloudSQL MySQL | Mayank Prasad (Oracle)<br>Inaam Rana (Google) | AI & Cloud | [MySQL Bug #120425](https://bugs.mysql.com/bug.php?id=120425)<br>[GitHub Issue #3](https://github.com/mysql/mysql-community/issues/3) |
 | 9:45-10:00 AM | 15mins | Design Review: AI / Vector Proposals | All | AI & Cloud |  |
-| 10:00-10:30 AM | 30mins | Discussion Block 2: Developer / DBA Experience |  |  |  |
+| **10:00-10:30 AM** | **30mins** | **Discussion Block 2: Developer / DBA Experience** |  |  |  |
 | 10:00-10:15 AM | 15mins | Supporting Unicode 17 and Future Unicode Versions in MySQL | Ryusuke Kajiyama (Oracle) | Developer / DBA Experience | [MySQL Bug #120486](https://bugs.mysql.com/bug.php?id=120486)<br>[GitHub Issue #75](https://github.com/mysql/mysql-community/issues/75) |
 | 10:15-10:30 AM | 15mins | Design Review: Developer / DBA Experience and Documentation | All | Developer / DBA Experience |  |
-| 10:30-10:45 AM | 15mins | Discussion Block 3: Performance: InnoDB and Replication |  |  |  |
+| **10:30-10:45 AM** | **15mins** | **Discussion Block 3: Performance: InnoDB and Replication** |  |  |  |
 | 10:30-10:45 AM | 15mins | Built-in MySQL Health Monitor for On-Premises Deployments | Christopher Powers (Oracle) | Performance & Observability | [MySQL Bug #120447](https://bugs.mysql.com/bug.php?id=120447)<br>[GitHub Issue #34](https://github.com/mysql/mysql-community/issues/34) |
 | 10:45-11:00 AM | 15mins | Coffee Break |  |  |  |
-| 11:00-12:15 PM | 1 hr 15 mins | Discussion Block 3: Performance: InnoDB and Replication - Cont. |  |  |  |
+| **11:00-12:15 PM** | **1 hr 15 mins** | **Discussion Block 3: Performance: InnoDB and Replication - Cont.** |  |  |  |
 | 11:00-11:15 AM | 15mins | IBD File Offline Examiner / Lunette: InnoDB Files Viewer | Jakub Łopuszański (Oracle) | Performance & Observability |  |
 | 11:15-11:30 AM | 15mins | InnoDB B+Tree Performance Optimization: Insert Path Improvements and Concurrent Split Handling | Oracle (TBD) | Performance & Observability | [MySQL Bug #120434](https://bugs.mysql.com/bug.php?id=120434)<br>[GitHub Issue #28](https://github.com/mysql/mysql-community/issues/28) |
 | 11:30-11:45 AM | 15mins | InnoDB Recovery Improvements | Inaam Rana (Google) | Performance & Observability | [MySQL Bug #106768](https://bugs.mysql.com/bug.php?id=106768)<br>[GitHub Discussion #91](https://github.com/orgs/mysql/discussions/91) |

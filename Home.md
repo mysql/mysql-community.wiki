@@ -30,10 +30,11 @@ Find community presentations and learning resources in [one place](https://githu
 # MySQL Community Roadmap Public discussions
 
 ### 5th Public Discussion Webinar, Jul 15, 2026
-* Recap - tbd
+* [Recap](https://blogs.oracle.com/mysql/summary-of-mysql-public-discussion-5-the-contributor-experience)
 * [Invitation](https://blogs.oracle.com/mysql/join-mysql-public-discussion-5-community-participation-governance-and-next-steps)
 * [Agenda](https://github.com/mysql/mysql-community/wiki/Public-Discussion-%235-%E2%80%90-July-15,-2026-%E2%80%90-Agenda)
-* Slides - TBD
+* [Slides](https://github.com/user-attachments/files/30593108/public_meeting_5_contributor_experience.pdf)
+
 
 ### 4th Public Discussion Webinar, May 21, 2026
 * [Recap](https://blogs.oracle.com/mysql/summary-of-mysql-public-discussion-4)

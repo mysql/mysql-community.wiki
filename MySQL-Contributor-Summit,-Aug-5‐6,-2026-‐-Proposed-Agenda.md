@@ -8,8 +8,8 @@
 | Time | Duration | Session / Proposal Title | Speaker(s) | Roadmap Category | Link |
 |---|---|---|---|---|---|
 | 8:30-9:00 AM | 30mins | Breakfast & Networking |  |  |  |
-| 9:00-9:25 AM | 25mins | Welcome & Summit Overview + Demo | Heather VanCura + Demo | N/A - Community / Governance |  |
-| 9:25-9:45 AM | 20mins | Native VECTOR Store and VECTOR INDEX Support for MySQL<br>Vector Index in CloudSQL MySQL | Mayank Prasad (Oracle)<br>Venkatesh Duggirala (Google) | AI & Cloud | [MySQL Bug #120425](https://bugs.mysql.com/bug.php?id=120425)<br>[GitHub Issue #3](https://github.com/mysql/mysql-community/issues/3) |
+| 9:00-9:15 AM | 15mins | Welcome & Summit Overview + Demo | Heather VanCura + Demo | N/A - Community / Governance |  |
+| 9:15-9:45 AM | 30mins | Native VECTOR Store and VECTOR INDEX Support for MySQL<br>Vector Index in CloudSQL MySQL | Mayank Prasad (Oracle)<br>Venkatesh Duggirala (Google) | AI & Cloud | [MySQL Bug #120425](https://bugs.mysql.com/bug.php?id=120425)<br>[GitHub Issue #3](https://github.com/mysql/mysql-community/issues/3) |
 | 9:45-10:00 AM | 15mins | Design Review: AI / Vector Proposals | All | AI & Cloud |  |
 | 10:00-10:15 AM | 15mins | Supporting Unicode 17 and Future Unicode Versions in MySQL | Ryusuke Kajiyama (Oracle) | Developer / DBA Experience | [MySQL Bug #120486](https://bugs.mysql.com/bug.php?id=120486)<br>[GitHub Issue #75](https://github.com/mysql/mysql-community/issues/75) |
 | 10:15-10:30 AM | 15mins | Design Review: Developer / DBA Experience and Documentation | All | Developer / DBA Experience |  |
@@ -40,8 +40,8 @@
 | 10:15-10:30 AM | 15mins | TidesDB as a MySQL Storage Engine | Alex Padula (TidesDB) | Extensibility / Ecosystem | [GitHub Issue #82](https://github.com/mysql/mysql-community/issues/82) |
 | 10:30-10:45 AM | 15mins | Support DuckDB as a Columnar Storage Engine in MySQL | Zongzhi Chen (Alibaba) | Extensibility / Ecosystem | [GitHub Issue #76](https://github.com/mysql/mysql-community/issues/76) |
 | 10:45-11:00 AM | 15mins | Design Review: Extensibility and Storage Engine Discussion | All | Extensibility / Ecosystem |  |
-| 11:00-11:15 AM | 15mins | Coffee Break |  |  |  |
-| 11:15-11:30 AM | 15mins | Relicense the MySQL Reference Manual under a Free License | Dominic Preuss & Kat Cosgrove (VillageSQL) | Developer / DBA Experience | [GitHub Issue #74](https://github.com/mysql/mysql-community/issues/74) |
+| 11:00-11:15 AM | 15mins | Relicense the MySQL Reference Manual under a Free License | Dominic Preuss & Kat Cosgrove (VillageSQL) | Developer / DBA Experience | [GitHub Issue #74](https://github.com/mysql/mysql-community/issues/74) |
+| 11:15-11:30 AM | 15mins | Coffee Break |  |  |  |
 | 11:30-1:00 PM | 1 hr 15 mins | Community & Governance Update | Heather VanCura / Lilly Berry / Scott Stroz / Henrik Ingo | N/A - Community / Governance |  |
 | 1:00-1:15 PM | 15mins | Summit Wrap-up and any action items/open questions | Heather VanCura | N/A - Community / Governance |  |
 | 1:15-2:15 PM | 1hr | Lunch |  |  |  |

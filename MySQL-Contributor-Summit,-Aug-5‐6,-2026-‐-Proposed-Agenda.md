@@ -9,7 +9,7 @@
 |---|---|---|---|---|---|
 | 8:30-9:00 AM | 30mins | Breakfast & Networking |  |  |  |
 | 9:00-9:25 AM | 25mins | Welcome & Summit Overview + Demo | Heather VanCura + Demo | N/A - Community / Governance |  |
-| 9:25-10:00 AM | 35mins | Discussion Block 1: AI & Cloud |  |  |  |
+| **9:25-10:00 AM | 35mins | Discussion Block 1: AI & Cloud**|  |  |  |
 | 9:25-9:45 AM | 20mins | Native VECTOR Store and VECTOR INDEX Support for MySQL<br>Vector Index in CloudSQL MySQL | Mayank Prasad (Oracle)<br>Inaam Rana (Google) | AI & Cloud | [MySQL Bug #120425](https://bugs.mysql.com/bug.php?id=120425)<br>[GitHub Issue #3](https://github.com/mysql/mysql-community/issues/3) |
 | 9:45-10:00 AM | 15mins | Design Review: AI / Vector Proposals | All | AI & Cloud |  |
 | 10:00-10:30 AM | 30mins | Discussion Block 2: Developer / DBA Experience |  |  |  |

@@ -2,6 +2,7 @@
 
 - **Location:** Oracle Broomfield, 500 Eldorado Blvd., Broomfield, CO 80021
 - **Room:** 2103
+- **Time zone:** Denver local time, MDT (UTC−6)
 
 ### Aug 5, 2026
 

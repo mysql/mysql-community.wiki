@@ -44,7 +44,7 @@
 | **11:00-11:15 AM** | 17:00-17:15 UTC | 15mins | Design Review: Extensibility and Storage Engine Discussion | All | Extensibility / Ecosystem |  |
 | **11:15-11:30 AM** | 17:15-17:30 UTC | 15mins | Relicense the MySQL Reference Manual under a Free License | Dominic Preuss & Kat Cosgrove (VillageSQL) | Developer / DBA Experience | [GitHub Issue #74](https://github.com/mysql/mysql-community/issues/74) |
 | **11:30-11:45 AM** | 17:30-17:45 UTC | 15mins | Coffee Break |  |  |  |
-| **11:45-1:00 PM** | 17:45-19:00 UTC | 1 hr 15 mins | Community & Governance Update | Heather VanCura / Lilly Berry / Scott Stroz / Henrik Ingo | N/A - Community / Governance |  |
+| **11:45 AM -1:00 PM** | 17:45-19:00 UTC | 1 hr 15 mins | Community & Governance Update | Heather VanCura / Lilly Berry / Scott Stroz / Henrik Ingo | N/A - Community / Governance |  |
 | **1:00-1:30 PM** | 19:00-19:30 UTC | 30mins | Summit Wrap-up and any action items/open questions | Heather VanCura | N/A - Community / Governance |  |
 | **1:30-2:30 PM** | 19:30-20:30 UTC | 1hr | Lunch |  |  |  |
 | **2:30 PM** | 20:30 UTC |  | End of Summit |  |  |  |

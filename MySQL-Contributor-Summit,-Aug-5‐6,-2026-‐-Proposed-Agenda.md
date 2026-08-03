@@ -22,7 +22,7 @@
 | **11:45-12:00 PM** | 17:45-18:00 UTC | 15mins | Make InnoDB Bulk Load Available in MySQL Community Edition | Annamalai Gurusami & Niksa Skeledzija (Oracle) | Performance & Observability | [MySQL bug #94](https://github.com/mysql/mysql-community/issues/94) |
 | **12:00-12:15 PM** | 18:00-18:15 UTC | 15mins | Design Review: Performance: InnoDB, Recovery, and Bulk Load Proposals | All | Performance & Observability |  |
 | **12:15-12:30 PM** | 18:15-18:30 UTC | 15mins | Short Break |  |  |  |
-|| **12:30-12:50 PM** | 18:30-18:50 UTC | 20mins | Optimized Binlog Handling of Large Transactions: Constant-Time Binlog | Omar Farhat (AWS) | Performance & Observability | [GitHub Issue #683](https://github.com/mysql/mysql-server/issues/683) |
+| **12:30-12:50 PM** | 18:30-18:50 UTC | 20mins | Optimized Binlog Handling of Large Transactions: Constant-Time Binlog | Omar Farhat (AWS) | Performance & Observability | [GitHub Issue #683](https://github.com/mysql/mysql-server/issues/683) |
 | **12:50-1:05 PM** | 18:50-19:05 UTC | 15mins | In-Memory Relaylog for Replication: Improved Replication Performance | Omar Farhat (AWS) | Performance & Observability | [GitHub Issue #684](https://github.com/mysql/mysql-server/issues/684) |
 | **1:05-1:45 PM** | 19:05-19:45 UTC | 40mins | Design Review: Performance part 2: InnoDB, Recovery, and Bulk Load Proposals | All | Performance & Observability |  |
 | **1:45-2:45 PM** | 19:45-20:45 UTC | 1hr | Lunch |  |  |  |

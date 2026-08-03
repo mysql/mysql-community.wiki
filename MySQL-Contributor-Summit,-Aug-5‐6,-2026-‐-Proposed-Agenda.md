@@ -34,7 +34,7 @@
 |---|---|---|---|---|---|---|
 | **8:30-9:00 AM** | 14:30-15:00 UTC | 30mins | Breakfast & Networking |  |  |  |
 | **9:00-9:15 AM** | 15:00-15:15 UTC | 15mins | Day 1 Recap | Heather VanCura | N/A - Community / Governance |  |
-| **9:15-9:30 AM** | 15:15-15:30 UTC | 15mins | Binlog Commit Optimization for Large Transactions and NET::buff Memory Optimization | Libing Song (Alibaba) | Performance & Observability | [GitHub Issue #78](https://github.com/mysql/mysql-community/issues/78)<br>[MySQL Bug #108912](https://bugs.mysql.com/bug.php?id=108912) |
+| **9:15-9:30 AM** | 15:15-15:30 UTC | 15mins | Binlog Commit Optimization for Large Transactions and NET::buff Memory Optimization | Libing Song (Alibaba) | Performance & Observability | [GitHub Issue #78](https://github.com/mysql/mysql-community/issues/78)<br>[MySQL Bug #108912](https://bugs.mysql.com/bug.php?id=108912)<br> [GitHub Issue #77](https://github.com/mysql/mysql-community/issues/77)<br>[MySQL Bug #24](https://github.com/mysql/mysql-community/issues/24) |
 | **9:30-9:45 AM** | 15:30-15:45 UTC | 15mins | Design Review: Performance part 3: Replication and Binlog Proposals | All | Performance & Observability |  |
 | **9:45-10:00 AM** | 15:45-16:00 UTC | 15mins | MySQL User Defined Type Project | Marc Alff (Oracle) | Extensibility / Ecosystem | [GitHub Issue #674](https://github.com/mysql/mysql-server/issues/674) |
 | **10:00-10:15 AM** | 16:00-16:15 UTC | 15mins | Pluggable Table Functions: A Component Service for User-Defined Set-Returning Functions in MySQL | Kaiwang Chen (Tencent) | Extensibility / Ecosystem | [MySQL Bug #120978](https://bugs.mysql.com/bug.php?id=120978)<br>[GitHub Issue #92](https://github.com/mysql/mysql-community/issues/92) |

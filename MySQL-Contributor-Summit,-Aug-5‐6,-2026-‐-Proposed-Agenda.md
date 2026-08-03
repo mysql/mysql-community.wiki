@@ -6,7 +6,7 @@
 
 ### Aug 5, 2026
 
-| Time | UTC Time | Duration | Session / Proposal Title | Speaker(s) | Roadmap Category | Link |
+| MDT Time | UTC Time | Duration | Session / Proposal Title | Speaker(s) | Roadmap Category | Link |
 |---|---|---|---|---|---|---|
 | 8:30-9:00 AM | 14:30-15:00 UTC | 30mins | Breakfast & Networking |  |  |  |
 | 9:00-9:15 AM | 15:00-15:15 UTC | 15mins | Welcome & Summit Overview + Demo | Heather VanCura + Demo | N/A - Community / Governance |  |

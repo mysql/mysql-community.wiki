@@ -4,7 +4,7 @@
 - **Room:** 2103
 - **Time zone:** Denver local time, MDT (UTC−6)
 
-### Aug 5, 2026
+### Day 1, Aug 5, 2026
 
 | MDT Time | UTC Time | Duration | Session / Proposal Title | Speaker(s) | Roadmap Category | Link |
 |---|---|---|---|---|---|---|
@@ -28,7 +28,7 @@
 | **1:45-2:45 PM** | 19:45-20:45 UTC | 1hr | Lunch |  |  |  |
 | **2:45 PM** | 20:45 UTC |  | End of Day 1 |  |  |  |
 
-### Aug 6, 2026
+### Day 2, Aug 6, 2026
 
 | MDT Time | UTC Time | Duration | Session / Proposal Title | Speaker(s) | Roadmap Category | Link |
 |---|---|---|---|---|---|---|
@@ -37,13 +37,14 @@
 | **9:15-9:30 AM** | 15:15-15:30 UTC | 15mins | Binlog Commit Optimization for Large Transactions and NET::buff Memory Optimization | Libing Song (Alibaba) | Performance & Observability | [GitHub Issue #78](https://github.com/mysql/mysql-community/issues/78)<br>[MySQL Bug #108912](https://bugs.mysql.com/bug.php?id=108912)<br> [GitHub Issue #77](https://github.com/mysql/mysql-community/issues/77)<br>[MySQL Bug #24](https://github.com/mysql/mysql-community/issues/24) |
 | **9:30-9:45 AM** | 15:30-15:45 UTC | 15mins | Design Review: Performance part 3: Replication and Binlog Proposals | All | Performance & Observability |  |
 | **9:45-10:00 AM** | 15:45-16:00 UTC | 15mins | MySQL User Defined Type Project | Marc Alff (Oracle) | Extensibility / Ecosystem | [GitHub Issue #674](https://github.com/mysql/mysql-server/issues/674) |
-| **10:00-10:15 AM** | 16:00-16:15 UTC | 15mins | Pluggable Table Functions: A Component Service for User-Defined Set-Returning Functions in MySQL | Kaiwang Chen (Tencent) | Extensibility / Ecosystem | [MySQL Bug #120978](https://bugs.mysql.com/bug.php?id=120978)<br>[GitHub Issue #92](https://github.com/mysql/mysql-community/issues/92) |
-| **10:15-10:30 AM** | 16:15-16:30 UTC | 15mins | TidesDB as a MySQL Storage Engine | Alex Padula (TidesDB) | Extensibility / Ecosystem | [GitHub Issue #82](https://github.com/mysql/mysql-community/issues/82) |
-| **10:30-10:45 AM** | 16:30-16:45 UTC | 15mins | Support DuckDB as a Columnar Storage Engine in MySQL | Zongzhi Chen (Alibaba) | Extensibility / Ecosystem | [GitHub Issue #76](https://github.com/mysql/mysql-community/issues/76) |
-| **10:45-11:00 AM** | 16:45-17:00 UTC | 15mins | Design Review: Extensibility and Storage Engine Discussion | All | Extensibility / Ecosystem |  |
-| **11:00-11:15 AM** | 17:00-17:15 UTC | 15mins | Relicense the MySQL Reference Manual under a Free License | Dominic Preuss & Kat Cosgrove (VillageSQL) | Developer / DBA Experience | [GitHub Issue #74](https://github.com/mysql/mysql-community/issues/74) |
-| **11:15-11:30 AM** | 17:15-17:30 UTC | 15mins | Coffee Break |  |  |  |
-| **11:30-1:00 PM** | 17:30-19:00 UTC | 1 hr 15 mins | Community & Governance Update | Heather VanCura / Lilly Berry / Scott Stroz / Henrik Ingo | N/A - Community / Governance |  |
-| **1:00-1:15 PM** | 19:00-19:15 UTC | 15mins | Summit Wrap-up and any action items/open questions | Heather VanCura | N/A - Community / Governance |  |
-| **1:15-2:15 PM** | 19:15-20:15 UTC | 1hr | Lunch |  |  |  |
-| **2:15 PM** | 20:15 UTC |  | End of Summit |  |  |  |
+| **10:00-10:15 AM** | 16:00-16:15 UTC | 15mins | Design Review: Extensibility | All | Extensibility / Ecosystem | | 
+| **10:15-10:30 AM** | 16:15-16:30 UTC | 15mins | Pluggable Table Functions: A Component Service for User-Defined Set-Returning Functions in MySQL | Kaiwang Chen (Tencent) | Extensibility / Ecosystem | [MySQL Bug #120978](https://bugs.mysql.com/bug.php?id=120978)<br>[GitHub Issue #92](https://github.com/mysql/mysql-community/issues/92) |
+| **10:30-10:45 AM** | 16:30-16:45 UTC | 15mins | TidesDB as a MySQL Storage Engine | Alex Padula (TidesDB) | Extensibility / Ecosystem | [GitHub Issue #82](https://github.com/mysql/mysql-community/issues/82) |
+| **10:45-11:00 AM** | 16:45-17:00 UTC | 15mins | Support DuckDB as a Columnar Storage Engine in MySQL | Zongzhi Chen (Alibaba) | Extensibility / Ecosystem | [GitHub Issue #76](https://github.com/mysql/mysql-community/issues/76) |
+| **11:00-11:15 AM** | 17:00-17:15 UTC | 15mins | Design Review: Extensibility and Storage Engine Discussion | All | Extensibility / Ecosystem |  |
+| **11:15-11:30 AM** | 17:15-17:30 UTC | 15mins | Relicense the MySQL Reference Manual under a Free License | Dominic Preuss & Kat Cosgrove (VillageSQL) | Developer / DBA Experience | [GitHub Issue #74](https://github.com/mysql/mysql-community/issues/74) |
+| **11:30-11:45 AM** | 17:30-17:45 UTC | 15mins | Coffee Break |  |  |  |
+| **11:45-1:00 PM** | 17:45-19:00 UTC | 1 hr 15 mins | Community & Governance Update | Heather VanCura / Lilly Berry / Scott Stroz / Henrik Ingo | N/A - Community / Governance |  |
+| **1:00-1:30 PM** | 19:00-19:30 UTC | 30mins | Summit Wrap-up and any action items/open questions | Heather VanCura | N/A - Community / Governance |  |
+| **1:30-2:30 PM** | 19:30-20:30 UTC | 1hr | Lunch |  |  |  |
+| **2:30 PM** | 20:30 UTC |  | End of Summit |  |  |  |

@@ -18,7 +18,7 @@
 | 11:00-11:15 AM | 15mins | IBD File Offline Examiner / Lunette: InnoDB Files Viewer | Jakub Łopuszański (Oracle) | Performance & Observability |  |
 | 11:15-11:30 AM | 15mins | InnoDB B+Tree Performance Optimization: Insert Path Improvements and Concurrent Split Handling | Oracle (TBD) | Performance & Observability | [MySQL Bug #120434](https://bugs.mysql.com/bug.php?id=120434)<br>[GitHub Issue #28](https://github.com/mysql/mysql-community/issues/28) |
 | 11:30-11:45 AM | 15mins | InnoDB Recovery Improvements | Inaam Rana (Google) | Performance & Observability | [MySQL Bug #106768](https://bugs.mysql.com/bug.php?id=106768)<br>[GitHub Discussion #91](https://github.com/orgs/mysql/discussions/91) |
-| 11:45-12:00 PM | 15mins | Make InnoDB Bulk Load Available in MySQL Community Edition | Annamalai Gurusami & Niksa Skeledzija (Oracle) | Performance & Observability |  |
+| 11:45-12:00 PM | 15mins | Make InnoDB Bulk Load Available in MySQL Community Edition | Annamalai Gurusami & Niksa Skeledzija (Oracle) | Performance & Observability | [MySQL bug #94](https://github.com/mysql/mysql-community/issues/94) |
 | 12:00-12:15 PM | 15mins | Design Review: Performance: InnoDB, Recovery, and Bulk Load Proposals | All | Performance & Observability |  |
 | 12:15-12:30 PM | 15mins | Short Break |  |  |  |
 | 12:30-1:15 PM | 45mins | Optimized Binlog Handling of Large Transactions: Constant-Time Binlog | Omar Farhat (AWS) | Performance & Observability | [GitHub Issue #683](https://github.com/mysql/mysql-server/issues/683) |

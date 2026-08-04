@@ -24,7 +24,7 @@
 | **12:15-12:30 PM** | 18:15-18:30 UTC | 15mins | Short Break |  |  |  |
 | **12:30-12:50 PM** | 18:30-18:50 UTC | 20mins | Optimized Binlog Handling of Large Transactions: Constant-Time Binlog | Omar Farhat (AWS) | Performance & Observability | [GitHub Issue #683](https://github.com/mysql/mysql-server/issues/683) |
 | **12:50-1:05 PM** | 18:50-19:05 UTC | 15mins | In-Memory Relaylog for Replication: Improved Replication Performance | Omar Farhat (AWS) | Performance & Observability | [GitHub Issue #684](https://github.com/mysql/mysql-server/issues/684) |
-| **1:05-1:45 PM** | 19:05-19:45 UTC | 40mins | Design Review: Performance part 2: InnoDB, Recovery, and Bulk Load Proposals | All | Performance & Observability |  |
+| **1:05-1:45 PM** | 19:05-19:45 UTC | 40mins | Design Review: Performance part 2: Binlog, Replication, and Bulk Load Proposals | All | Performance & Observability |  |
 | **1:45-2:45 PM** | 19:45-20:45 UTC | 1hr | Lunch |  |  |  |
 | **2:45 PM** | 20:45 UTC |  | End of Day 1 |  |  |  |
 

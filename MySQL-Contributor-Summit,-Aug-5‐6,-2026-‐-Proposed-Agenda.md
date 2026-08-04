@@ -9,7 +9,7 @@
 | MDT Time | UTC Time | Duration | Session / Proposal Title | Speaker(s) | Roadmap Category | Link |
 |---|---|---|---|---|---|---|
 | **8:30-9:00 AM** | 14:30-15:00 UTC | 30mins | Breakfast & Networking |  |  |  |
-| **9:00-9:15 AM** | 15:00-15:15 UTC | 15mins | Welcome & Summit Overview + Demo | Heather VanCura + Demo | N/A - Community / Governance |  |
+| **9:00-9:15 AM** | 15:00-15:15 UTC | 15mins | Welcome & Summit Overview | Heather VanCura | N/A - Community / Governance |  |
 | **9:15-9:45 AM** | 15:15-15:45 UTC | 30mins | Native VECTOR Store and VECTOR INDEX Support for MySQL<br>Vector Index in CloudSQL MySQL | Mayank Prasad (Oracle)<br>Venkatesh Duggirala (Google) | AI & Cloud | [MySQL Bug #120425](https://bugs.mysql.com/bug.php?id=120425)<br>[GitHub Issue #3](https://github.com/mysql/mysql-community/issues/3) |
 | **9:45-10:00 AM** | 15:45-16:00 UTC | 15mins | Design Review: AI / Vector Proposals | All | AI & Cloud |  |
 | **10:00-10:15 AM** | 16:00-16:15 UTC | 15mins | Supporting Unicode 17 and Future Unicode Versions in MySQL | Ryusuke Kajiyama (Oracle) | Developer / DBA Experience | [MySQL Bug #120486](https://bugs.mysql.com/bug.php?id=120486)<br>[GitHub Issue #75](https://github.com/mysql/mysql-community/issues/75) |

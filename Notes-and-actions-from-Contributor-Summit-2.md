@@ -13,3 +13,4 @@ Actions
   * issue https://github.com/mysql/mysql-community/issues/112
 * Scott: Continue developing metrics about the project (Henrik could help, overlaps with 1st point)
 * Henrik, Seema: Continue evolving the github workflow and tooling, in particular how o write and review worklog designs.
+* We saved the chat from the summit, should we publish it somewhere?

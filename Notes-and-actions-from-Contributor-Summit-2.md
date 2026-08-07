@@ -11,4 +11,5 @@ Actions
   * In the mean time, use community slack, standardize on rooms.
 * Henrik: Update Developer and Contributor Guides. Should reflect phase 2 flow of patches. Consider moving them to this wiki. 
   * issue https://github.com/mysql/mysql-community/issues/112
-* Scott: Continue developing metrics about the project
+* Scott: Continue developing metrics about the project (Henrik could help, overlaps with 1st point)
+* Henrik, Seema: Continue evolving the github workflow and tooling, in particular how o write and review worklog designs.

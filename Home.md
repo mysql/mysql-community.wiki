@@ -22,6 +22,8 @@ Find community presentations and learning resources in [one place](https://githu
 * [Submitted proposals](https://github.com/mysql/mysql-community/wiki/MySQL-Contributor-Summit%E2%80%90Second-Edition-%E2%80%90-Talk-proposals)
 * [Proposed Agenda](https://github.com/mysql/mysql-community/wiki/MySQL-Contributor-Summit,-Aug-5%E2%80%906,-2026-%E2%80%90-Proposed-Agenda)
 * [[Notes and actions from Contributor Summit 2]]
+* [MySQL Community Update Slides](https://github.com/user-attachments/files/30909949/August_MySQL_Contributor_Summit_Community.pdf)
+
 
 ### MySQL Contributor Summit - May 26, 2026
 * [Submitted proposals](https://github.com/mysql/mysql-community/wiki/MySQL-Contributor-Summit-2026-%E2%80%90-Talk-proposals)

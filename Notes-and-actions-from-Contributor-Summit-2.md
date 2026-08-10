@@ -7,7 +7,7 @@ Actions
 
 * Henrik to establish a weekly newsletter (possibly AI generated?) highlighting the most active proposals or projects and links to where to find them
   * Distribution at least: Community Slack, create new channel, Linkedin group. (How about: A blog? mailing list?)
-* Lizzy: Consider creating a good old mailing list for general project discussion
+* Lilly: Consider creating a good old mailing list for general project discussion
   * In the mean time, use community slack, standardize on rooms.
 * Henrik: Update Developer and Contributor Guides. Should reflect phase 2 flow of patches. Consider moving them to this wiki. 
   * issue https://github.com/mysql/mysql-community/issues/112

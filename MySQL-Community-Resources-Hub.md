@@ -18,3 +18,4 @@ Welcome to the Community Resources Hub. This page contains presentations, refere
 
 [mysql-shell-upgrade-checker-guide.pdf](https://github.com/user-attachments/files/31228213/mysql-shell-upgrade-checker-guide.pdf)
 
+[mysql-enterprise-download-guide-workshop.pdf](https://github.com/user-attachments/files/31228810/mysql-enterprise-download-guide-workshop.pdf)

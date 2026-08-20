@@ -6,10 +6,10 @@ MySQL Community Public Discussions are open conversations about the MySQL roadma
 
 ### July 15 — 5th Public Discussion
 
-- [Recap]
-- [Invitation]
-- [[Agenda|Public Discussion #5 - July 15, 2026 - Agenda]]
-- [Slides]
+- [Recap](https://blogs.oracle.com/mysql/summary-of-mysql-public-discussion-5-the-contributor-experience)
+- [Invitation](https://blogs.oracle.com/mysql/join-mysql-public-discussion-5-community-participation-governance-and-next-steps)
+- [Agenda](https://github.com/mysql/mysql-community/wiki/Public-Discussion-%235-%E2%80%90-July-15,-2026-%E2%80%90-Agenda)
+- [Slides](https://github.com/user-attachments/files/30593108/public_meeting_5_contributor_experience.pdf)
 
 ### May 21 — 4th Public Discussion
 

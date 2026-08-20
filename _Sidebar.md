@@ -18,5 +18,3 @@
 ### Resources
 - [[MySQL Community Resources Hub]]
   - [[Presentations]]
-  - HeatWave
-  - Enterprise

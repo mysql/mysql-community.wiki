@@ -26,5 +26,5 @@ Welcome to the **MySQL Community Wiki**. This is a central place to learn about 
 
 ## Recent
 
-- ** Latest Contributor Summit:** MySQL Contributor Summit — August 5–6, 2026
-- ** Latest Public Discussion:** 5th MySQL Community Roadmap Public Discussion — July 15, 2026
+- **Latest Contributor Summit:** [MySQL Contributor Summit — August 5–6, 2026](https://github.com/mysql/mysql-community/wiki/Contributor-Summits)
+- **Latest Public Discussion:** [5th MySQL Community Public Discussion — July 15, 2026](https://github.com/mysql/mysql-community/wiki/Public-Discussions)

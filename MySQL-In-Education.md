@@ -1,5 +1,3 @@
-# MySQL in Education
-
 ## 📑 Table of Contents
 
 - [✨ Introduction](#-introduction)

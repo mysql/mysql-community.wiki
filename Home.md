@@ -24,7 +24,6 @@ Welcome to the **MySQL Community Wiki**. This is a central place to learn about 
 Advocacy, Developer Relations...
 
 - [MySQL Governance Model](https://dev.mysql.com/community/governance-model/)
-- [MySQL Developer Guide](https://dev.mysql.com/community/developer-guide/)
 - [[MySQL Rockstars and Oracle ACEs]]
 - [[MySQL In Education]]
 

@@ -2,20 +2,33 @@
 
 Welcome to the **MySQL Community Wiki**. This is a central place to learn about the MySQL community, find ways to contribute, participate in roadmap discussions, follow community events, and access shared resources and materials.
 
-## Community
+## MySQL Development
+
+### Documentation (authoritative)
+
+- [MySQL Governance Model](https://dev.mysql.com/community/governance-model/)
+- [Contributing to MySQL](https://dev.mysql.com/community/contributing/)
+- [MySQL Developer Guide](https://dev.mysql.com/community/developer-guide/)
+    - As we transition MySQL development fully into the open, the process is rapidly evolving and so is the related guidance. The following wiki pages are to be considered an integral part of the Developer Guide (except if labeled Draft or Proposal or similar). We use the wiki for guides that are expected to still change in the near future, or for some other reason cannot yet be published in their final location and form.
+    - [[Proposal Design and Implementation using a single Pull Request]]
+
+
+### Planning and discussion
+
+- [Community Roadmap](https://blogs.oracle.com/mysql/mysql-community-roadmap-update-and-invitation-mysql-contributor-summit)
+- [GitHub Discussions](https://github.com/mysql/mysql-community/discussions)
+- [GitHub Issues](https://github.com/mysql/mysql-community/issues)
+
+## MySQL Community
+
+Advocacy, Developer Relations...
 
 - [MySQL Governance Model](https://dev.mysql.com/community/governance-model/)
 - [MySQL Developer Guide](https://dev.mysql.com/community/developer-guide/)
 - [[MySQL Rockstars and Oracle ACEs]]
 - [[MySQL In Education]]
 
-## Roadmap & Contributing
-
-- [Community Roadmap](https://blogs.oracle.com/mysql/mysql-community-roadmap-update-and-invitation-mysql-contributor-summit)
-- [GitHub Discussions](https://github.com/mysql/mysql-community/discussions)
-- [GitHub Issues](https://github.com/mysql/mysql-community/issues)
-
-## Events
+### Events
 
 - [[Public Discussions]]
 - [[Contributor Summits]]

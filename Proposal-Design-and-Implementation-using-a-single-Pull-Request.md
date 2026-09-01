@@ -70,7 +70,7 @@ If a design covers several GitHub Issues, one should be identified as the primar
 ## Design-review workflow
 
 1. One or more GitHub Issues are created for the feature or project.
-2. The designer creates a branch containing the initial design specification under design/<module>/.
+2. The designer creates a branch containing the initial design specification under `design/<module>/`.
 3. The designer opens a pull request and requests review from the relevant design reviewers.
 4. The pull-request description links to the corresponding Issues and design specification:
 

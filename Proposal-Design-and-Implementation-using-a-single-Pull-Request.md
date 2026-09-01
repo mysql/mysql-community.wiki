@@ -79,7 +79,7 @@ If a design covers several GitHub Issues, one should be identified as the primar
 
 - Primary issue: #12345
 - Related issues: #12346, #12347
-- Design: `design/optimizer/12345-hash-join-spill-to-disk.md`
+- Design: design/optimizer/12345-hash-join-spill-to-disk.md
 ```
 
 5. The author adds a reference to the design-review pull request in each corresponding GitHub Issue:

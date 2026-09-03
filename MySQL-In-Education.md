@@ -64,8 +64,10 @@ This introductory presentation explains what MySQL is, how open-source relationa
 
 **Resources:** [Slides](https://github.com/user-attachments/files/31800539/why_mysql.pptx)
 
-### University of Lille
-**Presentation:** A Day in the Life of a DBA
+### A Day in the Life of a DBA
+**Presented at:** 
+
+- University of Lille
 
 **Presenter:** Frédéric Descamps  
 

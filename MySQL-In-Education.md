@@ -39,6 +39,15 @@ This wiki helps educators, students, and MySQL community members connect databas
 
 ## 📰 Presentations and School Visits
 
+### Johns Hopkins University, Tennessee State University, University of Maryland - Baltimore County,  Mesa Community College, and Wake Tech Community College
+**Presentation:** A Day in the Life of a DBA/Developer
+
+**Presenter:** Scott Stroz  
+
+This presentation explores the day-to-day responsibilities of both database administrators and developers, from disaster recovery, security, and database maintenance to requirements gathering, testing, and writing code. It highlights how the two roles collaborate to design reliable systems, resolve issues, and build successful software.
+
+**Resources:** [Slides](https://github.com/user-attachments/files/29096208/day_in_the_life_public.pptx)
+
 ### National University of Singapore/Singapore University of Technology and Design
 **Presentation:** What is MySQL and Why Should You Learn It?
 

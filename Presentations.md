@@ -17,7 +17,8 @@ An overview of new features and improvements in MySQL Community 9.7 LTS.
 
 An introduction to the work of database administrators and developers, suitable for students and others interested in careers working with MySQL.
 
-[View presentation]
+[View presentation](https://github.com/user-attachments/files/31800209/day_in_the_life_public.pptx)
+
 
 ---
 

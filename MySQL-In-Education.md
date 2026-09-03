@@ -53,6 +53,17 @@ This presentation explores the day-to-day responsibilities of both database admi
 
 **Resources:** [Slides](https://github.com/user-attachments/files/29096208/day_in_the_life_public.pptx)
 
+### Talk Nerdy to Me - Building Your First MCP Server
+**Presented at:** 
+- Tennessee Tech University
+
+**Presenter:** Scott Stroz  
+
+This hands-on session introduces the Model Context Protocol (MCP) and walks through building a first TypeScript server that connects an AI client to MySQL. Attendees learn how to define tools, resources, and prompts; validate queries; test the server; and connect it to Claude Code.
+
+**Resources:** [Slides](https://github.com/user-attachments/files/31801633/talk_nerdy.pptx)
+
+
 ### What is MySQL and Why Should You Learn It?
 **Presented at:** 
 - National University of Singapore

@@ -37,19 +37,17 @@ This wiki helps educators, students, and MySQL community members connect databas
 - 💡 Highlight career paths that use database and data skills.
 - 🌱 Encourage students to participate in the open-source community.
 
-## 📰 Talks and Events
+## Presentations and school visits
 
-### What Is MySQL, and Why Should You Learn It?
+### National University of Singapore
+**Presentation:** What is MySQL and Why Should You Learn It?
+**Presenter:** Heather VanCura  
 
-This session introduces students to MySQL, the world's most popular open-source relational database, and explores its role in powering many of the internet's largest applications. The presentation covers the fundamentals of relational databases, how MySQL solves real-world software-development challenges, and why database skills are valuable across careers in software engineering, data engineering, and cloud computing.
+This introductory presentation explains what MySQL is, how open-source relational databases are used, and why MySQL is widely adopted across web, analytics, and machine-learning workloads. It also highlights career opportunities and learning resources for students who want to begin using MySQL.
 
-Students also learn about the MySQL open-source community, educational resources, and career opportunities available to those who develop database expertise. The event can be co-hosted with a complementary industry presentation on modern database architectures using object storage, giving attendees both foundational database knowledge and insight into emerging data technologies.
+**Resources:** [Slides](https://github.com/user-attachments/files/31800539/why_mysql.pptx)
 
-### A Day in the Life of a Developer/DBA
 
-This presentation introduces students to two popular career paths for professionals with SQL and database skills: Database Administrator (DBA) and Database Developer. Through real-world examples, attendees gain insight into the day-to-day responsibilities of each role, including database security, disaster recovery, performance tuning, system maintenance, software development, testing, debugging, and collaboration with cross-functional teams.
-
-The session also emphasizes problem-solving, communication, and continuous learning as essential skills for long-term success in technology careers.
 
 ## 📂 Materials
 

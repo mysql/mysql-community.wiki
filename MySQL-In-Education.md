@@ -2,7 +2,7 @@
 
 - [✨ Introduction](#-introduction)
 - [✨ Purpose](#-purpose)
-- [📰 Talks and Events](#-talks-and-events)
+- [📰 Presentations and School Visits](#-presentations-and-school-visits))
 - [📂 Materials](#-materials)
 - [🤝 How the MySQL Community Can Participate](#-how-the-mysql-community-can-participate)
 - [🔧 Resources](#-resources)
@@ -37,15 +37,23 @@ This wiki helps educators, students, and MySQL community members connect databas
 - 💡 Highlight career paths that use database and data skills.
 - 🌱 Encourage students to participate in the open-source community.
 
-## Presentations and school visits
+## 📰 Presentations and School Visits
 
-### National University of Singapore
+### National University of Singapore/Singapore University of Technology and Design
 **Presentation:** What is MySQL and Why Should You Learn It?
 **Presenter:** Heather VanCura  
 
 This introductory presentation explains what MySQL is, how open-source relational databases are used, and why MySQL is widely adopted across web, analytics, and machine-learning workloads. It also highlights career opportunities and learning resources for students who want to begin using MySQL.
 
 **Resources:** [Slides](https://github.com/user-attachments/files/31800539/why_mysql.pptx)
+
+### University of Lille
+**Presentation:** A Day in the Life of a DBA
+**Presenter:** Frédéric Descamps  
+
+This presentation follows a MySQL database administrator through a typical day, from monitoring availability and backups to optimizing queries, managing security, and responding to production incidents. It also introduces the tools, automation practices, maintenance work, and long-term planning that help DBAs keep database systems reliable, secure, and performant.
+
+**Resources:** [Slides](https://github.com/user-attachments/files/31800725/Faculte.des.sciences.et.technologies.-.Universite.de.Lille_.a.day.in.the.life.of.a.DBA.pdf)
 
 
 

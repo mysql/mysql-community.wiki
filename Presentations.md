@@ -8,7 +8,8 @@ Presentations and slide decks that can be used to learn about MySQL or shared at
 
 An overview of new features and improvements in MySQL Community 9.7 LTS.
 
-[View presentation]
+[View presentation](https://github.com/user-attachments/files/31800129/Whats_new_mysql_9.7LTS.pptx)
+
 
 ## General
 

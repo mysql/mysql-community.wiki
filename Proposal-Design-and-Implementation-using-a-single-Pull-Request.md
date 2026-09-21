@@ -435,34 +435,34 @@ This section introduces details about each section listed on previously.
 - Must specify if new files are installed in the system.
 - Must specify if there are new header files. If there are, list them.
 ### Protocols
-    - This sub-section must always exist.
-    - In case there are no changes in this area, just write: "Not applicable"- Must describe changes to the MySQL protocol, if any.
-    - Must describe changes to the X protocol, if any.
-    - Must describe changes to the replication protocols, if any.- Must describe changes to the binary log format, if any.
-    - If new events created, list them and their on-the-wire format.- Must dpecify if any protocol change performed is not backward compatible.
-    - Must provide a compelling reason of why is it the protocol change not backward compatible.
+- This sub-section must always exist.
+- In case there are no changes in this area, just write: "Not applicable"- Must describe changes to the MySQL protocol, if any.
+- Must describe changes to the X protocol, if any.
+- Must describe changes to the replication protocols, if any.- Must describe changes to the binary log format, if any.
+- If new events created, list them and their on-the-wire format.- Must dpecify if any protocol change performed is not backward compatible.
+- Must provide a compelling reason of why is it the protocol change not backward compatible.
 ### Failure Model
-    - This sub-section must always exist.
-    - In case there are no changes in this area, just write: "Not applicable"
-    - Must describe the failure model of the new feature.
-    - Must specify how a normal server restart affects the execution of the feature. 
-      Does it resume its operation from where it was when the restart happened?
-    - Must specify how an abnormal server restart affects the execution of the feature. 
+- This sub-section must always exist.
+- In case there are no changes in this area, just write: "Not applicable"
+- Must describe the failure model of the new feature.
+- Must specify how a normal server restart affects the execution of the feature. 
+  Does it resume its operation from where it was when the restart happened?
+  - Must specify how an abnormal server restart affects the execution of the feature. 
       Does it resume its operation from where it was when the restart happened?
     - If the feature is related to replication, in particular to fail-over and crash-recoveyr, must specify:
     - whether the model is crash-recover or crash-stop.
     - how many MySQL servers can fail before the feature operation is affected- Must specify what is the behavior when the feature operates on boundary conditions.
-    - What are the boundaries of the system that affect the normal feature execution and what is the expected behavior when those boundaries are reached.
+- What are boundaries of the system that affect the normal feature execution and what is the expected behavior when those boundaries are reached.
         - Boundary conditions are exhausted disk space, exhausted memory, clock skews, network bursts, slow communication paths.
 ### Upgrade/Downgrade
-    - This sub-section must always exist.
-    - In case there are no changes in this area, just write: "Not applicable"
-    - Must specify the impact on upgrade/downgrade procedures.
-    - Specifies changes to on-disk file layout
-    - Specifies changes to over-the-wire protocols
-    - Specifies changes to procedures due to user interface changes
-    - Calls out deprecated functionality
-    - Highlights impact of removed functionality- Must specify upgrade path for impacted procedures- Must specify downgrade paths for impacted procedures
+- This sub-section must always exist.
+- In case there are no changes in this area, just write: "Not applicable"
+- Must specify the impact on upgrade/downgrade procedures.
+- Specifies changes to on-disk file layout
+- Specifies changes to over-the-wire protocols
+- Specifies changes to procedures due to user interface changes
+- Calls out deprecated functionality
+- Highlights impact of removed functionality- Must specify upgrade path for impacted procedures- Must specify downgrade paths for impacted procedures
 ### Cross-version Replication
 - This sub-section must always exist.
 - In case there are no changes in this area, just write: "Not applicable"

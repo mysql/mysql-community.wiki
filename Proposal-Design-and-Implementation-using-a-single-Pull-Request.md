@@ -255,41 +255,66 @@ Appendix: `design/_TEMPLATE.md`
     - For example, prior to using the acronym 'MHS', introduce it as 'MySQL Heatwave Service (MHS)'.
 # Sections
 
-This section introduces details about each section listed on priviiously.
+This section introduces details about each section listed on previously.
 ## High Level Design
-- This section must always exist.- High Level Design is typically referred to as HLD.- An HLD is a broad description of what the specification is about.- The following sub-sections sections form the structure for the HLD section of the specification.
+- This section must always exist.
+- High Level Design is typically referred to as HLD.
+- An HLD is a broad description of what the specification is about.
+- The following sub-sections sections form the structure for the HLD section of the specification.
     - Executive Summary
     - Motivation and User Stories
     - Scope
     - Related Work
     - References
 ### Executive Summary
-- This sub-section must always exist.- Must contain a couple of sentences stating what this worklog implements and what the benefit to the user is.- The reader must understand what the specification is about just by reading these two sentences.- Do not write more than 3 sentences.- Only use a single paragraph.
+- This sub-section must always exist.
+- Must contain a couple of sentences stating what this worklog implements and what the benefit to the user is.
+- The reader must understand what the specification is about just by reading these two sentences.
+- Do not write more than 3 sentences
+.- Only use a single paragraph.
 ### Motivation and User Stories
-- This sub-section must always exist.- Must contain at most 2 short paragraphs explaining why is the feature important and needed for our users.- Must contain a list of the user stories that further detail the motivation. User stories highlight not only the actors involved and what functionality they want but also what goal are they trying to achieve with the feature.- User stories are written using the following format:
+- This sub-section must always exist.
+- Must contain at most 2 short paragraphs explaining why is the feature important and needed for our users.
+- Must contain a list of the user stories that further detail the motivation. User stories highlight not only the actors involved and what functionality they want but also what goal are they trying to achieve with the feature
+- User stories are written using the following format:
     - As a <actor description> I want to <describe functionality the actor wants implemented> so that I <describe the ultimate goal that the actor wants to accomplish>
 ### Scope
-- This sub-section must always exist.- Must describe the overall scope of the specification by stating in global terms what components are going to be extended and modified. Also state which are not part of this specification.
+- This sub-section must always exist.
+- Must describe the overall scope of the specification by stating in global terms what components are going to be 
+  extended and modified. Also state which are not part of this specification.
     - For example, an extension in the MySQL server functionality may require also extensions in the tools and connectors, but this specification does not cover those.
 ### Related Work
-- This sub-section is optional.- If there is other work that relates to the specification, reference it here and explain how it relates.
+- This sub-section is optional.- If there is other work that relates to the specification, reference it here and 
+  explain how it relates.
 ### References
-- This sub-section is optional.- List links and URLs to important and relevant documents, projects, or specifications that may be deemed interesting to the one writing, implementing, testing and documenting this specification.
+- This sub-section is optional.
+- List links and URLs to important and relevant documents, projects, or specifications that may be deemed 
+  interesting to the one writing, implementing, testing and documenting this specification.
 ## Requirements
-- This section must always exist.- It is composed of two sub-sections:
+- This section must always exist.
+- It is composed of two sub-sections:
   - functional requirements
   - non-functional requirements- Each sub-section must list very clearly, and very bluntly, functional and non-functional requirements. Collectively these must observe the user stories listed in the HLD section.- Requirements must use the words as specified in RFC2119.
     - "MUST", "MUST NOT", "REQUIRED", "NOT REQUIRED" to define what that system will and will not do.
     - "MAY", "MAY NOT", to define what is not required that the system to do but it may do under certain circumstances.
     - "OPTIONAL", "NOT REQUIRED", to define what is optional and therefore the system may or may not implement it.
 ### Functional Requirements
-- This sub-section must always exist.- Functional requirements must specify the functionality added or removed. They capture the new behavior and how the user can engage it via the user interface.- Functional requirements must include error specifications, new commands, new system interfaces.
+- This sub-section must always exist.
+- Functional requirements must specify the functionality added or removed. 
+  They capture the new behavior and how the user can engage it via the user interface.
+- Functional requirements must include error specifications, new commands, new system interfaces.
 ### Non-functional Requirements
-- This sub-section must always exist.- Non-functional requirements do not describe or impose functionality restrictions or behavior.- Non-functional requirements describe behavior variations not functional behavior.- Example: list quantifiable statements related to performance variations, such as the effects of the implementation of the feature in terms of transaction execution latency or the overall system throughput.
-    - The implementation must not decrease throughput in terms of transactions per second, when compared with the baseline under the same benchmark.- Example: list quantifiable statements expressing the limit of how much more memory by each session or even the MySQL server will be used once this feature is implemented.
+- This sub-section must always exist.
+- Non-functional requirements do not describe or impose functionality restrictions or behavior.
+- Non-functional requirements describe behavior variations not functional behavior.
+- Example: list quantifiable statements related to performance variations, such as the effects of the implementation of the feature in terms of transaction execution latency or the overall system throughput.
+    - The implementation must not decrease throughput in terms of transactions per second, when compared with the baseline under the same benchmark.
+    - Example: list quantifiable statements expressing the limit of how much more memory by each session or even the MySQL server will be used once this feature is implemented.
     - The implementation must not increase memory usage average more than 5% when compared to the baseline under the same benchmark.
 ## High Level Specification
-- This section must always exist.- The high level specification is also referred to as HLS for short.- The following sections must exist in the HLS part of the specification:
+- This section must always exist.
+- The high level specification is also referred to as HLS for short.
+- The following sections must exist in the HLS part of the specification:
     - Technical Summary
         - Alternatives Considered
     - User Interface
@@ -304,7 +329,11 @@ This section introduces details about each section listed on priviiously.
     - Upgrade/Downgrade
     - Cross-version Replication
 ### Technical Summary
-- This sub-section must always exist- Must provide additional technical context and summarizes the specification- Must show the reader the overall idea of the specification- May include a block diagram and the relationship between the different parts- If there are alternatives considered, must refer them in a sub-sub-section named "Alternatives Considered"
+- This sub-section must always exist
+- Must provide additional technical context and summarizes the specification
+- Must show the reader the overall idea of the specification
+- May include a block diagram and the relationship between the different parts
+- If there are alternatives considered, must refer them in a sub-sub-section named "Alternatives Considered"
     - If other alternatives exist, must explain why the approach was selected over the alternatives.
 #### Alternatives Considered
 - This sub-sub-section is optional.- Must contain considerations of alternative approaches and the reason they were not selected.
@@ -331,7 +360,9 @@ This section introduces details about each section listed on priviiously.
         - the privileges required to read and the privileges required to update the system variable
     - COMMAND LINE: Yes/No     (whether this system variable can be controlled through a command line option or not)
     - DESCRIPTION: "<text describing the option that docs team can take as well>"
-    - OBSERVABILITY: describe how the user can see to what this system variable is set to. User must be able to see the current setting as configured and the runtime value. Sometimes the configured value may not be the same as the runtime value. User must be able to observe via an SQL session.
+    - OBSERVABILITY: describe how the user can see to what this system variable is set to. 
+      User must be able to see the current setting as configured and the runtime value. Sometimes the configured value
+      may not be the same as the runtime value. User must be able to observe via an SQL session.
 - If a new command line option is added, the following must be specified:
     - NAME: <name of the option>
     - VALUES: <allowed values>
@@ -356,13 +387,19 @@ This section introduces details about each section listed on priviiously.
     - deferred reconfiguration - accept new value but only takes effect on the next replication threads restart.
     - immediate reconfiguration - accept the new value and affect running threads immediately.
 #### Observability
-- This sub-sub-section must always exist.- In case there are no changes in this area, just write: "Not applicable"- Must describe how the user monitors and observes runtime effects of the new feature.
-    - Example, if the new feature introduces system variables, or other configuration parameters, that the server can change automatically during runtime, specify how the user monitors the current runtime value.- Must describe how the user observes the configured values of the new feature.
-    - Example, if the new feature introduces new system variables, a user must be able to tell the value that he had configured, even if the server automatically changes the system variable value during runtime.- Must describe new error log messages.
+- This sub-sub-section must always exist.
+- In case there are no changes in this area, just write: "Not applicable"
+- Must describe how the user monitors and observes runtime effects of the new feature.
+    - Example, if the new feature introduces system variables, or other configuration parameters, that the server can change automatically during runtime, specify how the user monitors the current runtime value.
+    - Must describe how the user observes the configured values of the new feature.
+    - Example, if the new feature introduces new system variables, a user must be able to tell the value that he had configured, even if the server automatically changes the system variable value during runtime.
+    - Must describe new error log messages.
     - Specify the error code and component that is affected in the new error log message.
     - Every new message must be actionable by the end user.
     - Every new message must not contain code level jargon or code artifact names.
-    - Every new message must only use words that are consistent with the words used in system variable names, command line option names, parameter names and SQL keywords.- Must describe what status variables are added or removed.- Must describe what performance schema tables are added, removed or modified.
+    - Every new message must only use words that are consistent with the words used in system variable names, command line option names, parameter names and SQL keywords.
+    - Must describe what status variables are added or removed.
+    - Must describe what performance schema tables are added, removed or modified.
     - For every performance schema change specify the following for each column added:
         - column name
         - column type
@@ -373,44 +410,69 @@ This section introduces details about each section listed on priviiously.
         - table name
         - table description
         - privileges to access the table- Must specify how mutexes, locks, condition variables, threads and memory instrumentation is affected.
-    - New mutexes, locks, condition variables, threads and memory require new PFS keys.- Must specify new thread stages if any, in which case, the exact text of the thread stage must be in the specification.
+    - New mutexes, locks, condition variables, threads and memory require new PFS keys.
+    - Must specify new thread stages if any, in which case, the exact text of the thread stage must be in the specification.
 #### Usage
-- This sub-sub-section must always exist.- In case there are no changes in this area, just write: "Not applicable"- If a new statement is introduced, or an existing one modified, the following must be specified:
+- This sub-sub-section must always exist.
+- In case there are no changes in this area, just write: "Not applicable"
+- If a new statement is introduced, or an existing one modified, the following must be specified:
     - Describe changes to existing statements or specify the new statements.
     - Specify the grammar for the new statements if needed.- Must describe how the end user enages the feature.- Must describe the workflow, including the statements user needs to type to actually use this feature. Ideally, should have mocks and examples of the feature used.
 ### Security
-- This sub-section must always exist.- In case there are no changes in this area, just write: "Not applicable"- Must specify the security surface of the feature introduced.- If new privileges are introduced, must specify them:
+- This sub-section must always exist.
+- In case there are no changes in this area, just write: "Not applicable"
+- Must specify the security surface of the feature introduced.
+- If new privileges are introduced, must specify them:
     - privilege name
     - user role that should have the privilege.
-    - describe what the privilege grants or removes access to.- If other authorization mechanisms are introduced, must specify them.- Must specify new authentication schemes, procedures and algorithms, if any.
+    - describe what the privilege grants or removes access to.
+- If other authorization mechanisms are introduced, must specify them.
+- Must specify new authentication schemes, procedures and algorithms, if any.
 ### Deploymnet and Installation
-- This sub-section must always exist.- In case there are no changes in this area, just write: "Not applicable"- Must specify if new files are added to packages.- Must specify if new files are installed in the system.- Must specify if there are new header files. If there are, list them.
+- This sub-section must always exist.
+- In case there are no changes in this area, just write: "Not applicable"
+- Must specify if new files are added to packages.
+- Must specify if new files are installed in the system.
+- Must specify if there are new header files. If there are, list them.
 ### Protocols
-- This sub-section must always exist.- In case there are no changes in this area, just write: "Not applicable"- Must describe changes to the MySQL protocol, if any.- Must describe changes to the X protocol, if any.- Must describe changes to the replication protocols, if any.- Must describe changes to the binary log format, if any.
+    - This sub-section must always exist.
+    - In case there are no changes in this area, just write: "Not applicable"- Must describe changes to the MySQL protocol, if any.
+    - Must describe changes to the X protocol, if any.
+    - Must describe changes to the replication protocols, if any.- Must describe changes to the binary log format, if any.
     - If new events created, list them and their on-the-wire format.- Must dpecify if any protocol change performed is not backward compatible.
     - Must provide a compelling reason of why is it the protocol change not backward compatible.
 ### Failure Model
-- This sub-section must always exist.- In case there are no changes in this area, just write: "Not applicable"- Must describe the failure model of the new feature.
-    - Must specify how a normal server restart affects the execution of the feature. Does it resume its operation from where it was when the restart happened?
-    - Must specify how an abnormal server restart affects the execution of the feature. Does it resume its operation from where it was when the restart happened?- If the feature is related to replication, in particular to fail-over and crash-recoveyr, must specify:
+    - This sub-section must always exist.
+    - In case there are no changes in this area, just write: "Not applicable"
+    - Must describe the failure model of the new feature.
+    - Must specify how a normal server restart affects the execution of the feature. 
+      Does it resume its operation from where it was when the restart happened?
+    - Must specify how an abnormal server restart affects the execution of the feature. 
+      Does it resume its operation from where it was when the restart happened?
+    - If the feature is related to replication, in particular to fail-over and crash-recoveyr, must specify:
     - whether the model is crash-recover or crash-stop.
     - how many MySQL servers can fail before the feature operation is affected- Must specify what is the behavior when the feature operates on boundary conditions.
     - What are the boundaries of the system that affect the normal feature execution and what is the expected behavior when those boundaries are reached.
         - Boundary conditions are exhausted disk space, exhausted memory, clock skews, network bursts, slow communication paths.
 ### Upgrade/Downgrade
-- This sub-section must always exist.- In case there are no changes in this area, just write: "Not applicable"- Must specify the impact on upgrade/downgrade procedures.
+    - This sub-section must always exist.
+    - In case there are no changes in this area, just write: "Not applicable"
+    - Must specify the impact on upgrade/downgrade procedures.
     - Specifies changes to on-disk file layout
     - Specifies changes to over-the-wire protocols
     - Specifies changes to procedures due to user interface changes
     - Calls out deprecated functionality
     - Highlights impact of removed functionality- Must specify upgrade path for impacted procedures- Must specify downgrade paths for impacted procedures
 ### Cross-version Replication
-- This sub-section must always exist.- In case there are no changes in this area, just write: "Not applicable"- Must specify if there is impact on cross-version replication.
+- This sub-section must always exist.
+- In case there are no changes in this area, just write: "Not applicable"
+- Must specify if there is impact on cross-version replication.
     - Lists which syntax has been removed and describes under which circumstances it can cause problems.
     - Lists incompatible cross-version changes and how can these be worked around.
 ## Low Level Design Review
 - This section must always exist.
-- This section contains specification of low level interfaces and modules. It does not include code or implementation, but defines the APIs added, removed or modified.
+- This section contains specification of low level interfaces and modules. It does not include 
+  code or implementation, but defines the APIs added, removed or modified.
 ### Block Diagram
 - This sub-section is optional but recommended.
 - This section contains a block diagram describing the changes to the different modules in the code base.
@@ -423,7 +485,8 @@ This section introduces details about each section listed on priviiously.
 - Lists the steps to implement the proposed changes.
 ### Test Plan
 - This sub-section must always exist.
-- Lists test to be done and which parts of the specification they cover.- Lists all tests that are to be implemented.
+- Lists test to be done and which parts of the specification they cover.
+- Lists all tests that are to be implemented.
 - Lists all tests that are not to be implemented but may be added later.
 
 ## References

@@ -240,6 +240,7 @@ The final implementation pull request must remove this line after the specificat
 
 Appendix: `design/_TEMPLATE.md`
 
+```markdown
 # Structure and Organization
 - The specification MUST have four sections:
     1. High Level Design
@@ -433,3 +434,4 @@ This section introduces details about each section listed on priviiously.
 - Implementation PRs: #<pull request number>, #<pull request number>
 - Related WorkLogs, designs, source code, or external documentation
 
+```

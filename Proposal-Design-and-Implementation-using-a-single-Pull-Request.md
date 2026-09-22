@@ -11,8 +11,12 @@
 
 # Proposal Design and Implementation using a single Pull Request
 
-As MySQL development moves to GitHub, design specifications should be reviewed through pull requests alongside the source code. This proposal introduces a top-level design/ directory in the MySQL repository, containing design specifications as Markdown files.
+As MySQL development moves to GitHub, design specifications should be reviewed through pull requests alongside the source code. This proposal introduces a top-level `design/` directory in the MySQL server repository, containing design specifications as Markdown files.
+
 This makes design review visible, traceable, and integrated with the normal development workflow. Approved specifications become part of the repository history and remain available to developers maintaining the implementation later.
+
+Once implemented and delivered, a design specification is a historical record and must not be modified to describe subsequent changes. Later work must use a new Issue and, where a design specification is required, a new specification that references the earlier work
+
 
 ## Repository structure
 

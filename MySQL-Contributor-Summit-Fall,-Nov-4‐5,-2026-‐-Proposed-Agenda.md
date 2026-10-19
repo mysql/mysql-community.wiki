@@ -1,5 +1,5 @@
 - **Location:** Online
-- **Registration:** 
+- **[Registration](https://go.oracle.com/LP=155284?elqCampaignId=684242):** 
 - **Time:**
   - Nov 4:
     - **UTC:** 14:00-17:00

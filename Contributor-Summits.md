@@ -5,8 +5,8 @@ MySQL Contributor Summits bring together MySQL contributors, community members, 
 ## 2026
 
 ### November 4-5 - Contributor Summit, Third Edition
-- Proposed Agenda - TBD
-- Submitted Talk Proposals
+- [Proposed Agenda](https://github.com/mysql/mysql-community/wiki/MySQL-Contributor-Summit-Fall,-Nov-4%E2%80%905,-2026-%E2%80%90-Proposed-Agenda)
+- [Submitted Talk Proposals](https://github.com/mysql/mysql-community/wiki/MySQL-Contributor-Summit-Fall-2026-%E2%80%90-Talk-Proposals)
 - MySQL Community Update Slides
 - Notes & Actions
 

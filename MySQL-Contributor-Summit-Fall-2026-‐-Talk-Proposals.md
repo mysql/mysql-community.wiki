@@ -39,7 +39,7 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Abstract: Making MySQL Shell's AdminAPI importable in Python would let automation tools manage MySQL topologies such as InnoDB Cluster and ClusterSet without launching a separate MySQL Shell process. This session will outline how the module could reuse the existing implementation and discuss the initial scope and how others can contribute.
 * Short Description of the Feature: This proposal would make MySQL Shell’s AdminAPI available as an importable Python module, allowing developers and DBAs to manage InnoDB Cluster, ClusterSet, ReplicaSet, and Read Replicas directly from Python applications. It would simplify automation by removing the need to launch MySQL Shell as a separate process while reusing the existing AdminAPI implementation.
 
-
+### Oracle:
 * Title: MySQL Router draining for maintenance and upgrades
 * URL: https://github.com/mysql/mysql-community/issues/148
 * Abstract: Router draining would let DBAs prepare a Router for maintenance or upgrades by stopping new connections while allowing existing client connections to finish. This session will explain the proposed draining workflow, including optional automatic shutdown, and discuss how contributors can help implement it in MySQL Router and MySQL Shell's AdminAPI.
@@ -84,20 +84,20 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Abstract: Cascading Read Replicas could increase read capacity while reducing WAN traffic and replication load on InnoDB Cluster members. This session will introduce the proposed support in MySQL Shell's AdminAPI and MySQL Router and discuss the initial scope, operational questions such as upstream failures and lag, and how others can contribute.
 * Short Description of the Feature: This proposal would allow a managed Read Replica to replicate from another Read Replica within an InnoDB Cluster topology. The goal is to increase read capacity while reducing WAN traffic and replication load on Cluster members, with MySQL Shell’s AdminAPI and MySQL Router providing topology management, health monitoring, lag visibility, and routing support.
 
-
+### Oracle:
 * Title: Modernising MySQL CDC: Readable Changes and Native Parallel Replay
 * URL: https://bugs.mysql.com/bug.php?id=121530
 * Abstract: MySQL's binary log records changes for replication and recovery and provides the foundation for CDC. This session explores extending mysqlbinlog to expose a readable, lossless representation of recorded changes that applications can interpret while preserving the information needed for native replay. The proposed stream would expose row changes and structured schema-change information, preserve transaction boundaries and GTID identity, and support native parallel replay through MySQL's existing event-application machinery.
 * Short Description of the Feature: A proposal to expose MySQL binary log changes in a structured, application-readable format that can also be replayed natively through MySQL’s replication applier. The feature would preserve transaction boundaries, GTID identity, schema changes, and native row-application semantics while simplifying CDC consumption and replay workflows.
 
-
+### Oracle:
 * Title: Retiring Obsolete GTIDs in MySQL: A DBA’s Perspective
 * URL: https://bugs.mysql.com/bug.php?id=120460
 * Related URL: https://github.com/mysql/mysql-server/issues/822
 * Abstract: This session introduces the proposed online, two-step workflow for retiring obsolete transaction source identifiers (TSIDs) from GTID_EXECUTED and GTID_PURGED, along with an overview of the high-level design behind the feature. It will cover how DBAs prepare their replication topology, verify readiness, and safely complete the retirement while normal application reads and writes continue, including safeguards for replication, backup, and recovery.
 * Short Description of the Feature: This proposal introduces a safe, online, staged process for retiring obsolete server identities from MySQL GTID state. It would let DBAs remove stale GTID history while preserving replication, backup, recovery, failover, and consistency semantics, reducing GTID metadata bloat and operational complexity.
 
-
+### Oracle:
 * Title: Restoring NUMA Performance scale, and improvement
 * URL: https://github.com/buildup-db/mysql-server-RP
 * Abstract: Going forward, improvements in server performance are expected to rely on multiplying CPU cores using NUMA. However, in some cases, performance scaling in NUMA environments declined between versions 5.7 and 8.0, and this issue has persisted through the current version. This session will explain work applied to MySQL 8.4 based on earlier research and further efforts to improve NUMA performance scaling.

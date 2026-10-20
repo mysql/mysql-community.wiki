@@ -1,157 +1,178 @@
-This page contains the proposal submissions received so far for the MySQL Contributor Summit. The goal is to review the proposed topics, identify possible collaboration opportunities, align related discussions, and help shape the overall structure and focus areas of the summit.
+This page contains the proposal submissions received so far for the MySQL Contributor Summit Fall 2026, taking place online on November 4–5, 2026. The goal is to review the proposed topics, identify possible collaboration opportunities, align related discussions, and help shape the overall structure and focus areas of the summit.
 
-## Category: AI & Cloud 
-### Oracle:
-* Title: Native VECTOR Store and VECTOR INDEX Support for MySQL
-* URL: https://bugs.mysql.com/bug.php?id=120425 
-* Abstract: This proposal aims to evolve MySQL VECTOR support from write-only metadata into a fully functional native vector store with indexing and similarity search. The goal is to support ACID-compliant AI retrieval workloads directly in MySQL, reducing the need for an external vector database.
-* Short Description of the Feature: Add native VECTOR INDEX support, vector distance/similarity functions, and ANN search capabilities so MySQL can store, query, and retrieve high-dimensional vector data efficiently within the database.
 
-### Oracle:
-* Title: Official MySQL-Native MCP Interface for AI Assistants and LLM Tools
-* URL: https://bugs.mysql.com/bug.php?id=120448
-* Abstract: This proposal explores adding an official MySQL-native MCP (Model Context Protocol) interface to enable secure and standardized interaction between MySQL and AI assistants or LLM-based tools. The goal is to provide safe schema discovery, metadata inspection, controlled query execution, and operational diagnostics directly through MySQL.
-* Short Description of the Feature: Introduce an optional first-party MCP interface/component for MySQL that allows AI tools to securely access schemas, metadata, read-only queries, and selected server diagnostics while leveraging native MySQL authentication, privilege enforcement, and operational visibility.
+## Category: AI & Cloud
 
-## Category: Developer / DBA Experience
-### Recommended bug/feature submitted by Sveta Smirnova:
-* Title: Improve mysqlsh util.dumpInstance() chunking for composite PRIMARY KEY tables
-* URL: https://bugs.mysql.com/bug.php?id=119222
-* Abstract: This proposal addresses inefficient chunking in mysqlsh util.dumpInstance() when dumping tables with composite PRIMARY KEYs. By using the full primary key in range conditions, dump chunks can be better balanced, improving throughput and avoiding performance degradation during dump and restore.
-* Short Description of the Feature: Enhance MySQL Shell dump chunking so that tables with composite PRIMARY KEYs are chunked using the full key tuple instead of only the leading column(s). This should produce more even data distribution across chunks and improve dumping performance. The MySQL Community Developer Guide says feature requests should be filed as S4 FEATURE_REQUEST, and roadmap-aligned requests can use the ROADMAP_CANDIDATE tag; the roadmap themes include Performance and Ecosystem/tooling/connectors. For this issue, Performance is the best fit. 
+### Intel:
+* Title: Bringing SVS's Graph-Based Vector Search to MySQL
+* URL: https://github.com/mysql/mysql-community/issues/116
+* Abstract: As MySQL builds out native vector search, this session introduces Vamana, the graph-based ANN algorithm at the core of Intel's open source Scalable Vector Search (SVS) library, already adopted by systems like Redis, Milvus, and OpenSearch, and proposes it as an additional graph-based indexing option for the community's ongoing vector search work.
+* Short Description of the Feature: This proposal explores Intel SVS’s Vamana graph-based approximate nearest-neighbor (ANN) algorithm as an additional implementation of MySQL’s emerging VectorIndex interface. It would complement the proposed tree-based vector index and help evaluate a graph-based option for native vector similarity search in MySQL, including integration considerations with the existing storage engine.
 
-### Readyset: 
-* Title: System-versioned tables for MySQL (SQL:2011 temporal tables)
-* URL: https://bugs.mysql.com/bug.php?id=120432
-* Abstract: System-versioned tables are the SQL:2011 answer to "what did this row look like last Tuesday." Oracle, SQL Server, DB2, and MariaDB ship them today; this talk proposes bringing them to MySQL with the syntax, storage model, and design tradeoffs already validated by MariaDB's seven-year implementation, and uses the summit slot to surface the specific open design questions on which contributor input will most shape the final feature. The full Design Proposal is attached to the bug report.	
-* Short Description of the Feature: Add SQL:2011 system-versioned tables to MySQL. Per-table opt-in via WITH SYSTEM VERSIONING. The server automatically maintains row_start and row_end timestamps on every DML, so SELECT ... FOR SYSTEM_TIME AS OF <ts> returns the row as it was at any past point within the retention window. This closes the largest standing SQL-standard data-management gap between MySQL and Oracle, SQL Server, DB2, and MariaDB, and replaces the trigger-driven audit-table patterns that MySQL users maintain today.
 
 ### Oracle:
-* Title: DB Modeling for MySQL Workbench 10
-* URL: https://bugs.mysql.com/120481
-* Abstract: MySQL Workbench 10 is the all-new successor to MySQL Workbench, based on Electron and with support for MySQL 8.4 and newer. This proposal introduces updated ER-Modeling capabilities to the new MySQL Workbench.
-* Short Description of the Feature: Add visual database modeling capabilities supporting the full current MySQL feature set, improved reverse and forward engineering, synchronization, Git integration and more.
+* Title: Evolving MySQL VECTOR Support: Native Indexing and Similarity Search
+* URL: https://bugs.mysql.com/bug.php?id=120425
+* Abstract: This talk explores a proposed approach to extending MySQL VECTOR support with native vector indexing, distance and similarity functions, and approximate nearest neighbor (ANN) search. We will discuss the design goals, implementation options, and trade-offs involved in supporting efficient vector retrieval alongside transactional data. The aim is to enable ACID-compliant AI retrieval workloads directly within MySQL and reduce reliance on an external vector database.
+* Short Description of the Feature: This proposal extends MySQL VECTOR support with native vector indexing, similarity functions, and approximate nearest-neighbor search. The goal is to enable ACID-compliant vector storage and efficient similarity search directly in MySQL, allowing transactional data and AI retrieval workloads to run in the same system without requiring an external vector database.
 
-### Oracle:
-* Title: Native Support for BOOLEAN, UUID, and SQL ARRAY Data Types in MySQL
-* URL: https://bugs.mysql.com/bug.php?id=120450
-* Abstract: This proposal explores adding first-class native support for commonly requested data types such as BOOLEAN, UUID, and SQL-standard ARRAY types in MySQL. The goal is to improve standards compliance, simplify application development, provide clearer metadata semantics, and reduce reliance on workarounds based on aliases, functions, JSON, or application conventions.
-* Short Description of the Feature: Introduce native implementations of BOOLEAN, UUID, and potentially SQL ARRAY data types with standardized behavior, metadata support, validation, storage optimization, indexing, replication semantics, and improved interoperability with connectors and developer tools.
-
-### Oracle:
-* Title: Native DATETIME WITH TIME ZONE Support in MySQL
-* URL: https://bugs.mysql.com/bug.php?id=120454 
-* Abstract: This proposal introduces a native DATETIME WITH TIME ZONE data type for MySQL to provide standard-compliant temporal handling beyond the limitations of the current TIMESTAMP implementation. The work also includes a broader refactoring of MySQL temporal type internals to improve consistency, type safety, and future extensibility.
-* Short Description of the Feature: Implement a native DATETIME WITH TIME ZONE temporal type that stores UTC values together with associated time-zone displacement information, while refactoring MySQL’s internal handling of DATE, TIME, DATETIME, and TIMESTAMP types to improve correctness, maintainability, and support for future temporal enhancements.
 
 ### Percona:
-* Title: Provide a better way for chunking a dump of tables with composite primary key in MySQL Shell
-* URL: https://bugs.mysql.com/bug.php?id=119222
-* Abstract: Creating a logical dump of large tables may take a long time, thus can lead to performance degradation of application queries running in parallel. Therefore it is very important to create such dumps as fast as possible. Our feature proposal uses all columns in the composite primary key to find a way to dump data in parallel instead of relying on the first integer column like it is currently implemented in MySQL Shell.
-* Short Description of the Feature: Better dump performance for large tables with composite primary keys.
+* Title: DISTANCE() Functions for the VECTOR Data Type
+* URL: https://github.com/mysql/mysql-server/pull/860
+* Abstract: This PR adds DISTANCE(a, b, metric) (alias VECTOR_DISTANCE(a, b, metric)) for the VECTOR type, supporting five metrics: EUCLIDEAN, EUCLIDEAN_SQUARED, MANHATTAN, COSINE, and DOT. The distance kernels are SIMD-accelerated (AVX-512F, AVX2, SSE4.2, NEON) with a scalar fallback. The best available implementation is selected at startup, and all tiers return bit-identical results.
+* Short Description of the Feature: This proposal adds DISTANCE() / VECTOR_DISTANCE() functions for MySQL VECTOR values, supporting common similarity metrics including Euclidean, Manhattan, Cosine, and Dot Product. The implementation uses SIMD acceleration with portable, bit-identical results across supported CPU architectures, enabling efficient vector similarity search directly in SQL.
 
-## Category: Extensibility / Ecosystem / Tooling
-### MariaDB:
-* Title: MariaDB Foundation as Part of the MySQL Ecosystem
-* URL: N/A
-* Abstract: The short talk would focus on how MariaDB Foundation views itself as a constructive participant in the broader MySQL ecosystem, how we see interoperability and extensibility evolving, and how some MariaDB innovations may contribute useful perspectives to the broader ecosystem discussion.
-* Short Description of the Feature: 
+
+### Google:
+* Title: Invoking AI models from MySQL
+* URL: https://github.com/mysql/mysql-community/issues/158
+* Abstract: MySQL 9.x introduced the native VECTOR data type, and current proposals plan to introduce vector indexing and ANN search. To leverage vector functionalities, users would currently need external pipelines to generate embeddings for their table data. This talk provides a high-level overview of use cases and potential implementation options for generating embeddings and invoking models directly from MySQL, including in-database generative AI use cases such as RAG.
+* Short Description of the Feature: This proposal adds native support for invoking AI models directly from MySQL through SQL functions. It would allow users to generate embeddings and perform model inference or LLM calls in-database, reducing the need for external pipelines while supporting use cases such as vector search, classification, summarization, and RAG.
+
+
+## Category: Developer / DBA Experience
 
 ### Oracle:
-* Title: Inside MySQL’s Component Framework: Building Extensible Features the MySQL Way
-* URL: N/A
-* Abstract: MySQL’s component framework is one of the key foundations for extending the server functionality. This talk introduces how components are structured, how services are registered and consumed, and how component-based features fit into the MySQL server architecture.
+* Title: AdminAPI as an importable Python module
+* URL: https://github.com/mysql/mysql-community/issues/147
+* Abstract: Making MySQL Shell's AdminAPI importable in Python would let automation tools manage MySQL topologies such as InnoDB Cluster and ClusterSet without launching a separate MySQL Shell process. This session will outline how the module could reuse the existing implementation and discuss the initial scope and how others can contribute.
+* Short Description of the Feature: This proposal would make MySQL Shell’s AdminAPI available as an importable Python module, allowing developers and DBAs to manage InnoDB Cluster, ClusterSet, ReplicaSet, and Read Replicas directly from Python applications. It would simplify automation by removing the need to launch MySQL Shell as a separate process while reusing the existing AdminAPI implementation.
+
+
+### Oracle:
+* Title: MySQL Router draining for maintenance and upgrades
+* URL: https://github.com/mysql/mysql-community/issues/148
+* Abstract: Router draining would let DBAs prepare a Router for maintenance or upgrades by stopping new connections while allowing existing client connections to finish. This session will explain the proposed draining workflow, including optional automatic shutdown, and discuss how contributors can help implement it in MySQL Router and MySQL Shell's AdminAPI.
+* Short Description of the Feature: This proposal adds a draining mode to MySQL Router so DBAs can stop new client connections while allowing existing sessions to finish before maintenance or upgrades. MySQL Shell's AdminAPI would provide controls to start, monitor, and cancel draining, with an option to shut down the Router automatically after draining completes.
+
+
+### Booking.com:
+* Title: Replication group keeps running if primary is among 50% surviving quorum
+* URL: https://github.com/mysql/mysql-community/issues/159
+* Abstract: This presentation explores the current limitation of Group Replication in two-region deployments, where failure of one region prevents the group from continuing, and a proposed approach that could allow the surviving half to continue when the current primary remains available. The session will discuss the motivation, benefits, and safeguards required to avoid split-brain.
+* Short Description of the Feature: A proposal to allow a single-primary Group Replication group to continue operating when exactly half of the members remain available, provided the current primary is part of the surviving half. The goal is to improve resilience for two-region deployments while avoiding split-brain and preserving controlled primary election behavior.
+
+
+### Tencent:
+* Title: Statement Outlines as a Component: Safe, Reversible Plan Control for Autonomous MySQL Tuning
+* URL: https://bugs.mysql.com/bug.php?id=121550
+* Abstract: The server binds optimizer hints to a statement digest and injects them after parsing. A DBA or an external tuning system can then fix a regressed plan without changing the application's SQL or the query result, and can withdraw the fix at once. The server part has two component services, digest post-processing and hint injection, plus a reference component that manages the rules.
+* Short Description of the Feature: This proposal introduces statement outlines that bind optimizer hints to a statement digest and inject them after parsing, allowing DBAs or external tuning systems to correct regressed query plans without changing application SQL. The feature is designed to be precise, reversible, and safe, with component services for digest processing and hint injection, plus a reference component for managing outline rules.
+
+
+## Category: Extensibility / Ecosystem
+
+### TidesDB:
+* Title: MySQL Package & Extension Manager
+* URL: https://github.com/mysql/mysql-community/issues/144
+* Abstract: What if adding a MySQL extension were as simple as running one SQL statement? MySQL can be extended in many ways, but there is currently no distribution mechanism, so out-of-tree extensions require rebuilding the full server from source at the precise version. The proposed package manager would treat engines, functions, audit and authentication plugins, and components as installable packages that are versioned, kept up to date, checked against the running server, and verified before loading. As a bonus, server upgrades no longer break installed engines without a trace.
+* Short Description of the Feature: A proposal to simplify how MySQL extensions are installed and maintained through a new package management layer. It introduces SQL-based installation and updates, compatibility validation, dependency handling, package verification, and upgrade checks for plugins, storage engines, functions, and components.
+
+
+### Oracle:
+* Title: UDT support via extension framework in MySQL - Update
+* URL: TBD
+* Abstract: TBD
 * Short Description of the Feature: TBD
 
+
+### MariaDB:
+* Title: Marina, the signed plugin catalog for any M-Ecosystem Server: browse verified plugins and components, install them from SQL... and more
+* URL: https://github.com/mysql/mysql-community/issues/153
+* Abstract: Installing a third-party plugin into a database server means loading native code into its process, so where that code came from and whether it can be trusted matters. Marina Server is an open-source catalog server from the MariaDB Foundation that publishes MariaDB plugins and MySQL components in a signed catalog. The session covers trusted catalogs, installation and upgrades from SQL, combining multiple catalogs, private distribution for air-gapped environments, and fleet management.
+* Short Description of the Feature: Marina proposes a standardized way to discover and manage MySQL plugins and components, and MariaDB plugins, through signed extension catalogs. It would allow DBAs and developers to verify compatibility and provenance, then install, upgrade, or remove extensions directly from SQL. The proposal also covers trusted catalog signing, compatibility metadata, private and air-gapped deployments, and simpler lifecycle management for third-party extensions.
+
+
 ### VillageSQL:
-* Title: Toward a Stable, Versioned Extension API and ABI for MySQL
-* URL: https://bugs.mysql.com/bug.php?id=120427
-* Abstract: This session explores the challenges of extending MySQL using today’s plugin and component infrastructure, where API and ABI compatibility across versions and distributions remains difficult to guarantee. It introduces the VillageSQL Extension Framework (VEF) and a proposed shared extension API/ABI model aimed at improving portability, stability, and long-term extensibility for the MySQL ecosystem.
-* Short Description of the Feature: Current MySQL extensibility mechanisms lack a stable, versioned API/ABI model, making it difficult to build portable extensions that work reliably across MySQL versions and compatible distributions. This proposal suggests introducing a shared extension API/ABI specification with standardized extension lifecycle management.
+* Title: Open source the full MySQL test suite and QA tooling, not only MTR
+* URL: https://github.com/mysql/mysql-community/issues/156
+* Abstract: Oracle publishes the MySQL Test Framework (MTR), but part of the testing that qualifies a MySQL release is not in the public source tree. This proposal asks Oracle to open source the test suites, harnesses, and QA tools used to qualify a Community Server release so contributors, distributions, and downstream builds can run the same tests and reproduce Oracle's results.
+* Short Description of the Feature: This proposal asks Oracle to open source the full MySQL release qualification test suites, harnesses, and QA tooling, not only the public MTR framework. The goal is to let contributors, distributions, and downstream builds run the same tests used for Community Server releases, reproduce results more reliably, and improve the quality of community contributions.
 
-### ACE/RS Alkin T.:
-* Title: MyVector: Component Architecture Migration for MySQL 8.4 LTS and 9.7 LTS
-* URL: https://bugs.mysql.com/bug.php?id=120433
-* Abstract: MyVector brings native vector similarity search to MySQL as a community extension, and its latest release (v1.26.5) marks a pivotal step: migrating from the legacy plugin model to the MySQL Server Component architecture on MySQL 8.4 LTS and 9.7 LTS. This presentation covers the component build design, the key correctness fixes uncovered during the migration (binlog listener crash loop, KNNIndex double-insert on reconnect, stale checkpoint bug), and the roadmap for graduating the component path to the default deployment model.
-* Short Description of the Feature: MyVector is an open-source native vector similarity search plugin for MySQL (GPL-2.0) that implements HNSW and KNN approximate nearest-neighbor search via SQL UDFs and stored procedures. Version 1.26.5 introduces a MySQL Server Component build path (INSTALL COMPONENT) as the forward-looking deployment model for MySQL 8.4 LTS and 9.7 LTS, alongside the existing plugin path, which remains stable for MySQL 8.0 through EOL.
 
-### Contributor: Daniel V.E.:
-* Title: MySQL network protocols
-* URL: N/A
-* Abstract: This proposal focuses on the future direction of MySQL network protocols, including the relationship between the Classic Protocol and X Protocol, ecosystem adoption, connector support, and protocol documentation. The discussion aims to explore whether the Classic Protocol should continue evolving, clarify the long-term role of X Protocol, and identify improvements needed to better support third-party connectors, proxies, routers, and broader ecosystem interoperability.
-* Short Description of the Feature: Evaluate the future direction of MySQL network protocols, including enhancements to the Classic Protocol, the long-term role of X Protocol, improved ecosystem interoperability, connector adoption, and modernization of protocol documentation for third-party tools and implementations.
+### Tencent:
+* Title: Typed Value Services for Components: Read, Write, Compare and Hash MySQL Values the Way SQL Does
+* URL: https://bugs.mysql.com/bug.php?id=121551
+* Abstract: A component can read and write MySQL values, but it cannot compare or hash them as SQL does for collations, JSON, DECIMAL, and temporal values. Because of this, component operations such as GROUP BY, DISTINCT, joins, and sorts can produce different results from the server. This talk proposes typed value services that use the server's own semantics.
+* Short Description of the Feature: This proposal extends MySQL component value services so components can process SQL values using the same semantics as the server. It adds typed read/write, compare, and hash support for strings, JSON, DECIMAL, and temporal values, enabling component-based operations such as grouping, joins, sorting, and deduplication to behave consistently with MySQL SQL semantics.
 
-### Amazon:
-* Extending the MySQL Component Framework into the Query Engine
-* URL: [N/A](https://bugs.mysql.com/bug.php?id=120478)
-* Abstract: MySQL's component framework has matured into the project's preferred extensibility surface — audit, keyring, validate_password, and telemetry have all migrated from plugins to components. However, the component surface does not yet reach the query engine: SQL data types, index access methods, SQL operators, and optimizer hooks remain outside the framework. This talk proposes growing the component framework into the query engine in phases — operator registry and optimizer hooks first (additive, no protocol impact), followed by type registry and index access method service. VECTOR is proposed as the first use case, requiring all three surfaces. The proposal is complementary to VillageSQL's Stable Extension API/ABI talk and builds on Oracle's existing component infrastructure rather than introducing a competing model.
-* Short Description of the Feature: Grow MySQL's component framework into the query engine by opening SQL data types, index access methods, SQL operators, and optimizer hooks as component services. VECTOR is the first use case. The goal is to make MySQL a platform where Oracle's own roadmap items — VECTOR, BOOLEAN, UUID, ARRAY — are built using the same framework available to all contributors.
 
-### Readyset:
-* Title: Support InnoDB-based binary log (transactional binlog stored within InnoDB)
-* URL: https://bugs.mysql.com/bug.php?id=120430
-* Abstract: This session proposes an InnoDB-based transactional binary log architecture for MySQL, where binlog events are stored directly within InnoDB instead of standalone files. The approach aims to simplify durability and crash recovery, reduce commit overhead by eliminating an extra fsync and two-phase commit coordination, and provide transactionally consistent binlog state for replication and CDC ecosystems, while preserving the existing replication protocol.
-* Short Description of the Feature: Move the binary log out of standalone files and into an InnoDB-managed tablespace, so that data changes and their binlog events are written within the same mini-transaction and made durable by a single redo flush. This removes one fsync from every durable commit, eliminates the two-phase commit between InnoDB redo and the binary log, simplifies crash recovery to a single redo pass, and makes binlog state transactionally consistent with the rows it describes. The replication wire protocol stays unchanged. The feature is opt-in via a new binlog_storage = FILE | INNODB setting, defaulting to FILE.
+### Tencent:
+* Title: Pluggable Table Functions, Part 2: Streaming Rows, Rescan Safety and Row Estimates for Component Table Functions
+* URL: https://bugs.mysql.com/bug.php?id=121553
+* Related URL: https://bugs.mysql.com/bug.php?id=120978
+* Abstract: This follows up the August talk. The prototype now runs on 26.7.0 with a complete value and lifetime contract, but every table function is still materialized into a temporary table, and the optimizer assumes two rows. This talk proposes a pull interface (open/next/close) that streams rows and stops at LIMIT, a rescan-safety property on access paths, and a row estimate that the component supplies.
+* Short Description of the Feature: This proposal extends pluggable component table functions with streaming row execution, rescan-safety handling, and optimizer row estimates. It allows components to produce rows on demand through an open/next/close interface, avoid unnecessary full materialization, stop work early for LIMIT, and provide the optimizer with more accurate cardinality information.
+
 
 ## Category: Performance & Observability
-### Oracle:
-* Title: DDL Triggers for Schema Change Auditing and Control in MySQL
-* URL: https://bugs.mysql.com/120435
-* Abstract: This proposal introduces native DDL triggers in MySQL to allow auditing, validation, and control of schema-level changes such as CREATE, ALTER, DROP, and RENAME operations. The feature would provide administrators and application teams with built-in mechanisms for governance, compliance, operational safety, and schema change visibility.
-* Short Description of the Feature: Add support for BEFORE and AFTER DDL triggers that execute automatically on schema/object modification events, enabling native auditing of schema changes, enforcement of operational policies, and prevention of risky or unauthorized DDL operations directly within MySQL.
-
-### Contributor: Zhao Song:
-* Title: InnoDB B+Tree Performance Optimization, Part 1: Insert Path Improvements and Concurrent Split Handling
-* URL: https://bugs.mysql.com/bug.php?id=120434
-* Abstract: This talk presents a PoC redesign of InnoDB’s B+Tree insert and page split path. In a split-heavy 32-thread insert workload on MySQL 9.7.0, the PoC improved TPS by about 16x and shifted the main bottleneck from index-lock contention to redo log commit wait.
-* Short Description of the Feature: This proposal aims to improve InnoDB B+Tree insert performance under high-concurrency, split-heavy workloads. It focuses on reducing repeated B+Tree descents in the insert path and enabling more concurrent handling of page splits inspired by B-link Trees.
-
-### Oracle: 
-* Title: Improving Hypergraph Optimizer Performance and Feature Parity
-* URL: https://bugs.mysql.com/bug.php?id=120452 
-* Abstract: This proposal focuses on improving the MySQL hypergraph optimizer by addressing performance regressions and closing remaining functional gaps compared to the legacy optimizer. The goal is to deliver more stable and competitive query plans across a broader range of workloads without requiring users to fall back to the old optimizer.
-* Short Description of the Feature: Enhance the hypergraph optimizer through improved cardinality estimation, costing, join ordering, access path selection, query transformations, and support for additional plan alternatives to reduce performance regressions and achieve closer parity with the legacy optimizer.
-
-### Oracle: 
-* Title: Structured JSON Optimizer Trace for the Hypergraph Optimizer
-* URL: https://bugs.mysql.com/bug.php?id=120453
-* Abstract: This proposal introduces a structured, machine-readable JSON optimizer trace for the MySQL hypergraph optimizer to improve debugging, visualization, and regression analysis. The goal is to expose optimizer decisions, estimates, and plan alternatives in a stable format that can be consumed by tools and advanced users.
-* Short Description of the Feature: Replace or complement unstructured hypergraph optimizer trace messages with a structured JSON-based trace format that exposes candidate plans, join ordering, access paths, cardinality estimates, cost calculations, and plan selection reasoning in a tool-friendly manner.
 
 ### Oracle:
-* Title: Built-in MySQL Health Monitor for On-Premises Deployments
-* URL: https://bugs.mysql.com/bug.php?id=120447
-* Abstract: This proposal introduces a built-in MySQL Health Monitor for on-premises environments to improve operational visibility, diagnostics, and proactive resource monitoring directly from the server. The feature would expose critical health metrics through SQL-accessible interfaces and help DBAs detect resource pressure before it impacts stability.
-* Short Description of the Feature: Provide a native server-side Health Monitor that exposes system health information such as disk usage, memory pressure, CPU activity, process activity, and resource trends through Performance Schema, including warnings for critical operational conditions.
+* Title: Cascading Read Replicas for InnoDB Cluster
+* URL: https://github.com/mysql/mysql-community/issues/149
+* Abstract: Cascading Read Replicas could increase read capacity while reducing WAN traffic and replication load on InnoDB Cluster members. This session will introduce the proposed support in MySQL Shell's AdminAPI and MySQL Router and discuss the initial scope, operational questions such as upstream failures and lag, and how others can contribute.
+* Short Description of the Feature: This proposal would allow a managed Read Replica to replicate from another Read Replica within an InnoDB Cluster topology. The goal is to increase read capacity while reducing WAN traffic and replication load on Cluster members, with MySQL Shell’s AdminAPI and MySQL Router providing topology management, health monitoring, lag visibility, and routing support.
+
 
 ### Oracle:
-* Title: Partition Pruning Visibility in Iterator-Based EXPLAIN Output
-* URL: https://bugs.mysql.com/bug.php?id=120451
-* Abstract: This proposal improves EXPLAIN consistency in MySQL by exposing partition pruning information in tree-based and iterator-based EXPLAIN formats, including EXPLAIN ANALYZE and JSON format version 2. The goal is to provide developers and DBAs with clearer visibility into partition selection behavior across all query plan representations.
-* Short Description of the Feature: Extend iterator-based EXPLAIN output formats to display selected partition information on relevant table access nodes, ensuring consistent partition pruning visibility across traditional, tree-based, hypergraph, and JSON EXPLAIN outputs.
+* Title: Retiring Obsolete GTIDs in MySQL: A DBA’s Perspective
+* URL: https://bugs.mysql.com/bug.php?id=120460
+* Related URL: https://github.com/mysql/mysql-server/issues/822
+* Abstract: This session introduces the proposed online, two-step workflow for retiring obsolete transaction source identifiers (TSIDs) from GTID_EXECUTED and GTID_PURGED. It will cover how DBAs prepare their replication topology, verify readiness, and safely complete the retirement while normal reads and writes continue, including safeguards for replication, backup, and recovery.
+* Short Description of the Feature: This proposal introduces a safe, online, staged process for retiring obsolete server identities from MySQL GTID state. It would let DBAs remove stale GTID history while preserving replication, backup, recovery, failover, and consistency semantics, reducing GTID metadata bloat and operational complexity.
+* Note: This session may be dropped if agenda time is limited.
+
 
 ### Oracle:
-* Title: Controlled Deletion of Obsolete UUIDs from GTID State
-* URL: https://bugs.mysql.com/120460
-* Abstract: This proposal introduces a safe, online mechanism for retiring obsolete server UUIDs from MySQL GTID state without disrupting replication correctness or GTID-based tooling. The goal is to reduce GTID metadata bloat and operational complexity in environments where servers are frequently replaced, cloned, or decommissioned.
-* Short Description of the Feature: Add an explicit, privilege-protected, staged process for marking obsolete UUIDs for deletion, propagating that removal state through the topology, and completing removal only when it is safe. The feature should preserve replication, backup, restore, failover, and consistency semantics while allowing administrators to clean up stale GTID history.
+* Title: Modernising MySQL CDC: Readable Changes and Native Parallel Replay
+* URL: https://bugs.mysql.com/bug.php?id=121530
+* Abstract: MySQL's binary log records changes for replication and recovery and provides the foundation for CDC. This session explores extending mysqlbinlog to expose a readable, lossless representation of recorded changes that applications can interpret while preserving the information needed for native replay. The proposed stream would expose row changes and structured schema-change information, preserve transaction boundaries and GTID identity, and support native parallel replay.
+* Short Description of the Feature: A proposal to expose MySQL binary log changes in a structured, application-readable format that can also be replayed natively through MySQL’s replication applier. The feature would preserve transaction boundaries, GTID identity, schema changes, and native row-application semantics while simplifying CDC consumption and replay workflows.
 
 
-### Amazon:
-* Title: Performance Improvements and Vector Support
-* URL: https://bugs.mysql.com/bug.php?id=120407 & https://bugs.mysql.com/bug.php?id=120408
-* Abstract: This presentation highlights key gaps in MySQL impacting performance, developer efficiency, and emerging workloads. We discuss three practical improvements—RETURNING support, a JOIN regression linked to Adaptive Hash Index behavior, and io_uring integration—alongside an evaluation of the new VECTOR data type, which currently lacks essential query capabilities such as distance functions and indexing. Based on reproducible tests and community feedback, we outline concrete directions to strengthen MySQL’s competitiveness in both traditional and AI-driven use cases.
-* Short Description of the Feature: 
-120407: This proposal targets three high-impact gaps in MySQL affecting performance and developer efficiency: missing RETURNING support leading to unnecessary round-trips and prolonged locking, a persistent JOIN regression linked to Adaptive Hash Index behavior, and lack of io_uring integration for modern high-throughput I/O. We outline reproducible cases, community evidence, and concrete implementation directions to address these limitations.
-120408: This proposal evaluates the current state of MySQL’s VECTOR data type in 9.7 Early Access, highlighting critical gaps that limit it to storage-only use. While basic vector storage and conversion functions are functional, the absence of distance functions, vector indexes, and similarity search prevents practical adoption. We compare MySQL with MariaDB and PostgreSQL (pgvector), outline missing capabilities, and discuss concrete steps to enable full vector search functionality.
+### Percona:
+* Title: Optimization for InnoDB buffer pool LRU mutex contention
+* URL: https://github.com/mysql/mysql-community/issues/155
+* Pull Request: https://github.com/mysql/mysql-server/pull/859
+* Bug: https://bugs.mysql.com/bug.php?id=121532
+* Abstract: On I/O-bound workloads, every physical page read in InnoDB is serialized on the per-instance buffer pool LRU_list_mutex. This talk covers two changes ported upstream from Percona Server for MySQL: narrowing the mutex scope so reads of pages in different page hash cells can be set up concurrently, and fixing an inverted old/young check that caused repeated LRU rescanning.
+* Short Description of the Feature: This proposal optimizes InnoDB buffer pool LRU handling to reduce mutex contention and unnecessary repeated scanning during I/O-bound workloads. It narrows the scope of the LRU_list_mutex so page reads can proceed more concurrently and fixes an LRU iterator bug that caused repeated rescanning, improving throughput and scalability under high concurrency.
 
-* Title: InnoDB Batch Commit Support for Optimized Group Commit and Replication Apply
-* URL: https://bugs.mysql.com/120461
-* Abstract: This proposal introduces a native batch commit capability in InnoDB to allow coordinated commits of transaction groups as a single storage-engine operation. The goal is to improve source-side group commit efficiency and provide a stronger foundation for optimized replication apply on replicas.
-* Short Description of the Feature: Add a batch commit interface to InnoDB and the handlerton layer that enables coordinated atomic visibility and ordered persistence of grouped transactions. The feature is intended to reduce commit overhead, improve binary log group commit efficiency, optimize replica apply workloads, and provide more scalable transaction processing under high concurrency.
 
-### Oracle: 
-* Title: Next-Generation MySQL Replication Performance and Scalability Improvements
-* URL: https://bugs.mysql.com/120462
-* Abstract: This proposal explores a broad set of improvements aimed at increasing MySQL replication throughput, reducing latency, improving recovery efficiency, and simplifying replication operations at scale. The discussion focuses on modernizing replication infrastructure, optimizing commit processing, enhancing CDC capabilities, and improving both source and replica performance under demanding production workloads.
-* Short Description of the Feature: Investigate and prioritize replication enhancements including streaming replication, optimized batch commit processing, Binlog Group Commit improvements, modernization of binary log infrastructure, optional relay log models, enhanced CDC frameworks, richer binlog metadata, and more flexible replication filtering to improve scalability, operational efficiency, and recovery performance.
+### Alibaba:
+* Title: Optimizing Replication Lag for Large Transactions and DDL
+* URL: https://github.com/mysql/mysql-community/issues/115
+* Abstract: This session explores Binlog Real-Time Replication, a proposed approach to reducing replication lag caused by long-running large transactions and DDL operations. Instead of waiting for a transaction to commit before sending its full binlog to the replica, BRR streams events while the operation is still running and applies them concurrently on the replica.
+* Short Description of the Feature: This proposal introduces Binlog Real-Time Replication (BRR), which streams binlog events for large uncommitted transactions and DDL operations to replicas so they can be applied concurrently before the source transaction completes. The goal is to significantly reduce replication lag and prevent large transactions from causing semi-synchronous replication stalls or timeouts.
+
+
+### Alibaba:
+* Title: Parallel InnoDB Redo Recovery
+* URL: https://github.com/mysql/mysql-community/issues/157
+* Abstract: This session explores a proposed parallel recovery design for InnoDB aimed at reducing startup time after a crash. The approach divides redo into chunks, parses them concurrently, preserves required ordering through an ordered merge stage, and applies independent page work in parallel using a dynamically scheduled worker pool.
+* Short Description of the Feature: This proposal adds optional parallel InnoDB redo recovery to reduce crash-recovery time by parsing redo log chunks concurrently, merging them in log order, and applying independent page changes in parallel. The design preserves existing recovery correctness and on-disk formats while allowing systems with available CPU and memory to recover faster.
+
+
+### Oracle:
+* Title: Restoring NUMA Performance scale, and improvement
+* URL: https://github.com/buildup-db/mysql-server-RP
+* Abstract: Going forward, improvements in server performance are expected to rely on multiplying CPU cores using NUMA. However, in some cases, performance scaling in NUMA environments declined between versions 5.7 and 8.0, and this issue has persisted through the current version. This session will explain work applied to MySQL 8.4 based on earlier research and further efforts to improve NUMA performance scaling.
+* Short Description of the Feature: A proposal to improve MySQL performance scaling on NUMA systems by addressing regressions observed since MySQL 8.0 and applying further optimizations in MySQL 8.4. The work focuses on improving scalability as CPU core counts increase across NUMA nodes.
+* Note: A specific related GitHub Issue, PR, or Bug ID is still TBD.
+
+
+### Oracle:
+* Title: MySQL Health Monitor - Progress Update
+* URL: https://github.com/mysql/mysql-community/issues/34
+* Abstract: This brief update covers what was delivered for MySQL 26.10.0 and outlines plans for MySQL 27.1.0 in January 2027.
+* Short Description of the Feature: This feature provides a built-in MySQL Health Monitor for on-premises deployments, exposing key system health information such as disk usage, memory pressure, CPU activity, process activity, and resource trends through Performance Schema. It also provides warnings for critical resource conditions to help DBAs detect and address operational issues before they impact server stability.
+
+
+## Awaiting Details
+
+### Oracle/Harin V./Marc A.:
+* Title: TBD
+* URL: TBD
+* Abstract: TBD
+* Short Description of the Feature: TBD

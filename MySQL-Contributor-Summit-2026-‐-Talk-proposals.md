@@ -154,7 +154,7 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Short Description of the Feature: This proposal adds optional parallel InnoDB redo recovery to reduce crash-recovery time by parsing redo log chunks concurrently, merging them in log order, and applying independent page changes in parallel. The design preserves existing recovery correctness and on-disk formats while allowing systems with available CPU and memory to recover faster.
 
 
-### Oracle:
+### Contributor:
 * Title: Restoring NUMA Performance scale, and improvement
 * URL: https://github.com/buildup-db/mysql-server-RP
 * Abstract: Going forward, improvements in server performance are expected to rely on multiplying CPU cores using NUMA. However, in some cases, performance scaling in NUMA environments declined between versions 5.7 and 8.0, and this issue has persisted through the current version. This session will explain work applied to MySQL 8.4 based on earlier research and further efforts to improve NUMA performance scaling.

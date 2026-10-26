@@ -3,6 +3,7 @@
 - [[Home]]
 
 ### Community
+- [[Community Spotlight]]
 - [[MySQL Rockstars and Oracle ACEs]]
 - [[MySQL In Education]]
 

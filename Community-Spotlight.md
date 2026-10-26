@@ -2,6 +2,6 @@ Community Spotlight celebrates the people who help the MySQL community thrive. M
 
 ## Community Spotlights
 
-### [Vinicius Grippa](Community-Spotlight-Vinicius-Grippa)
+### [Vinicius Grippa](Vinicius-Grippa)
 
 Vinicius shares how he got started with MySQL, the community members who inspire him, and his enthusiasm for performance troubleshooting, community events, and AI.

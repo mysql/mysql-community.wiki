@@ -1,7 +1,5 @@
 [← Community Spotlight](Community-Spotlight)
 
-## Vinicius Grippa Q&A
-
 ### 1. How did you get started with MySQL, and what was the version you first used?
 
 I started with MySQL when I was a junior DBA at a Brazilian company. That was back in 2014, and the version I worked with was 5.1, while MySQL 5.6 was being released around that time. The good old days when the MyISAM engine was king! :D

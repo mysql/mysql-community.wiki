@@ -13,6 +13,12 @@ An overview of new features and improvements in MySQL Community 9.7 LTS.
 
 ## General
 
+### JSON, JSON Everywhere: MySQL Meets Modern Application Development
+
+This presentation explores how MySQL supports modern applications that exchange data as JSON. It explains why nested JSON objects and normalized relational tables require mapping work, then introduces MySQL JSON Duality Views as a way to work with relational data as hierarchical JSON documents. Demonstrations cover creating a Duality View, reading and updating data through it, and configuring MySQL REST Service to expose MySQL data through HTTPS endpoints. Students learn how applications can work with JSON while MySQL maintains the underlying relational structure.
+
+[View presentation](https://github.com/user-attachments/files/34082893/json_json_everywhere_public.pptx)
+
 ### A Day in the Life of a DBA/Developer
 
 An introduction to the work of database administrators and developers, suitable for students and others interested in careers working with MySQL.

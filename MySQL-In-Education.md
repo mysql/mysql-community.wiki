@@ -22,6 +22,7 @@ This page highlights educational outreach activities and provides resources for 
 
 ### 📖 Recent Activities
 
+- [JSON, JSON Everywhere: MySQL Meets Modern Application Development](#json-json-everywhere-mysql-meets-modern-application-development)
 - [What Is MySQL, and Why Should You Learn It?](#what-is-mysql-and-why-should-you-learn-it)
 - [A Day in the Life of a Developer/DBA](#a-day-in-the-life-of-a-developerdba)
 
@@ -38,6 +39,17 @@ This wiki helps educators, students, and MySQL community members connect databas
 - 🌱 Encourage students to participate in the open-source community.
 
 ## 📰 Presentations and School Visits
+
+### JSON, JSON Everywhere: MySQL Meets Modern Application Development
+**Presented at:** 
+- Mesa Community College
+
+**Presenter:** Scott Stroz  
+
+This presentation explores how MySQL connects relational data with the JSON structures modern applications use. It introduces JSON Duality Views for working with relational data as hierarchical JSON documents and MySQL REST Service for exposing MySQL data through HTTPS endpoints. Demonstrations cover creating a Duality View, reading and updating data through it, and configuring a REST endpoint.
+
+**Resources:** [Slides](https://github.com/user-attachments/files/34082893/json_json_everywhere_public.pptx)
+
 
 ### A Day in the Life of a DBA/Developer
 **Presented at:** 
@@ -92,8 +104,8 @@ This presentation follows a MySQL database administrator through a typical day, 
 
 Resources that can support a classroom session, workshop, or community event:
 
-1. **What Is MySQL, and Why Should You Learn It?** — an introduction to MySQL, relational databases, open source, and database careers.
-2. **A Day in the Life of a Developer/DBA** — an overview of database-focused technology careers and the skills they use.
+1. [**What Is MySQL, and Why Should You Learn It?**](https://github.com/user-attachments/files/31800539/why_mysql.pptx) — an introduction to MySQL, relational databases, open source, and database careers.
+2. [**A Day in the Life of a Developer/DBA**](https://github.com/user-attachments/files/29096208/day_in_the_life_public.pptx) — an overview of database-focused technology careers and the skills they use.
 
 > Additional presentation materials, workshop activities, and educator resources will be added here as they become available.
 

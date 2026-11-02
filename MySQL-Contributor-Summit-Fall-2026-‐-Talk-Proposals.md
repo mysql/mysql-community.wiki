@@ -91,7 +91,7 @@ This page contains the proposal submissions received so far for the MySQL Contri
 * Short Description of the Feature: A proposal to expose MySQL binary log changes in a structured, application-readable format that can also be replayed natively through MySQL’s replication applier. The feature would preserve transaction boundaries, GTID identity, schema changes, and native row-application semantics while simplifying CDC consumption and replay workflows.
 
 ### Oracle:
-* Title: Retiring Obsolete GTIDs in MySQL: A DBA’s Perspective
+* Title: Retiring Obsolete GTIDs in MySQL: A DBA’s Perspective (Backup talk, will be presented next Summit)
 * URL: https://bugs.mysql.com/bug.php?id=120460
 * Related URL: https://github.com/mysql/mysql-server/issues/822
 * Abstract: This session introduces the proposed online, two-step workflow for retiring obsolete transaction source identifiers (TSIDs) from GTID_EXECUTED and GTID_PURGED, along with an overview of the high-level design behind the feature. It will cover how DBAs prepare their replication topology, verify readiness, and safely complete the retirement while normal application reads and writes continue, including safeguards for replication, backup, and recovery.

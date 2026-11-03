@@ -44,7 +44,7 @@
 | 14:40–14:50 | 10 mins | Parallel InnoDB Redo Recovery | Mengchu Shi (Alibaba) | Performance & Observability | [GitHub Issue #157](https://github.com/mysql/mysql-community/issues/157) |
 | 14:50–15:00 | 10 mins | Modernising MySQL CDC: Readable Changes and Native Parallel Replay | Karolina Szczepankiewicz (Oracle) | Performance & Observability | [MySQL Bug #121530](https://bugs.mysql.com/bug.php?id=121530) |
 | 15:00–15:15 | 15 mins | Optimization for InnoDB buffer pool LRU mutex contention | Pawel Olchawa (Percona) | Performance & Observability | [GitHub Issue #155](https://github.com/mysql/mysql-community/issues/155)<br>[GitHub PR #859](https://github.com/mysql/mysql-server/pull/859)<br>[MySQL Bug #121532](https://bugs.mysql.com/bug.php?id=121532) |
-| 15:15–15:25 | 10 mins | Return the GTID set of a consistent snapshot to the client | Marcelo Altman | Performance & Observability | [GitHub Issue #185](https://github.com/mysql/mysql-community/issues/185) |
+| 15:15–15:25 | 10 mins | Return the GTID set of a consistent snapshot to the client | Marcelo Altman (Readyset) | Performance & Observability | [GitHub Issue #185](https://github.com/mysql/mysql-community/issues/185) |
 | 15:25–15:40 | 15 mins | Design Review: Performance & Observability | All | Performance & Observability | |
 | **15:40–15:45** | 5 mins | **Short Break** | | | |
 | **15:45–16:50** | **65 mins** | **Discussion Block 4: Extensibility / Ecosystem** | | | |

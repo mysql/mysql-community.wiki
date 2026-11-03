@@ -5,3 +5,7 @@ Community Spotlight celebrates the people who help the MySQL community thrive. M
 ### [Vinicius Grippa](Vinicius-Grippa)
 
 Vinicius shares how he got started with MySQL, the community members who inspire him, and his enthusiasm for performance troubleshooting, community events, and AI.
+
+### [Jonathan Desrosiers](Jonathan-Desrosiers)
+
+Jonathan shares how he discovered MySQL through building websites and WordPress, his experience at the EU Summit for the MySQL Community, and the challenges of balancing backwards compatibility with modern MySQL features.

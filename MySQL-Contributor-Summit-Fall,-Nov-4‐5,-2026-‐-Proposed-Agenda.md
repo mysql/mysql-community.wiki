@@ -51,7 +51,7 @@
 | 15:45–15:55 | 10 mins | UDT support via extension framework in MySQL - Update | Marc Alff (Oracle) | Extensibility / Ecosystem | [GitHub Issue #674](https://github.com/mysql/mysql-server/issues/674) |
 | 15:55–16:10 | 15 mins | Pluggable Table Functions,<br>Part 2: Streaming Rows, Rescan Safety and Row Estimates for Component Table Functions<br>Typed Value Services for Components: Read, Write, Compare and Hash MySQL Values the Way SQL Does | Kaiwang Chen (Tencent) | Extensibility / Ecosystem | [GitHub Issue #92](https://github.com/mysql/mysql-community/issues/92)<br>[MySQL Bug #121553](https://bugs.mysql.com/bug.php?id=121553)<br>[MySQL Bug #120978](https://bugs.mysql.com/bug.php?id=120978)<br>[MySQL Bug #121551](https://bugs.mysql.com/bug.php?id=121551) |
 | 16:10–16:25 | 15 mins | MySQL Package & Extension Manager | Alex Padula (TidesDB) | Extensibility / Ecosystem | [GitHub Issue #144](https://github.com/mysql/mysql-community/issues/144) |
-| 16:25–16:35 | 10 mins | Certificate based authentication | Marek Szymczak, Harin Vadodaria | Developer / DBA Experience |  |
+| 16:25–16:35 | 10 mins | Certificate based authentication | Marek Szymczak, Harin Vadodaria | Developer / DBA Experience |  [GitHub Issue #160](https://github.com/mysql/mysql-community/issues/160) |
 | 16:35–16:50 | 15 mins | Design Review: Extensibility / Ecosystem | All | Extensibility / Ecosystem | |
 | **16:50–17:00** | 10 mins | Community & Governance Update | Heather VanCura / team | N/A - Community / Governance | |
 | **17:00–17:15** | 15 mins | Summit Wrap-up / Action Items / Open Questions | Heather VanCura | N/A - Community / Governance | |

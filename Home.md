@@ -8,9 +8,8 @@ Welcome to the **MySQL Community Wiki**. This is a central place to learn about 
 
 - [MySQL Governance Model](https://dev.mysql.com/community/governance-model/)
 - [Contributing to MySQL](https://dev.mysql.com/community/contributing/)
-- [MySQL Developer Guide](https://dev.mysql.com/community/developer-guide/)
-    - As we transition MySQL development fully into the open, the process is rapidly evolving and so is the related guidance. The following wiki pages are to be considered an integral part of the Developer Guide (except if labeled Draft or Proposal or similar). We use the wiki for guides that are expected to still change in the near future, or for some other reason cannot yet be published in their final location and form.
     - [[Proposal Design and Implementation using a single Pull Request]]
+    - [[Coding and testing guidelines for MySQL contributors]]
 
 
 ### Planning and discussion

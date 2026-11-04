@@ -1,9 +1,3 @@
-> Note: This document describes in detail a new process for writing design documentation for new features in mysql-server. It has been extensively reviewed within senior MySQL engineering and is authoritative immediately upon publication. (September 1, 2026) Note that this obsoletes most of the previous guidance for proposing new features, in particular: While you'd still create a github issue for project management and tracking purposes, the issue is no longer the place to write and review the entire design, nor do you attach a pdf or markdown file to it. Instead the majority of your proposal is now a markdown file in the mysql-server repo itself, under a new directory `design/`. Said file is still the good old _worklog format_ that we've used since forever. It is just the tooling and process that is changing, not the content.
->
-> This file itself will also live inside the mysql-server repository, and its canonical URL will be [https://github.com/mysql/mysql-server/tree/trunk/Docs/contributing/design-and-implementation-pull-request.md](https://github.com/mysql/mysql-server/tree/trunk/Docs/contributing/design-and-implementation-pull-request.md). 
->
-> The mysql-community wiki is used as an interim location while we wait for this file to appear in the public mysql-server repo.
-
 ------
 [Contributing to MySQL](https://dev.mysql.com/community/contributing/) | [mysql-server CONTRIBUTING.md](https://github.com/mysql/mysql-server/blob/trunk/CONTRIBUTING.md)
 

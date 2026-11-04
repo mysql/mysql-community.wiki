@@ -16,7 +16,7 @@
 - [GitHub Issues](https://github.com/mysql/mysql-community/issues)
 
 
-### Community
+## Community
 - [[Community Spotlight]]
 - [[MySQL Rockstars and Oracle ACEs]]
 - [[MySQL In Education]]

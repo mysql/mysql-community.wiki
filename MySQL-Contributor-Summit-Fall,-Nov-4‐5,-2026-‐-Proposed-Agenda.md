@@ -33,6 +33,9 @@
 | 16:35–16:50 | 15 mins | Marina, the signed plugin catalog for any M-Ecosystem Server | Frederic Descamps (MariaDB) | Extensibility / Ecosystem | [GitHub Issue #153](https://github.com/mysql/mysql-community/issues/153) |
 | 16:50–17:05 | 15 mins | Design Review: Developer / DBA Experience | All | Developer / DBA Experience | |
 
+
+Informal hallway-track and after-party in the MySQL community slack [#contributor-summit-hallway-track](https://app.slack.com/client/T8R1330CR/C0BNB111B25)
+
 ### Day 2, November 5, 2026
 
 | UTC Time | Duration | Session / Proposal Title | Speaker(s) | Roadmap Category | Link |
@@ -55,3 +58,5 @@
 | 16:35–16:50 | 15 mins | Design Review: Extensibility / Ecosystem | All | Extensibility / Ecosystem | |
 | **16:50–17:20** | 30 mins | Community & Governance Update | Heather VanCura / team | N/A - Community / Governance | |
 | **17:20–17:35** | 15 mins | Summit Wrap-up / Action Items / Open Questions | Heather VanCura | N/A - Community / Governance | |
+
+Informal hallway-track and after-party in the MySQL community slack [#contributor-summit-hallway-track](https://app.slack.com/client/T8R1330CR/C0BNB111B25)

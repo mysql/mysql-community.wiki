@@ -1,4 +1,4 @@
-[**MySQL Community Home**](/)
+[**MySQL Community Home**](https://github.com/mysql/mysql-community/wiki)
 
 ## MySQL Development
 
@@ -6,8 +6,8 @@
 
 - [MySQL Governance Model](https://dev.mysql.com/community/governance-model/)
 - [Contributing to MySQL](https://dev.mysql.com/community/contributing/)
-    - [[Proposal Design and Implementation using a single Pull Request]]
-    - [Coding and testing guidelines](/Coding and testing guidelines for MySQL contributors)
+    - [Design and Implementation](https://github.com/mysql/mysql-community/wiki/Proposal-Design-and-Implementation-using-a-single-Pull-Request)
+    - [Coding and testing guidelines](https://github.com/mysql/mysql-community/wiki/Coding-and-testing-guidelines-for-MySQL-contributors)
 
 
 ### Roadmap

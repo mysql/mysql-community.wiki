@@ -12,9 +12,9 @@ Inspect related callers and implementations for the same assumption or defect. C
 
 ## Follow the coding style
 
-The [MySQL Coding Guidelines](https://dev.mysql.com/doc/dev/mysql-server/latest/PAGE_CODING_GUIDELINES.html) use the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) for new code, with MySQL member prefixes: m_ for nonstatic members and s_ for static members.
-Older code retains MySQL naming conventions, including class names such as Query_arena and functions in snake_case. Follow the conventions of the module you are modifying; avoid renaming existing interfaces merely to change their style. Use /** ... */ for Doxygen comments and @ for Doxygen commands. Avoid adding the legacy st_ struct names and uppercase typedef aliases in C++. Public headers intended for C callers must remain compatible with C.
-Use the repository's .clang-format configuration and the formatter version specified by the branch you are working on. Apply the repository’s formatting rules to the C++ lines changed by your contribution. Avoid reformatting unrelated code.
+The [MySQL Coding Guidelines](https://dev.mysql.com/doc/dev/mysql-server/latest/PAGE_CODING_GUIDELINES.html) use the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) for new code, with MySQL member prefixes: `m_` for nonstatic members and `s_` for static members.
+Older code retains MySQL naming conventions, including class names such as Query_arena and functions in snake_case. Follow the conventions of the module you are modifying; avoid renaming existing interfaces merely to change their style. Use `/** ... */` for Doxygen comments and `@` for Doxygen commands. Avoid adding the legacy st_ struct names and uppercase typedef aliases in C++. Public headers intended for C callers must remain compatible with C.
+Use the repository's `.clang-format` configuration and the formatter version specified by the branch you are working on. Apply the repository’s formatting rules to the C++ lines changed by your contribution. Avoid reformatting unrelated code.
 If LLVM’s git-clang-format helper is installed, you can use it to format changed lines. Otherwise, use your editor’s formatting support or clang-format on selected line ranges. Use the formatter version required by the branch and inspect the diff for unrelated changes.
 Review the diff after formatting and remove unrelated formatting changes. Formatting tools do not check naming, ownership, interfaces, or the clarity of the implementation.
 
@@ -29,7 +29,7 @@ For interfaces that accept user input, validate the input before using it. Consi
 MySQL has tests at several levels. Choose coverage according to what your change affects.
 
 |What you need to verify|Test approach|
----------------------------------------
+|-----------------------|-------------|
 |SQL results, errors, server behavior, or interaction between server components|MySQL Test Run (MTR) tests under `mysql-test/`|
 |A C++ function, algorithm, or class that can be exercised directly|Google Test unit tests, commonly under `unittest/gunit/`|
 |A performance improvement|A reproducible benchmark, with functional regression coverage where applicable|

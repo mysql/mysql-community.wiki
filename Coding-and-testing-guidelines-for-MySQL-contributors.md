@@ -1,3 +1,8 @@
+------
+[Contributing to MySQL](https://dev.mysql.com/community/contributing/) | [mysql-server CONTRIBUTING.md](https://github.com/mysql/mysql-server/blob/trunk/CONTRIBUTING.md)
+
+------
+
 When you contribute to MySQL Server, include code that other developers can maintain and tests that demonstrate the intended behavior. This guide explains how to follow the coding style, choose the right tests, and prepare a change for review. It covers both bug fixes and new functionality.
 For a bug-fix contribution, first file or identify the corresponding report at [bugs.mysql.com](https://bugs.mysql.com/) and reference it in the pull request. A bug report is required before a bug-fix contribution can be accepted. See [Contributing to MySQL](https://dev.mysql.com/community/contributing/) for the current reporting and submission procedure, accounts, and the Oracle Contribution Agreement.
 

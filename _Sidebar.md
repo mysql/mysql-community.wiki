@@ -1,6 +1,6 @@
 [**MySQL Community Home**](https://github.com/mysql/mysql-community/wiki)
 
-## MySQL Development
+## Development
 
 ### Contributor documentation
 

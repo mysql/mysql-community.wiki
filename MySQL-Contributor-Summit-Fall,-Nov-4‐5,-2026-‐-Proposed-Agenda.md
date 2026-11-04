@@ -53,5 +53,5 @@
 | 16:10–16:25 | 15 mins | MySQL Package & Extension Manager | Alex Padula (TidesDB) | Extensibility / Ecosystem | [GitHub Issue #144](https://github.com/mysql/mysql-community/issues/144) |
 | 16:25–16:35 | 10 mins | Certificate based authentication | Marek Szymczak, Harin Vadodaria | Developer / DBA Experience |  [GitHub Issue #160](https://github.com/mysql/mysql-community/issues/160) |
 | 16:35–16:50 | 15 mins | Design Review: Extensibility / Ecosystem | All | Extensibility / Ecosystem | |
-| **16:50–17:00** | 10 mins | Community & Governance Update | Heather VanCura / team | N/A - Community / Governance | |
-| **17:00–17:15** | 15 mins | Summit Wrap-up / Action Items / Open Questions | Heather VanCura | N/A - Community / Governance | |
+| **16:50–17:20** | 30 mins | Community & Governance Update | Heather VanCura / team | N/A - Community / Governance | |
+| **17:20–17:35** | 15 mins | Summit Wrap-up / Action Items / Open Questions | Heather VanCura | N/A - Community / Governance | |

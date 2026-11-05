@@ -8,11 +8,11 @@
     - **SGT:** 22:00-01:05 (Thursday, Nov 5)
     - **IST (India):** 19:30-22:35
   - Nov 5:
-    - **UTC:** 14:00-17:15
-    - **PT(PST):** 06:00-09:15
-    - **CET:** 15:00-18:15
-    - **SGT:** 22:00-01:15 (Friday, Nov 6)
-    - **IST (India):** 19:30-22:45
+    - **UTC:** 14:00-17:30
+    - **PT(PST):** 06:00-09:30
+    - **CET:** 15:00-18:30
+    - **SGT:** 22:00-01:30 (Friday, Nov 6)
+    - **IST (India):** 19:30-23:00
 
 ### Day 1, November 4, 2026
 
@@ -57,6 +57,6 @@ Informal hallway-track and after-party in the MySQL community slack [#contributo
 | 16:25–16:35 | 10 mins | Certificate based authentication | Marek Szymczak, Harin Vadodaria | Developer / DBA Experience |  [GitHub Issue #160](https://github.com/mysql/mysql-community/issues/160) |
 | 16:35–16:50 | 15 mins | Design Review: Extensibility / Ecosystem | All | Extensibility / Ecosystem | |
 | **16:50–17:20** | 30 mins | Community & Governance Update | Heather VanCura / team | N/A - Community / Governance | |
-| **17:20–17:35** | 15 mins | Summit Wrap-up / Action Items / Open Questions | Heather VanCura | N/A - Community / Governance | |
+| **17:20–17:30** | 15 mins | Summit Wrap-up / Action Items / Open Questions | Heather VanCura | N/A - Community / Governance | |
 
 Informal hallway-track and after-party in the MySQL community slack [#contributor-summit-hallway-track](https://app.slack.com/client/T8R1330CR/C0BNB111B25)

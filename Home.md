@@ -18,7 +18,7 @@ Welcome to the **MySQL Community Wiki**. This is a central place to learn about 
 - [GitHub Discussions](https://github.com/mysql/mysql-community/discussions)
 - [GitHub Issues](https://github.com/mysql/mysql-community/issues)
 - [[Contributor Summits]]
-    - **Latest Contributor Summit:** [MySQL Contributor Summit — August 5–6, 2026](https://github.com/mysql/mysql-community/wiki/Contributor-Summits#august-56--contributor-summit-second-edition)
+
 
 ## MySQL Community
 

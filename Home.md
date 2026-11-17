@@ -32,7 +32,7 @@ Advocacy, Developer Relations...
 ### Events
 
 - [[Public Discussions]]
-    - **Latest Public Discussion:** [5th MySQL Community Public Discussion — July 15, 2026](https://github.com/mysql/mysql-community/wiki/Public-Discussions#july-15--5th-public-discussion)
+        - **Latest Public Discussion:** [6th MySQL Community Public Discussion — October 22, 2026](https://github.com/mysql/mysql-community/wiki/Public-Discussions#october-2--6th-public-discussion)
 - [[Contributor Summits]]
 
 ## Resources

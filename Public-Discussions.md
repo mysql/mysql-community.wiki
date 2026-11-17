@@ -4,6 +4,10 @@ MySQL Community Public Discussions are open conversations about the MySQL roadma
 
 ## 2026
 
+### October 2 — 6th Public Discussion
+
+- [Recap](https://blogs.oracle.com/mysql/mysql-community-public-meeting-6)
+
 ### July 15 — 5th Public Discussion
 
 - [Recap](https://blogs.oracle.com/mysql/summary-of-mysql-public-discussion-5-the-contributor-experience)

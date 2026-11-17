@@ -22,6 +22,7 @@ This page highlights educational outreach activities and provides resources for 
 
 ### 📖 Recent Activities
 
+- [Databases in the Real World](#databases-in-the-real-world)
 - [JSON, JSON Everywhere: MySQL Meets Modern Application Development](#json-json-everywhere-mysql-meets-modern-application-development)
 - [What Is MySQL, and Why Should You Learn It?](#what-is-mysql-and-why-should-you-learn-it)
 - [A Day in the Life of a Developer/DBA](#a-day-in-the-life-of-a-developerdba)
@@ -39,6 +40,14 @@ This wiki helps educators, students, and MySQL community members connect databas
 - 🌱 Encourage students to participate in the open-source community.
 
 ## 📰 Presentations and School Visits
+
+### Databases in the Real World
+**Presented at:**
+- Tennessee State University
+
+**Presenter:** Scott Stroz
+
+This presentation connects database fundamentals to the applications students use every day. Using an online store as a running example, it explores relational data modeling, SQL queries, indexes, transactions, and data security. It also examines how reliable, well-organized data supports AI applications.
 
 ### JSON, JSON Everywhere: MySQL Meets Modern Application Development
 **Presented at:** 

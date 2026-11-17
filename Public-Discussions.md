@@ -7,6 +7,8 @@ MySQL Community Public Discussions are open conversations about the MySQL roadma
 ### October 22 — 6th Public Discussion
 
 - [Recap](https://blogs.oracle.com/mysql/mysql-community-public-meeting-6)
+- [Slides](https://github.com/user-attachments/files/34979211/public_meeting_6.pdf)
+
 
 ### July 15 — 5th Public Discussion
 

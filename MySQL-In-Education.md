@@ -49,6 +49,9 @@ This wiki helps educators, students, and MySQL community members connect databas
 
 This presentation connects database fundamentals to the applications students use every day. Using an online store as a running example, it explores relational data modeling, SQL queries, indexes, transactions, and data security. It also examines how reliable, well-organized data supports AI applications.
 
+**Resources:** [Slides](https://github.com/user-attachments/files/34979908/Databases_in_the_Real_World_public.pptx)
+
+
 ### JSON, JSON Everywhere: MySQL Meets Modern Application Development
 **Presented at:** 
 - Mesa Community College

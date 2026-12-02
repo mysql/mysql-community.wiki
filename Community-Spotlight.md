@@ -2,6 +2,10 @@ Community Spotlight celebrates the people who help the MySQL community thrive. M
 
 ## Community Spotlights
 
+### [Alkin Tezuysal](Alkin-Tezuysal)
+
+Alkin shares his journey with MySQL, the community connections that shaped his career, and his enthusiasm for replication, vector search, and analytics—plus lessons from sailing.
+
 ### [Omar Farhat](Omar-Farhat)
 
 Omar shares how he got started with MySQL, his experience at the contributor summit, and his enthusiasm for replication performance, extensibility, and data interoperability.

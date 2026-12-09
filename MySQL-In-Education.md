@@ -65,6 +65,7 @@ This presentation explores how MySQL connects relational data with the JSON stru
 
 ### A Day in the Life of a DBA/Developer
 **Presented at:** 
+- Chernihiv National University of Technology - Ukraine
 - Johns Hopkins University
 - Tennessee State University
 - University of Maryland - Baltimore County

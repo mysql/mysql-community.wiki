@@ -2,6 +2,10 @@ Community Spotlight celebrates the people who help the MySQL community thrive. M
 
 ## Community Spotlights
 
+### [Evgeniy Patlan](Evgeniy-Patlan)
+
+Evgeniy shares how he got started with MySQL at university, why he contributes to MySQL Shell, and how he pulled off a MySQL upgrade on a server with a full disk.
+
 ### [Alkin Tezuysal](Alkin-Tezuysal)
 
 Alkin shares his journey with MySQL, the community connections that shaped his career, and his enthusiasm for replication, vector search, and analytics—plus lessons from sailing.
